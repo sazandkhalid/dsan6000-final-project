@@ -15,6 +15,7 @@ sub-national (admin1) region over the next month?
 | `src/panel.py` | Region-month panel, features, label and time split |
 | `src/evaluation.py` | PR-AUC, ROC-AUC, validation threshold, precision/recall/F1 |
 | `src/model.py` | Baselines and MLlib models on the panel |
+| `src/experiments.py` | Calm vs already-violent results, momentum vs process feature sets |
 | `src/synthetic.py` | Small fake ACLED-shaped dataset for local testing |
 | `src/scaling.py` | Timing with 2 and 4 executor cores |
 | `src/verify_pandas.py` | Recomputes data counts and the persistence baseline without Spark |
@@ -43,6 +44,7 @@ bash cluster/start_cluster.sh      # starts the master, launches 2 workers
 cd src
 python eda.py
 python model.py
+python experiments.py
 python scaling.py 2
 python scaling.py 4
 python verify_pandas.py > ../logs/verify.log
@@ -68,6 +70,66 @@ SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python model.
 `SPARK_LOCAL=1` runs Spark in `local[*]` mode, `ACLED_DATA` points at the data and
 `ACLED_OUT` keeps test outputs out of `results/`. Synthetic numbers mean nothing:
 this only checks that code runs.
+
+## Experiments (`src/experiments.py`)
+
+```bash
+cd src
+python experiments.py            # on the cluster, after start_cluster.sh
+SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/out-exp python experiments.py --quick
+```
+
+`--quick` uses small models (5 boosting rounds, 10 trees, 10 LR iterations) and is only
+for checking that the code runs. The script does not change `model.py`'s outputs.
+
+**1. Calm vs already-violent regions.** Most of the model's signal is momentum: violence
+that is already high tends to stay high. The harder and more useful case is a spike in a
+region that has been calm (the "hard problem" of Mueller and Rauh). Each row gets a calm
+flag from months up to t only, and every model is scored on the two groups separately.
+
+| Definition | A row is calm when |
+|---|---|
+| `no_spike_12m` (main) | no month in t-11..t was a spike (same spike rule as the label) |
+| `no_spike_6m` (looser) | no month in t-5..t was a spike |
+| `low_violence_12m` | fewer than 12 violent events in t-11..t (under one a month) |
+
+All rows not calm are "violent". Models: the two baselines, logistic regression, random
+forest and GBT with `model.py`'s features and settings. The decision threshold is the one
+chosen on the whole validation set, so precision, recall and F1 for a group show how the
+model as deployed does on those rows.
+
+**2. Momentum vs process feature sets.** Is anything learned beyond past violence (the
+Blair and Sambanis debate)? Logistic regression and GBT are trained on each set:
+
+| Set | Features |
+|---|---|
+| `momentum` (14) | violent now, lag 1-2, 3- and 12-month mean, 12-month SD, battles, explosions, violence against civilians, fatalities (now and 3-month), ratio, spike-now flag |
+| `process` (30) | protests, riots, strategic developments, total events, actors, civilian targeting, rest-of-country violence: now and lagged 1, 2, 3 months; 12-month mean of total events |
+| `process_narrow` (13) | protests, riots, strategic developments only: now and lagged 1, 2, 3 months |
+| `both` (43) | momentum + process (contains all 22 `model.py` features) |
+
+Counts include month of year, which is in every set. Event counts are log1p-transformed.
+`process` follows the wider list, but total events, actors, civilian targeting and
+rest-of-country violence all include or reflect violent events, so it is not free of
+momentum. `process_narrow` is the cleaner test.
+
+| Output | Contents |
+|---|---|
+| `calm_split_counts.csv` | rows, spikes and spike rate per definition, split and group |
+| `calm_split_metrics.csv` | one row per model, definition and group (plus `all`) |
+| `feature_set_metrics.csv` | the same, per feature set and model |
+| `feature_set_importance.csv` | GBT importances and LR coefficients per feature set, with momentum/process group |
+| `experiments_run.json` | definitions, feature lists, timing |
+
+Reading the metrics:
+
+- PR-AUC depends on the spike rate, which differs between groups. Compare
+  `pr_auc_over_rate` (PR-AUC divided by the group's spike rate; 1 means no better than
+  chance) across groups, not raw PR-AUC.
+- Under the two `no_spike` definitions the spike-now flag is 0 for every calm row, so
+  "spike persists" cannot rank calm rows at all: ROC-AUC 0.5, PR-AUC equal to the spike
+  rate, recall 0. That is by construction; the question is how much the other models keep.
+- PR-AUC and ROC-AUC are blank for a group with no spikes or only spikes.
 
 ## Method
 
