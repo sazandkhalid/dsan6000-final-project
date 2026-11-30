@@ -1,0 +1,51 @@
+{
+  "unique_ids": 2781033,
+  "countries": 244,
+  "admin1_regions": 3473,
+  "first_date": "1997-01-01",
+  "last_date": "2025-09-26",
+  "violent_events": 1274863,
+  "fatalities": 2408325,
+  "avg_note_chars": 244.66559943733137,
+  "rows": 2781033,
+  "fatality_quantiles": {
+    "0.5": 0.0,
+    "0.75": 0.0,
+    "0.9": 1.0,
+    "0.99": 13.0,
+    "0.999": 62.0
+  },
+  "share_zero_fatality": 0.8135444635140971,
+  "max_fatalities": 1350,
+  "share_exact_day": 0.9347159850314614,
+  "active_region_months": 196883,
+  "violent_per_region_month_quantiles": {
+    "0.5": 0.0,
+    "0.75": 2.0,
+    "0.9": 10.0,
+    "0.99": 96.0,
+    "0.999": 578.0
+  },
+  "executors": [
+    {
+      "id": "1",
+      "host": "172.31.33.190:35811",
+      "cores": 2,
+      "tasks": 58,
+      "input_bytes": 5242352849,
+      "shuffle_write_bytes": 22610922
+    },
+    {
+      "id": "0",
+      "host": "172.31.39.143:35961",
+      "cores": 2,
+      "tasks": 47,
+      "input_bytes": 5246590172,
+      "shuffle_write_bytes": 19875074
+    }
+  ],
+  "input_partitions": 5,
+  "cached_mem_bytes": 806778912,
+  "cached_disk_bytes": 0,
+  "runtime_seconds": 77.4
+}

@@ -1,0 +1,68 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+:: loading settings :: url = jar:file:/home/ubuntu/dsan6000-hw07/.venv/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/ubuntu/.ivy2.5.2/cache
+The jars for the packages stored in: /home/ubuntu/.ivy2.5.2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-22875ab4-9ecf-40ea-8077-0796f4ef90f0;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.5.0 in central
+	found software.amazon.awssdk#bundle;2.35.4 in central
+	found software.amazon.s3.analyticsaccelerator#analyticsaccelerator-s3;1.3.1 in central
+	found org.wildfly.openssl#wildfly-openssl;2.2.5.Final in central
+:: resolution report :: resolve 307ms :: artifacts dl 13ms
+	:: modules in use:
+	org.apache.hadoop#hadoop-aws;3.5.0 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;2.2.5.Final from central in [default]
+	software.amazon.awssdk#bundle;2.35.4 from central in [default]
+	software.amazon.s3.analyticsaccelerator#analyticsaccelerator-s3;1.3.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   4   |   0   |   0   |   0   ||   4   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-22875ab4-9ecf-40ea-8077-0796f4ef90f0
+	confs: [default]
+	0 artifacts copied, 4 already retrieved (0kB/10ms)
+26/11/30 03:26:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[Stage 0:>                                                          (0 + 0) / 1][Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>    (0 + 4) / 5][Stage 2:>    (0 + 0) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:=>   (1 + 4) / 5][Stage 2:>    (0 + 0) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:==>  (2 + 3) / 5][Stage 2:>    (0 + 1) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:===> (3 + 2) / 5][Stage 2:>    (0 + 2) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:===> (3 + 2) / 5][Stage 2:=>   (1 + 2) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:===> (3 + 2) / 5][Stage 2:==>  (2 + 2) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:===> (3 + 2) / 5][Stage 2:===> (3 + 2) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:====>(4 + 1) / 5][Stage 2:===> (3 + 2) / 5][Stage 3:>    (0 + 1) / 5][Stage 1:====>(4 + 1) / 5][Stage 2:====>(4 + 1) / 5][Stage 3:>    (0 + 2) / 5][Stage 3:>                                                          (0 + 4) / 5][Stage 3:>                  (0 + 4) / 5][Stage 5:>                  (0 + 0) / 1][Stage 3:===>               (1 + 4) / 5][Stage 5:>                  (0 + 0) / 1][Stage 3:=======>           (2 + 3) / 5][Stage 5:>                  (0 + 1) / 1][Stage 3:===============>   (4 + 1) / 5][Stage 5:>                  (0 + 1) / 1]                                                                                [Stage 7:>                  (0 + 4) / 5][Stage 9:>                  (0 + 0) / 1][Stage 7:===>               (1 + 4) / 5][Stage 9:>                  (0 + 0) / 1][Stage 7:===============>   (4 + 1) / 5][Stage 9:>                  (0 + 1) / 1][Stage 9:>                                                          (0 + 1) / 1][Stage 14:>                                                         (0 + 2) / 5][Stage 14:===========>                                              (1 + 2) / 5][Stage 14:=======================>                                  (2 + 2) / 5][Stage 14:==================================>                       (3 + 2) / 5][Stage 14:==============================================>           (4 + 1) / 5][Stage 20:>                                                         (0 + 2) / 5][Stage 20:===========>                                              (1 + 2) / 5][Stage 20:=======================>                                  (2 + 2) / 5][Stage 20:=======================>                                  (2 + 3) / 5][Stage 20:==============================================>           (4 + 1) / 5][Stage 27:>                                                         (0 + 3) / 5][Stage 27:===========>                                              (1 + 2) / 5][Stage 27:==================================>                       (3 + 2) / 5][Stage 35:>                                                         (0 + 2) / 5][Stage 35:=======================>                                  (2 + 2) / 5][Stage 35:==============================================>           (4 + 1) / 5][Stage 44:>                                                         (0 + 2) / 8][Stage 44:==============>                                           (2 + 2) / 8][Stage 44:=============================>                            (4 + 2) / 8][Stage 44:===========================================>              (6 + 2) / 8]                                                                                   split    rows  spike_rate        from          to
+0    val   18453    0.061291  2022-01-01  2022-12-01
+1   test   48847    0.059656  2023-01-01  2025-08-01
+2  train  151178    0.042341  1998-02-01  2021-12-01
+{'model': 'Baseline: spike persists', 'val_pr_auc': 0.2760625276238846, 'test_pr_auc': 0.2695124745711266, 'test_roc_auc': 0.6628918017187189, 'threshold': 1.0, 'precision': 0.36695352839931156, 'recall': 0.36582017844886755, 'f1': 0.3663859769719884, 'fit_seconds': 0.0}
+{'model': 'Baseline: recent/threshold ratio', 'val_pr_auc': 0.2727047105678706, 'test_pr_auc': 0.24818704514505124, 'test_roc_auc': 0.8400387035331716, 'threshold': 0.7947535923903591, 'precision': 0.25705872163519833, 'recall': 0.5092656142759094, 'f1': 0.3416599516518936, 'fit_seconds': 0.0}
+[Stage 1294:==============>                                         (2 + 2) / 8][Stage 1294:============================>                           (4 + 2) / 8][Stage 1294:==========================================>             (6 + 2) / 8]                                                                                [Stage 1313:==============>                                         (2 + 2) / 8][Stage 1313:============================>                           (4 + 2) / 8][Stage 1313:==========================================>             (6 + 2) / 8]                                                                                netlib-blas: JNI_OnLoad: dlopen(libblas.so.3) failed: libblas.so.3: cannot open shared object file: No such file or directory
+[Stage 1324:============================>                           (4 + 2) / 8][Stage 1324:==========================================>             (6 + 2) / 8]                                                                                [Stage 2160:>                                                       (0 + 2) / 8][Stage 2160:===================================>                    (5 + 2) / 8]                                                                                {'model': 'Logistic regression', 'val_pr_auc': 0.35702238884058346, 'test_pr_auc': 0.33475351011350135, 'test_roc_auc': 0.886834332468468, 'threshold': 0.19357579455755192, 'precision': 0.28323165095211683, 'recall': 0.5257378174330817, 'f1': 0.3681364892466659, 'fit_seconds': 16.6}
+[Stage 3350:>                                                       (0 + 2) / 8][Stage 3350:==============>                                         (2 + 2) / 8][Stage 3350:============================>                           (4 + 2) / 8][Stage 3350:==========================================>             (6 + 2) / 8]                                                                                [Stage 3360:============================>                           (4 + 2) / 8][Stage 3360:==========================================>             (6 + 2) / 8]                                                                                [Stage 3370:==============>                                         (2 + 2) / 8][Stage 3370:============================>                           (4 + 2) / 8][Stage 3370:==========================================>             (6 + 2) / 8]                                                                                [Stage 3380:==============>                                         (2 + 2) / 8][Stage 3380:============================>                           (4 + 2) / 8][Stage 3380:==========================================>             (6 + 2) / 8]                                                                                [Stage 3390:==============>                                         (2 + 2) / 8][Stage 3390:============================>                           (4 + 2) / 8][Stage 3390:===================================>                    (5 + 2) / 8][Stage 3390:==========================================>             (6 + 2) / 8]                                                                                [Stage 3400:>                                                       (0 + 2) / 8][Stage 3400:==============>                                         (2 + 2) / 8][Stage 3400:============================>                           (4 + 2) / 8][Stage 3400:==========================================>             (6 + 2) / 8]                                                                                [Stage 3410:>                                                       (0 + 2) / 8][Stage 3410:==============>                                         (2 + 2) / 8][Stage 3410:============================>                           (4 + 2) / 8][Stage 3410:==========================================>             (6 + 2) / 8]                                                                                [Stage 3420:>                                                       (0 + 2) / 8][Stage 3420:==============>                                         (2 + 2) / 8][Stage 3420:=====================>                                  (3 + 2) / 8][Stage 3420:============================>                           (4 + 2) / 8][Stage 3420:===================================>                    (5 + 2) / 8][Stage 3420:==========================================>             (6 + 2) / 8]                                                                                [Stage 3430:==========================================>             (6 + 2) / 8]                                                                                [Stage 4408:============================>                           (4 + 2) / 8][Stage 4408:==========================================>             (6 + 2) / 8]                                                                                {'model': 'Random forest', 'val_pr_auc': 0.3643092223604605, 'test_pr_auc': 0.34925536095118886, 'test_roc_auc': 0.9003595565568181, 'threshold': 0.19139673470972046, 'precision': 0.31723716381418093, 'recall': 0.5343170899107755, 'f1': 0.39810790079263614, 'fit_seconds': 27.2}
+[Stage 4601:==========================================>             (6 + 2) / 8]                                                                                {'model': 'Gradient-boosted trees', 'val_pr_auc': 0.36690770198634937, 'test_pr_auc': 0.35070806033793156, 'test_roc_auc': 0.9016342003970118, 'threshold': 0.1912837596405743, 'precision': 0.3001432664756447, 'recall': 0.5751544269045985, 'f1': 0.39444575194163334, 'fit_seconds': 34.8}
+{
+  "panel_build_s": 64.2,
+  "panel_rows": 218478,
+  "features": 22,
+  "executors": [
+    {
+      "id": "1",
+      "host": "172.31.33.190:43505",
+      "cores": 2,
+      "tasks": 6377,
+      "task_ms": 243767,
+      "shuffle_read_bytes": 284395697,
+      "shuffle_write_bytes": 267689816
+    },
+    {
+      "id": "0",
+      "host": "172.31.39.143:37011",
+      "cores": 2,
+      "tasks": 452,
+      "task_ms": 34102,
+      "shuffle_read_bytes": 17790258,
+      "shuffle_write_bytes": 27459345
+    }
+  ]
+}

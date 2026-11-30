@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.ppk
+*.pem
+.env
+cluster/worker_ids.txt
