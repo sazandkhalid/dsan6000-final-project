@@ -10,8 +10,9 @@ from pyspark.ml.feature import VectorAssembler, StandardScaler
 from pyspark.ml.classification import LogisticRegression, RandomForestClassifier, GBTClassifier
 from pyspark.ml.functions import vector_to_array
 from common import get_spark, executors, OUT
-from panel import build_panel, FEATURES
+from panel import build_panel, FEATURES, MIN_EVENTS, TRAIN_END, VAL_END
 from evaluation import evaluate
+from tracking import log_run, estimator_params
 
 timing = {}
 spark = get_spark("acled-model")
@@ -28,12 +29,17 @@ print(balance)
 parts = {s: panel.filter(F.col("split") == s) for s in ["train", "val", "test"]}
 
 results = []
+rows = dict(zip(balance["split"], balance["rows"]))
+shared = dict(features=len(FEATURES), min_events=MIN_EVENTS, train_end=TRAIN_END, val_end=VAL_END,
+              **{f"{s}_rows": int(rows.get(s, 0)) for s in ["train", "val", "test"]})
+tags = {"spark_master": spark.sparkContext.master, "spark_app_id": spark.sparkContext.applicationId}
 # naive baselines (no fitting)
 for name, col in [("Baseline: spike persists", F.col("is_spike_now")),
                   ("Baseline: recent/threshold ratio",
                    F.col("violent") / (F.col("threshold") + 1))]:
     scored = {s: parts[s].select("label", col.cast("double").alias("score")) for s in ["val", "test"]}
     results.append(evaluate(name, scored["val"], scored["test"], 0.0))
+    log_run(name, dict(shared, kind="baseline"), results[-1], tags)   # no-op without MLflow
 
 asm = VectorAssembler(inputCols=FEATURES, outputCol="raw_features")
 scale = StandardScaler(inputCol="raw_features", outputCol="features", withMean=True)
@@ -49,6 +55,7 @@ for name, est in models.items():
     score = lambda d: m.transform(d).select(
         "label", vector_to_array("probability")[1].alias("score"))
     results.append(evaluate(name, score(parts["val"]), score(parts["test"]), fit_s))
+    log_run(name, dict(shared, kind=type(est).__name__, **estimator_params(est)), results[-1], tags)
     last = m.stages[-1]
     values = last.coefficients if name.startswith("Logistic") else last.featureImportances
     imp = sorted(zip(FEATURES, [float(v) for v in values.toArray()]), key=lambda x: -abs(x[1]))

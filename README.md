@@ -13,7 +13,8 @@ sub-national (admin1) region over the next month?
 | `src/inspect_data.py` | Schema check of the two S3 copies (local mode) |
 | `src/eda.py` | EDA stage: distributions and data quality |
 | `src/panel.py` | Region-month panel, features, label and time split |
-| `src/evaluation.py` | PR-AUC, ROC-AUC, validation threshold, precision/recall/F1 |
+| `src/evaluation.py` | PR-AUC, average precision, ROC-AUC, validation threshold, precision/recall/F1 |
+| `src/tracking.py` | Optional MLflow logging of each model's params, metrics and fit time |
 | `src/model.py` | Baselines and MLlib models on the panel |
 | `src/synthetic.py` | Small fake ACLED-shaped dataset for local testing |
 | `src/scaling.py` | Timing with 2 and 4 executor cores |
@@ -69,6 +70,27 @@ SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python model.
 `ACLED_OUT` keeps test outputs out of `results/`. Synthetic numbers mean nothing:
 this only checks that code runs.
 
+## Tracking runs with MLflow (optional)
+
+```bash
+pip install mlflow
+cd src
+python model.py                                             # logs one MLflow run per model
+cd .. && mlflow ui --backend-store-uri sqlite:///mlruns/mlflow.db   # browse at http://127.0.0.1:5000
+```
+
+`model.py` calls `tracking.log_run` after each model. Each MLflow run holds the model's
+settings (hyperparameters, split dates, row counts), every number from `evaluate()`
+including `fit_seconds`, and the Spark master and application ID as tags.
+
+- Without `mlflow` installed, or with `MLFLOW_DISABLE=1`, nothing is logged and the
+  pipeline runs as before. A tracking error prints a `[tracking]` warning and the run goes on.
+- Runs go to a SQLite file, `mlruns/mlflow.db` (git-ignored). Set `MLFLOW_TRACKING_URI` to
+  use another store or a tracking server, and `MLFLOW_EXPERIMENT_NAME` to change the
+  experiment (default `acled-escalation`).
+- Local test runs are logged too. Use `MLFLOW_DISABLE=1` or a separate
+  `MLFLOW_EXPERIMENT_NAME` to keep synthetic numbers apart from real ones.
+
 ## Method
 
 | Step | Choice | Where |
@@ -81,7 +103,7 @@ this only checks that code runs.
 | Label | next month above 12-month mean + 1 SD, and at least 5 events | `model.py` lines 61-62 |
 | Features | 19 log-transformed counts, ratio, spike-now flag, month (22) | `model.py` lines 64-69 |
 | Split by target month | train to 2021, validate 2022, test Jan 2023 to Aug 2025 | `model.py` lines 71-73 |
-| Threshold | best validation F1 | `model.py` lines 97-102 |
+| Threshold | best validation F1 over the 50th-99th score percentiles, one Spark aggregation | `evaluation.py`, `best_threshold` |
 | Baselines | spike persists; violent / (threshold + 1) | `model.py` lines 110-116 |
 | Models | logistic regression, random forest, gradient-boosted trees | `model.py` lines 118-135 |
 
@@ -90,7 +112,10 @@ this only checks that code runs.
 - **Persistence baseline PR-AUC.** `model_metrics.csv` shows 0.270, which comes
   from Spark's linear interpolation of the precision-recall curve. For a yes/no
   score, average precision is 0.172. `make_reports.py` (lines 130-135) applies
-  this correction, and the Spark report shows 0.172.
+  this correction, and the Spark report shows 0.172. New runs of `model.py` also write
+  `val_avg_precision` and `test_avg_precision` (average precision computed in Spark for
+  every model, `evaluation.py`, `avg_precision`). The files in `results/` predate these
+  columns, and `make_reports.py` still uses its own correction.
 - **`spark.locality.wait`.** The EDA run, the first model run and the scaling runs
   used 3s. The second model run used 0s, which is now the default in
   `common.py`. Set `LOCALITY_WAIT=3s` to use the earlier value.
