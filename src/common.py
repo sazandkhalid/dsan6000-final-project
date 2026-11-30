@@ -2,13 +2,19 @@
 import json, os, socket, time, urllib.request
 from pyspark.sql import SparkSession, functions as F
 
-DATA_URI = "s3a://dsan6000-data/acled-events/"  # partitioned by year
+DATA_URI = os.environ.get("ACLED_DATA", "s3a://dsan6000-data/acled-events/")  # partitioned by year
+LOCAL = os.environ.get("SPARK_LOCAL") == "1"   # local[*] test mode, e.g. with synthetic.py data
 VIOLENT = ["Battles", "Explosions/Remote violence", "Violence against civilians"]
-OUT = os.path.join(os.path.dirname(__file__), "..", "results")
+OUT = os.environ.get("ACLED_OUT", os.path.join(os.path.dirname(__file__), "..", "results"))
 os.makedirs(OUT, exist_ok=True)
 
 
 def get_spark(name, cores_max=4):
+    if LOCAL:   # laptop / CI test run: no cluster, no S3
+        spark = (SparkSession.builder.appName(name).master("local[*]")
+                 .config("spark.sql.shuffle.partitions", 8).getOrCreate())
+        spark.sparkContext.setLogLevel("ERROR")
+        return spark
     ip = socket.gethostbyname(socket.gethostname())
     spark = (SparkSession.builder.appName(name)
              .master(f"spark://{ip}:7077")
@@ -34,6 +40,8 @@ def get_spark(name, cores_max=4):
 
 def executors(spark):
     """Worker executors (driver excluded), from the Spark UI REST API."""
+    if LOCAL:
+        return []
     url = f"{spark.sparkContext.uiWebUrl}/api/v1/applications/{spark.sparkContext.applicationId}/executors"
     data = json.load(urllib.request.urlopen(url, timeout=10))
     return [e for e in data if e["id"] != "driver"]

@@ -12,7 +12,10 @@ sub-national (admin1) region over the next month?
 | `src/common.py` | Spark session settings, data loading, cleaning |
 | `src/inspect_data.py` | Schema check of the two S3 copies (local mode) |
 | `src/eda.py` | EDA stage: distributions and data quality |
-| `src/model.py` | Region-month panel, labels, baselines, MLlib models |
+| `src/panel.py` | Region-month panel, features, label and time split |
+| `src/evaluation.py` | PR-AUC, ROC-AUC, validation threshold, precision/recall/F1 |
+| `src/model.py` | Baselines and MLlib models on the panel |
+| `src/synthetic.py` | Small fake ACLED-shaped dataset for local testing |
 | `src/scaling.py` | Timing with 2 and 4 executor cores |
 | `src/verify_pandas.py` | Recomputes data counts and the persistence baseline without Spark |
 | `src/make_reports.py` | Builds the two PDF reports from the saved outputs |
@@ -52,6 +55,19 @@ script creates either one.
 
 The workers shut themselves down after 3 hours, which terminates them. Their IDs
 are written to `cluster/worker_ids.txt`. Stop the master instance by hand.
+
+## Testing locally (no cluster, no S3)
+
+```bash
+pip install pyspark pandas pyarrow
+cd src
+python synthetic.py /tmp/acled-synth
+SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python model.py
+```
+
+`SPARK_LOCAL=1` runs Spark in `local[*]` mode, `ACLED_DATA` points at the data and
+`ACLED_OUT` keeps test outputs out of `results/`. Synthetic numbers mean nothing:
+this only checks that code runs.
 
 ## Method
 
