@@ -4,3 +4,5 @@ __pycache__/
 *.pem
 .env
 cluster/worker_ids.txt
+mlruns/
+mlflow.db
