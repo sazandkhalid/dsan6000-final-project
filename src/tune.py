@@ -33,7 +33,6 @@ from pyspark.ml.feature import VectorAssembler, StandardScaler
 from pyspark.ml.classification import LogisticRegression, RandomForestClassifier, GBTClassifier
 from pyspark.ml.functions import vector_to_array
 
-import evaluation
 from common import get_spark, OUT
 from panel import build_panel, FEATURES
 from evaluation import evaluate
@@ -86,12 +85,9 @@ def expand(grid):
 def average_precision(df):
     """Average precision of `score` for `label` (tied scores count as one threshold).
 
-    Uses evaluation.average_precision if that module provides one, so the metric stays in
-    step with the rest of the project; otherwise computes it here.
+    Same definition as sklearn.metrics.average_precision_score. Kept local so this script
+    does not depend on changes to evaluation.py that are still in review.
     """
-    shared = getattr(evaluation, "average_precision", None)
-    if shared is not None:
-        return float(shared(df))
     g = (df.groupBy("score").agg(F.sum("label").alias("pos"), F.count("*").alias("n"))
            .toPandas().sort_values("score", ascending=False))
     total = g.pos.sum()
