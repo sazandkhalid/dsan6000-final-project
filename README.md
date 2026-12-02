@@ -19,6 +19,7 @@ sub-national (admin1) region over the next month?
 | `src/experiments.py` | Calm vs already-violent results, momentum vs process feature sets |
 | `src/error_analysis.py` | GBT errors on the test period by region, country and month, with a map |
 | `src/horizons.py` | Persistence baseline and GBT for labels 1, 3 and 6 months ahead |
+| `src/tune.py` | Hyperparameter grids and class weights, selected on the 2022 validation year |
 | `src/synthetic.py` | Small fake ACLED-shaped dataset for local testing |
 | `src/scaling.py` | Timing with 2 and 4 executor cores |
 | `src/verify_pandas.py` | Recomputes data counts and the persistence baseline without Spark |
@@ -48,6 +49,7 @@ cd src
 python eda.py
 python model.py
 python experiments.py
+python tune.py                     # optional: tuning, see "Tuning" below
 python scaling.py 2
 python scaling.py 4
 python verify_pandas.py > ../logs/verify.log
@@ -103,6 +105,49 @@ Precision is blank where a group had no alerts, recall where it had no spikes.
   below), so `test_avg_precision` holds the corrected value and the plot uses it.
 - The spike threshold is always mean + 1 SD of months t-11..t, also for h = 3 and 6.
 
+## Tuning
+
+`tune.py` fits every grid point on the training months (target month to 2021) and
+picks the one with the best average precision on the 2022 validation year. It never
+uses random folds or `CrossValidator`, which would train on months that come after
+the ones being scored. MLlib's `TrainValidationSplit` only offers a random split, so
+the script fits the candidates from a thread pool instead (`--parallelism`, default
+4, the same idea as `TrainValidationSplit(parallelism=4)`).
+
+| Family | Grid | Points |
+|---|---|---|
+| Logistic regression | `regParam` {0, 0.001, 0.01, 0.1} x `elasticNetParam` {0, 0.5, 1} | 12 |
+| Random forest | `numTrees` {100, 200} x `maxDepth` {6, 8, 10} | 6 |
+| Gradient-boosted trees | `maxDepth` {3, 5, 7} x `maxIter` {50, 100, 200} x `stepSize` {0.05, 0.1} | 18 |
+
+Each grid runs twice: without class weights and with a `weightCol` of
+inverse-class-frequency weights, `n / (2 * n_class)`, counted on train only. That is
+72 fits in total. Only the selected model of each family is scored on test.
+
+```bash
+cd src
+python tune.py                           # everything
+python tune.py --models gbt              # one family: lr, rf, gbt (comma-separated)
+python tune.py --weights none            # none | weighted | both
+python tune.py --parallelism 2
+python tune.py --quick                   # tiny grid, checks that the code runs
+```
+
+`TUNE_MODELS`, `TUNE_PARALLELISM`, `TUNE_WEIGHTS` and `TUNE_QUICK=1` do the same as
+the flags. Outputs go to `results/` (or `$ACLED_OUT`):
+
+- `tuning_grid.csv`: one row per fit (model, params, weighted, validation average
+  precision in `val_pr_auc`, fit seconds). It is rewritten after every fit, so an
+  interrupted run keeps what finished.
+- `tuning_best.csv`: the selected model of each family with the `evaluate()` test
+  metrics, plus the best validation score with and without weights.
+- `tuning_run.json`: settings, class weights and timings.
+
+Fit seconds are wall-clock times while other candidates were fitting, so they are
+not comparable with the single-fit times in `model_metrics.csv`. The workers shut
+down 3 hours after launch: start the cluster fresh before a full run, or run one
+family at a time.
+
 ## Testing locally (no cluster, no S3)
 
 ```bash
@@ -112,6 +157,7 @@ python synthetic.py /tmp/acled-synth
 SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python model.py
 SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python error_analysis.py --quick
 SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python horizons.py --quick
+SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python tune.py --quick
 ```
 
 `SPARK_LOCAL=1` runs Spark in `local[*]` mode, `ACLED_DATA` points at the data and
@@ -235,7 +281,8 @@ Reading the metrics:
 
 ## Limitations
 
-- No hyperparameter tuning yet.
+- Tuning (`tune.py`) has only been run on synthetic data so far; the reported model
+  scores still use the untuned settings in `model.py`.
 - The spike definition (1 SD, 5-event floor) is one choice; others are untested.
 - Country coverage expands over time (notably 2010, 2018 and 2020).
 - The speed-up figure comes from one small job with three timed runs per setting.
