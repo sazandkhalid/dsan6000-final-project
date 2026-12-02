@@ -82,17 +82,6 @@ def purge(panel, h):
     return panel.filter(ok)
 
 
-def average_precision_binary(test):
-    """Average precision of a yes/no score (Spark's PR-AUC interpolates and overstates it)."""
-    r = test.agg(F.sum(((F.col("score") == 1) & (F.col("label") == 1)).cast("int")).alias("tp"),
-                 F.sum((F.col("score") == 1).cast("int")).alias("p"),
-                 F.sum("label").alias("pos"), F.count("*").alias("n")).first()
-    if not r.p or not r.pos:
-        return float("nan")
-    prec1, rec1 = r.tp / r.p, r.tp / r.pos
-    return rec1 * prec1 + (1 - rec1) * (r.pos / r.n)
-
-
 def run_horizon(spark, h, trees, do_purge):
     panel = build_panel(spark, horizon=h).repartition(8).cache()
     check_no_leakage(panel, h)
@@ -109,7 +98,7 @@ def run_horizon(spark, h, trees, do_purge):
     scored = {s: parts[s].select("label", F.col("is_spike_now").cast("double").alias("score"))
               for s in ["val", "test"]}
     res = evaluate(BASELINE, scored["val"], scored["test"], 0.0)
-    out.append(dict(common, **res, test_avg_precision=average_precision_binary(scored["test"])))
+    out.append(dict(common, **res))   # evaluate() includes test_avg_precision
 
     asm = VectorAssembler(inputCols=FEATURES, outputCol="raw_features")
     scale = StandardScaler(inputCol="raw_features", outputCol="features", withMean=True)
@@ -120,7 +109,7 @@ def run_horizon(spark, h, trees, do_purge):
     score = lambda d: m.transform(d).select(
         "label", vector_to_array("probability")[1].alias("score"))
     res = evaluate(GBT, score(parts["val"]), score(parts["test"]), fit_s)
-    out.append(dict(common, **res, test_avg_precision=res["test_pr_auc"]))
+    out.append(dict(common, **res))
     panel.unpersist()
     return out
 

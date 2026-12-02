@@ -158,6 +158,7 @@ SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python model.
 SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python error_analysis.py --quick
 SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python horizons.py --quick
 SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python tune.py --quick
+SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python experiments.py --quick
 ```
 
 `SPARK_LOCAL=1` runs Spark in `local[*]` mode, `ACLED_DATA` points at the data and
