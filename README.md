@@ -17,6 +17,8 @@ sub-national (admin1) region over the next month?
 | `src/tracking.py` | Optional MLflow logging of each model's params, metrics and fit time |
 | `src/model.py` | Baselines and MLlib models on the panel |
 | `src/experiments.py` | Calm vs already-violent results, momentum vs process feature sets |
+| `src/error_analysis.py` | GBT errors on the test period by region, country and month, with a map |
+| `src/horizons.py` | Persistence baseline and GBT for labels 1, 3 and 6 months ahead |
 | `src/synthetic.py` | Small fake ACLED-shaped dataset for local testing |
 | `src/scaling.py` | Timing with 2 and 4 executor cores |
 | `src/verify_pandas.py` | Recomputes data counts and the persistence baseline without Spark |
@@ -59,6 +61,48 @@ script creates either one.
 The workers shut themselves down after 3 hours, which terminates them. Their IDs
 are written to `cluster/worker_ids.txt`. Stop the master instance by hand.
 
+## Error analysis and longer horizons
+
+Both scripts fit the GBT with the `model.py` settings and write to `results/` (or
+`ACLED_OUT`). Run them from `src/` on the master, after `start_cluster.sh`:
+
+```bash
+python error_analysis.py     # where the GBT alerts go wrong
+python horizons.py           # label 1, 3 and 6 months ahead
+```
+
+Add `--quick` to either one for a test run with 10 trees instead of 50.
+
+`error_analysis.py` takes the threshold that `evaluate()` picks on validation and marks
+every test row as hit, false alarm, missed spike or true negative.
+
+| Output | Contents |
+|---|---|
+| `errors_by_region.csv` | One row per (country, admin1), most errors first, with the average event latitude/longitude |
+| `errors_by_country.csv` | The same counts per country |
+| `errors_by_month.csv` | The same counts per target month |
+| `errors_by_history.csv` | Calm regions against already violent ones |
+| `errors_metrics.csv` | Threshold and scores of this fit |
+| `errors_map.png` | False alarms and missed spikes per region |
+
+A row is "calm" when the region had no spike month in the 12 months up to the feature
+month, and "violent" otherwise. The region, country and month tables split false alarms
+and missed spikes the same way (`false_alarms_calm`, `missed_spikes_violent`, ...).
+Precision is blank where a group had no alerts, recall where it had no spikes.
+
+`horizons.py` writes `horizons.csv` (one row per horizon and model) and
+`horizons_pr_auc.png`. Other options: `--horizons 1 2 3` and `--purge`.
+
+- Before fitting, it checks for each horizon that the target month is the feature month
+  plus h, that no training target month falls in the validation or test period, and that
+  the label is the count in the target month. It stops if a check fails.
+- For h > 1, the first h-1 target months of validation and of test have a feature month
+  before the previous period ended. No label is shared, but the model has seen labels
+  from months after those rows' feature month. `--purge` drops those rows.
+- `test_pr_auc` is Spark's value. For the yes/no persistence baseline it is too high (see
+  below), so `test_avg_precision` holds the corrected value and the plot uses it.
+- The spike threshold is always mean + 1 SD of months t-11..t, also for h = 3 and 6.
+
 ## Testing locally (no cluster, no S3)
 
 ```bash
@@ -66,6 +110,8 @@ pip install pyspark pandas pyarrow
 cd src
 python synthetic.py /tmp/acled-synth
 SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python model.py
+SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python error_analysis.py --quick
+SPARK_LOCAL=1 ACLED_DATA=/tmp/acled-synth ACLED_OUT=/tmp/acled-out python horizons.py --quick
 ```
 
 `SPARK_LOCAL=1` runs Spark in `local[*]` mode, `ACLED_DATA` points at the data and
