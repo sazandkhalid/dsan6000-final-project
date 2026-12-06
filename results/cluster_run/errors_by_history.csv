@@ -1,0 +1,3 @@
+history,rows,spikes,alerts,hits,false_alarms,missed_spikes,true_negatives,mean_score,errors,precision,recall,false_alarm_share
+calm (no spike in past 12 months),35179,501,460,94,366,407,34312,0.0345,773,0.2043,0.1876,0.7957
+violent (spike in past 12 months),13668,2413,5066,1573,3493,840,7762,0.1795,4333,0.3105,0.6519,0.6895

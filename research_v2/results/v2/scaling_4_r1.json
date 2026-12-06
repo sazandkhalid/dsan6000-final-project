@@ -1,0 +1,9 @@
+{
+  "cores": 4,
+  "workers": 2,
+  "repeat": 1,
+  "text_s": 298.3,
+  "panel_s": 27.7,
+  "gbt_fit_s": 77.6,
+  "total_s": 403.6
+}

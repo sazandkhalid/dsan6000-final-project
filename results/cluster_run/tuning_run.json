@@ -1,0 +1,28 @@
+{
+  "models": [
+    "lr",
+    "rf",
+    "gbt"
+  ],
+  "parallelism": 4,
+  "weights": "both",
+  "quick": false,
+  "selection_metric": "average precision on validation (2022)",
+  "class_weights": {
+    "1.0": 11.808936103733792,
+    "0.0": 0.5221064119300718
+  },
+  "rows_per_split": {
+    "val": 18453,
+    "test": 48847,
+    "train": 151178
+  },
+  "candidates": 72,
+  "prep_seconds": 109.3,
+  "family_seconds": {
+    "lr": 173.7,
+    "rf": 431.0,
+    "gbt": 3876.4
+  },
+  "total_seconds": 4619.0
+}

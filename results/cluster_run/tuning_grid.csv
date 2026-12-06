@@ -1,0 +1,73 @@
+model,params,weighted,val_pr_auc,fit_seconds
+Logistic regression,"{""elasticNetParam"": 0.0, ""regParam"": 0.001}",False,0.35761322676337687,29.6
+Logistic regression,"{""elasticNetParam"": 0.5, ""regParam"": 0.0}",False,0.3567241747119396,39.8
+Logistic regression,"{""elasticNetParam"": 1.0, ""regParam"": 0.0}",False,0.3567219951428749,39.7
+Logistic regression,"{""elasticNetParam"": 0.0, ""regParam"": 0.0}",False,0.3567207708602395,40.0
+Logistic regression,"{""elasticNetParam"": 0.5, ""regParam"": 0.001}",False,0.3560765280860037,54.3
+Logistic regression,"{""elasticNetParam"": 0.0, ""regParam"": 0.01}",False,0.35264665352754554,13.2
+Logistic regression,"{""elasticNetParam"": 1.0, ""regParam"": 0.001}",False,0.35063476500449,54.3
+Logistic regression,"{""elasticNetParam"": 0.5, ""regParam"": 0.01}",False,0.3445179627203292,29.8
+Logistic regression,"{""elasticNetParam"": 1.0, ""regParam"": 0.01}",False,0.3430466775542196,45.5
+Logistic regression,"{""elasticNetParam"": 0.0, ""regParam"": 0.1}",False,0.328093150650204,6.5
+Logistic regression,"{""elasticNetParam"": 0.5, ""regParam"": 0.1}",False,0.31011498123396275,11.5
+Logistic regression,"{""elasticNetParam"": 1.0, ""regParam"": 0.1}",False,0.06129084701674525,1.5
+Logistic regression,"{""elasticNetParam"": 0.0, ""regParam"": 0.01}",True,0.3336309554035956,10.5
+Logistic regression,"{""elasticNetParam"": 0.0, ""regParam"": 0.001}",True,0.3299777787268657,14.6
+Logistic regression,"{""elasticNetParam"": 0.5, ""regParam"": 0.001}",True,0.32890754267537753,43.6
+Logistic regression,"{""elasticNetParam"": 1.0, ""regParam"": 0.001}",True,0.3283677794315438,45.1
+Logistic regression,"{""elasticNetParam"": 0.5, ""regParam"": 0.01}",True,0.32666034526375787,22.9
+Logistic regression,"{""elasticNetParam"": 0.0, ""regParam"": 0.0}",True,0.3265814894545587,21.9
+Logistic regression,"{""elasticNetParam"": 0.5, ""regParam"": 0.0}",True,0.3265814811829498,21.9
+Logistic regression,"{""elasticNetParam"": 1.0, ""regParam"": 0.0}",True,0.3265814811829498,21.1
+Logistic regression,"{""elasticNetParam"": 1.0, ""regParam"": 0.01}",True,0.32294517869969225,33.7
+Logistic regression,"{""elasticNetParam"": 0.0, ""regParam"": 0.1}",True,0.3079536459727522,4.5
+Logistic regression,"{""elasticNetParam"": 0.5, ""regParam"": 0.1}",True,0.2996269125878148,9.0
+Logistic regression,"{""elasticNetParam"": 1.0, ""regParam"": 0.1}",True,0.2813525583656452,17.5
+Random forest,"{""maxDepth"": 8, ""numTrees"": 200}",False,0.37038750639497986,121.3
+Random forest,"{""maxDepth"": 10, ""numTrees"": 200}",False,0.3699334526714325,163.2
+Random forest,"{""maxDepth"": 10, ""numTrees"": 100}",False,0.36901545438415384,95.5
+Random forest,"{""maxDepth"": 8, ""numTrees"": 100}",False,0.3690002805940139,79.6
+Random forest,"{""maxDepth"": 6, ""numTrees"": 200}",False,0.3654374207812955,59.5
+Random forest,"{""maxDepth"": 6, ""numTrees"": 100}",False,0.36513382542645806,48.2
+Random forest,"{""maxDepth"": 8, ""numTrees"": 200}",True,0.35431796582657704,122.2
+Random forest,"{""maxDepth"": 6, ""numTrees"": 200}",True,0.3505706167071447,74.2
+Random forest,"{""maxDepth"": 6, ""numTrees"": 100}",True,0.34929841622073465,113.6
+Random forest,"{""maxDepth"": 8, ""numTrees"": 100}",True,0.342745151440294,146.8
+Random forest,"{""maxDepth"": 10, ""numTrees"": 200}",True,0.34187225958408257,171.0
+Random forest,"{""maxDepth"": 10, ""numTrees"": 100}",True,0.3228314981028938,118.4
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 200, ""stepSize"": 0.1}",False,0.3785819591271073,380.1
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 100, ""stepSize"": 0.1}",False,0.37458804932817386,212.4
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 200, ""stepSize"": 0.05}",False,0.37197799295792244,380.6
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 100, ""stepSize"": 0.05}",False,0.3708430422414907,289.0
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 50, ""stepSize"": 0.05}",False,0.36889524800444534,114.4
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 50, ""stepSize"": 0.05}",False,0.36843060763737595,157.4
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 50, ""stepSize"": 0.1}",False,0.36834463546358787,157.6
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 200, ""stepSize"": 0.05}",False,0.3674771076882015,582.6
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 50, ""stepSize"": 0.1}",False,0.36742599495068,115.5
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 100, ""stepSize"": 0.05}",False,0.3668588718052457,211.8
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 100, ""stepSize"": 0.1}",False,0.3608967627344378,289.6
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 200, ""stepSize"": 0.1}",False,0.3566236875798292,583.5
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 100, ""stepSize"": 0.05}",False,0.34556818330262007,453.0
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 50, ""stepSize"": 0.05}",False,0.34357570457184383,200.2
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 50, ""stepSize"": 0.1}",False,0.34296769798302695,200.7
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 200, ""stepSize"": 0.05}",False,0.34264507410582495,1130.9
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 100, ""stepSize"": 0.1}",False,0.33331706179473325,452.3
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 200, ""stepSize"": 0.1}",False,0.3291457344907263,1134.1
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 50, ""stepSize"": 0.05}",True,0.3718484084262691,134.5
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 50, ""stepSize"": 0.1}",True,0.3673435068487221,134.1
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 200, ""stepSize"": 0.05}",True,0.3614971353897283,566.5
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 100, ""stepSize"": 0.05}",True,0.3614851428499228,302.8
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 50, ""stepSize"": 0.05}",True,0.3604478829173677,257.8
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 200, ""stepSize"": 0.1}",True,0.3544119614891066,566.4
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 100, ""stepSize"": 0.1}",True,0.35228811137124577,224.0
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 50, ""stepSize"": 0.1}",True,0.3511542947383155,258.7
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 200, ""stepSize"": 0.05}",True,0.34325042617843143,750.7
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 100, ""stepSize"": 0.1}",True,0.34260051507539113,304.6
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 100, ""stepSize"": 0.05}",True,0.33472851898230255,221.8
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 50, ""stepSize"": 0.1}",True,0.33006964986146853,108.2
+Gradient-boosted trees,"{""maxDepth"": 3, ""maxIter"": 50, ""stepSize"": 0.05}",True,0.32994751023783075,107.7
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 100, ""stepSize"": 0.05}",True,0.32752252641111157,529.3
+Gradient-boosted trees,"{""maxDepth"": 5, ""maxIter"": 200, ""stepSize"": 0.1}",True,0.31870202772452555,751.0
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 200, ""stepSize"": 0.05}",True,0.3141268990091585,769.2
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 100, ""stepSize"": 0.1}",True,0.3073474857070886,528.3
+Gradient-boosted trees,"{""maxDepth"": 7, ""maxIter"": 200, ""stepSize"": 0.1}",True,0.2888149235973677,768.7
