@@ -13,8 +13,13 @@
 The decision threshold is always the one chosen on the whole validation set, so
 precision/recall/F1 for a segment answer "how does the deployed model do on these rows".
 
+Metrics: test_pr_auc is Spark's areaUnderPR, which joins PR points with straight lines and
+inflates yes/no baselines. test_avg_precision is average precision (step function, same as
+model.py and horizons.py); quote that one. Both are kept so the difference is visible.
+
 Outputs in $ACLED_OUT: calm_split_counts.csv, calm_split_metrics.csv,
-feature_set_metrics.csv, feature_set_importance.csv, experiments_run.json
+feature_set_metrics.csv, feature_set_importance.csv, experiments_run.json,
+test_scores.csv.gz (every model's test-period score per region-month, to recompute any metric)
 """
 import argparse, json, time
 import pandas as pd
@@ -92,12 +97,15 @@ def segment_rows(name, thr, test, overall):
             both = 0 < pos < n
             prec, rec, f1 = ev.prf(df, thr)
             m = dict(test_pr_auc=ev.pr_auc(df) if both else float("nan"),
+                     test_avg_precision=ev.avg_precision(df) if pos else float("nan"),
                      test_roc_auc=ev.roc_auc(df) if both else float("nan"),
                      precision=prec, recall=rec, f1=f1)
         rate = pos / n if n else float("nan")
         return dict(model=name, definition=definition, segment=segment, rows=n, positives=pos,
                     positive_rate=rate, test_pr_auc=m["test_pr_auc"],
+                    test_avg_precision=m["test_avg_precision"],
                     pr_auc_over_rate=m["test_pr_auc"] / rate if pos else float("nan"),
+                    ap_over_rate=m["test_avg_precision"] / rate if pos else float("nan"),
                     test_roc_auc=m["test_roc_auc"], precision=m["precision"],
                     recall=m["recall"], f1=m["f1"], threshold=thr)
 
@@ -143,10 +151,14 @@ def main():
     print(counts.drop(columns="description").to_string(index=False), flush=True)
     panel_s = round(time.time() - t0, 1)
 
+    keys = ["country", "admin1", "month"]
+    saved = {}   # model label -> test scores, sorted by keys; written to test_scores.csv.gz
+
     def run(name, score_of, fit_s=0.0):
         """Score val and test, pick the threshold on validation, return segment metric rows."""
         val = score_of(parts["val"], ["label"])
-        test = score_of(parts["test"], ["label"] + flags).cache()
+        test = score_of(parts["test"], ["label"] + flags + keys).cache()
+        saved[name] = test.toPandas().sort_values(keys).reset_index(drop=True)
         overall = ev.evaluate(name, val, test.select("label", "score"), fit_s)
         rows = segment_rows(name, overall["threshold"], test, overall)
         for r in rows:
@@ -189,6 +201,14 @@ def main():
                           feature=f, group=feature_group(f), value=float(v))
                      for f, v in zip(features, values.toArray())]
     pd.DataFrame(sets).to_csv(f"{OUT}/feature_set_metrics.csv", index=False)
+
+    # one row per test region-month; one score column per model / feature set
+    names = list(saved)
+    base = saved[names[0]][keys + ["label"] + flags].copy()
+    for n in names:
+        assert saved[n][keys].equals(base[keys]) and saved[n].label.equals(base.label), n
+        base["score: " + n] = saved[n].score.round(6)
+    base.to_csv(f"{OUT}/test_scores.csv.gz", index=False)
     imps = pd.DataFrame(imps)
     imps["abs_rank"] = (imps.value.abs().groupby([imps.feature_set, imps.model])
                         .rank(ascending=False, method="first").astype(int))

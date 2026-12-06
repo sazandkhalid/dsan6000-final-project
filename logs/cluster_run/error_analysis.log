@@ -1,0 +1,71 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+:: loading settings :: url = jar:file:/home/ubuntu/acled-venv/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/ubuntu/.ivy2.5.2/cache
+The jars for the packages stored in: /home/ubuntu/.ivy2.5.2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-dc39a232-5944-4c3f-97d0-832e800b6590;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.5.0 in central
+	found software.amazon.awssdk#bundle;2.35.4 in central
+	found software.amazon.s3.analyticsaccelerator#analyticsaccelerator-s3;1.3.1 in central
+	found org.wildfly.openssl#wildfly-openssl;2.2.5.Final in central
+:: resolution report :: resolve 263ms :: artifacts dl 7ms
+	:: modules in use:
+	org.apache.hadoop#hadoop-aws;3.5.0 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;2.2.5.Final from central in [default]
+	software.amazon.awssdk#bundle;2.35.4 from central in [default]
+	software.amazon.s3.analyticsaccelerator#analyticsaccelerator-s3;1.3.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   4   |   0   |   0   |   0   ||   4   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-dc39a232-5944-4c3f-97d0-832e800b6590
+	confs: [default]
+	0 artifacts copied, 4 already retrieved (0kB/7ms)
+26/12/05 20:09:32 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/home/ubuntu/acled-venv/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[Stage 0:>                                                          (0 + 0) / 1][Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>    (0 + 4) / 5][Stage 2:>    (0 + 0) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:=>   (1 + 4) / 5][Stage 2:>    (0 + 0) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:==>  (2 + 3) / 5][Stage 2:>    (0 + 1) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:===> (3 + 2) / 5][Stage 2:>    (0 + 2) / 5][Stage 3:>    (0 + 0) / 5][Stage 1:====>(4 + 1) / 5][Stage 2:>    (0 + 3) / 5][Stage 3:>    (0 + 0) / 5][Stage 2:>                  (0 + 4) / 5][Stage 3:>                  (0 + 0) / 5][Stage 2:>    (0 + 4) / 5][Stage 3:>    (0 + 0) / 5][Stage 5:>    (0 + 0) / 1][Stage 2:=>   (1 + 4) / 5][Stage 3:>    (0 + 0) / 5][Stage 5:>    (0 + 0) / 1][Stage 2:==>  (2 + 3) / 5][Stage 3:>    (0 + 1) / 5][Stage 5:>    (0 + 0) / 1][Stage 2:===> (3 + 2) / 5][Stage 3:>    (0 + 2) / 5][Stage 5:>    (0 + 0) / 1][Stage 2:====>(4 + 1) / 5][Stage 3:>    (0 + 3) / 5][Stage 5:>    (0 + 0) / 1][Stage 2:====>(4 + 1) / 5][Stage 3:=>   (1 + 3) / 5][Stage 5:>    (0 + 0) / 1][Stage 3:===>               (1 + 4) / 5][Stage 5:>                  (0 + 0) / 1][Stage 3:=======>           (2 + 3) / 5][Stage 5:>                  (0 + 1) / 1]                                                                                [Stage 3:===========>       (3 + 2) / 5][Stage 7:>                  (0 + 2) / 5][Stage 3:===============>   (4 + 1) / 5][Stage 7:>                  (0 + 3) / 5][Stage 7:>                                                          (0 + 4) / 5][Stage 7:===>               (1 + 4) / 5][Stage 9:>                  (0 + 0) / 1][Stage 7:=======>           (2 + 3) / 5][Stage 9:>                  (0 + 1) / 1][Stage 7:===============>   (4 + 1) / 5][Stage 9:>                  (0 + 1) / 1][Stage 9:>                                                          (0 + 1) / 1][Stage 14:>                                                         (0 + 4) / 5][Stage 14:==================================>                       (3 + 2) / 5][Stage 14:==============================================>           (4 + 1) / 5][Stage 20:>                                                         (0 + 4) / 5][Stage 20:===========>                                              (1 + 4) / 5][Stage 20:=======================>                                  (2 + 3) / 5][Stage 20:==================================>                       (3 + 2) / 5][Stage 20:==============================================>           (4 + 1) / 5][Stage 27:>                                                         (0 + 4) / 5][Stage 27:===========>                                              (1 + 4) / 5][Stage 27:==================================>                       (3 + 2) / 5][Stage 35:>                                                         (0 + 4) / 5][Stage 35:===========>                                              (1 + 4) / 5][Stage 35:=======================>                                  (2 + 3) / 5][Stage 35:==============================================>           (4 + 1) / 5][Stage 44:>                                                         (0 + 4) / 8][Stage 44:=============================>                            (4 + 4) / 8][Stage 44:====================================>                     (5 + 3) / 8][Stage 53:>                                                         (0 + 4) / 8][Stage 53:=============================>                            (4 + 4) / 8][Stage 53:====================================>                     (5 + 3) / 8]                                                                                [Stage 81:>                                                         (0 + 4) / 8][Stage 81:=============================>                            (4 + 4) / 8][Stage 81:====================================>                     (5 + 3) / 8]                                                                                [Stage 90:=====================>                                    (3 + 4) / 8][Stage 90:=============================>                            (4 + 4) / 8]                                                                                [Stage 100:============================>                            (4 + 4) / 8][Stage 100:==========================================>              (6 + 2) / 8]                                                                                [Stage 110:==========================================>              (6 + 2) / 8]                                                                                [Stage 2100:>                                                       (0 + 4) / 8][Stage 2100:==============>                                         (2 + 4) / 8][Stage 2100:==========================================>             (6 + 2) / 8]                                                                                [Stage 2137:>                                                       (0 + 4) / 8][Stage 2137:============================>                           (4 + 4) / 8][Stage 2137:===================================>                    (5 + 3) / 8]                                                                                {'model': 'Gradient-boosted trees', 'val_pr_auc': 0.3731150703485974, 'test_pr_auc': 0.35110357604216086, 'test_roc_auc': 0.9015456601683021, 'threshold': 0.1934407758126625, 'precision': 0.3016648570394499, 'recall': 0.5720658888126287, 'f1': 0.39502369668246445, 'fit_seconds': 82.9, 'val_avg_precision': 0.3735369005028062, 'test_avg_precision': 0.3512694419712363}
+/home/ubuntu/acled-venv/lib/python3.14/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+[Stage 2364:>                                                       (0 + 4) / 5][Stage 2364:===========>                                            (1 + 4) / 5][Stage 2364:======================>                                 (2 + 3) / 5][Stage 2364:=================================>                      (3 + 2) / 5][Stage 2364:============================================>           (4 + 1) / 5]                                                                                /home/ubuntu/acled-venv/lib/python3.14/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+/home/ubuntu/acled-venv/lib/python3.14/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+/home/ubuntu/acled-venv/lib/python3.14/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+/home/ubuntu/acled-venv/lib/python3.14/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+wrote /home/ubuntu/acled-main/results/cluster_run/errors_by_region.csv (2074 rows)
+wrote /home/ubuntu/acled-main/results/cluster_run/errors_by_country.csv (183 rows)
+wrote /home/ubuntu/acled-main/results/cluster_run/errors_by_month.csv (32 rows)
+wrote /home/ubuntu/acled-main/results/cluster_run/errors_by_history.csv (2 rows)
+
+threshold 0.1934: 3859 false alarms, 1247 missed spikes, 1667 hits
+
+Calm vs violent history:
+                           history  rows  spikes  alerts  hits  false_alarms  missed_spikes  precision  recall
+calm (no spike in past 12 months) 35179     501     460    94           366            407     0.2043  0.1876
+violent (spike in past 12 months) 13668    2413    5066  1573          3493            840     0.3105  0.6519
+
+Worst 10 regions:
+  country              admin1  rows  spikes  alerts  hits  false_alarms  missed_spikes  precision  recall
+  Mexico Michoacan de Ocampo    32       8      28     6            22              2     0.2143  0.7500
+ Ecuador              Guayas    32       9      23     5            18              4     0.2174  0.5556
+  Mexico             Hidalgo    32       7      24     5            19              2     0.2083  0.7143
+  Mexico             Jalisco    32       6      21     3            18              3     0.1429  0.5000
+  Brazil                Para    32       4      20     2            18              2     0.1000  0.5000
+  Mexico              Mexico    32       6      20     3            17              3     0.1500  0.5000
+   Yemen                Aden    32       4      18     1            17              3     0.0556  0.2500
+Colombia               Cauca    32       7      24     6            18              1     0.2500  0.8571
+ Somalia                 Bay    32       7      24     6            18              1     0.2500  0.8571
+    Mali                 Gao    32       3      18     1            17              2     0.0556  0.3333
+wrote /home/ubuntu/acled-main/results/cluster_run/errors_map.png

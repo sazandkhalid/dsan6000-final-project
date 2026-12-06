@@ -1,0 +1,201 @@
+feature_set,model,kind,feature,group,value,abs_rank
+both,Gradient-boosted trees,importance,log_mean12,momentum,0.32494261351959924,1
+both,Gradient-boosted trees,importance,log_mean3,momentum,0.3031920806830055,2
+both,Gradient-boosted trees,importance,ratio,momentum,0.09488522421511918,3
+both,Gradient-boosted trees,importance,log_sd12,momentum,0.04867996073726331,4
+both,Gradient-boosted trees,importance,log_violent,momentum,0.04125635417110107,5
+both,Gradient-boosted trees,importance,is_spike_now,momentum,0.017677577311137716,6
+both,Gradient-boosted trees,importance,moy,calendar,0.015898865539604155,7
+both,Gradient-boosted trees,importance,log_civ_target,process,0.01492745728061945,8
+both,Gradient-boosted trees,importance,log_lag1,momentum,0.014446239649180894,9
+both,Gradient-boosted trees,importance,log_country_other,process,0.012872157958526316,10
+both,Gradient-boosted trees,importance,log_battles,momentum,0.012233703245805682,11
+both,Gradient-boosted trees,importance,log_strategic,process,0.010783468266937997,12
+both,Gradient-boosted trees,importance,log_fat3,momentum,0.00864528806345771,13
+both,Gradient-boosted trees,importance,log_riots,process,0.008241604755435132,14
+both,Gradient-boosted trees,importance,log_fatalities,momentum,0.007300549559633383,15
+both,Gradient-boosted trees,importance,log_country_other_lag3,process,0.007030570311779213,16
+both,Gradient-boosted trees,importance,log_strategic_lag1,process,0.006347641678570154,17
+both,Gradient-boosted trees,importance,log_civ_target_lag1,process,0.0051202215288486995,18
+both,Gradient-boosted trees,importance,log_vac,momentum,0.004999028614468965,19
+both,Gradient-boosted trees,importance,log_actors,process,0.004030376935397641,20
+both,Gradient-boosted trees,importance,log_actors_lag1,process,0.004004983628320783,21
+both,Gradient-boosted trees,importance,log_total,process,0.0034532696768181325,22
+both,Gradient-boosted trees,importance,log_explosions,momentum,0.0034083974644782303,23
+both,Gradient-boosted trees,importance,log_protests_lag1,process,0.0031049864976173806,24
+both,Gradient-boosted trees,importance,log_strategic_lag2,process,0.002522759527358522,25
+both,Gradient-boosted trees,importance,log_protests_lag3,process,0.002450959103269128,26
+both,Gradient-boosted trees,importance,log_total12,process,0.0023561201275254535,27
+both,Gradient-boosted trees,importance,log_total_lag3,process,0.0022053038805981574,28
+both,Gradient-boosted trees,importance,log_riots_lag1,process,0.002066573753839651,29
+both,Gradient-boosted trees,importance,log_lag2,momentum,0.0020443169467635938,30
+both,Gradient-boosted trees,importance,log_country_other_lag1,process,0.001587530781918539,31
+both,Gradient-boosted trees,importance,log_actors_lag3,process,0.0013904703976508326,32
+both,Gradient-boosted trees,importance,log_protests_lag2,process,0.0013353342766558,33
+both,Gradient-boosted trees,importance,log_protests,process,0.0012563658541323616,34
+both,Gradient-boosted trees,importance,log_riots_lag3,process,0.0011679997116711856,35
+both,Gradient-boosted trees,importance,log_civ_target_lag2,process,0.000770045273941092,36
+both,Gradient-boosted trees,importance,log_actors_lag2,process,0.0006331445994420306,37
+both,Gradient-boosted trees,importance,log_total_lag1,process,0.00036241146609341737,38
+both,Gradient-boosted trees,importance,log_strategic_lag3,process,0.00029951210640095347,39
+both,Gradient-boosted trees,importance,log_riots_lag2,process,6.853090001332989e-05,40
+both,Gradient-boosted trees,importance,log_total_lag2,process,0.0,41
+both,Gradient-boosted trees,importance,log_civ_target_lag3,process,0.0,42
+both,Gradient-boosted trees,importance,log_country_other_lag2,process,0.0,43
+both,Logistic regression,standardised coefficient,ratio,momentum,0.4313755826698462,1
+both,Logistic regression,standardised coefficient,log_country_other,process,0.3573114131358315,2
+both,Logistic regression,standardised coefficient,log_fat3,momentum,0.2919336558441759,3
+both,Logistic regression,standardised coefficient,log_sd12,momentum,-0.26776470585904,4
+both,Logistic regression,standardised coefficient,log_mean12,momentum,0.2591607405902198,5
+both,Logistic regression,standardised coefficient,log_actors_lag3,process,0.2584983581435908,6
+both,Logistic regression,standardised coefficient,log_battles,momentum,-0.21620300200416354,7
+both,Logistic regression,standardised coefficient,log_actors,process,0.18293791782833632,8
+both,Logistic regression,standardised coefficient,log_lag1,momentum,0.1797762862996613,9
+both,Logistic regression,standardised coefficient,log_explosions,momentum,-0.1593794437803327,10
+both,Logistic regression,standardised coefficient,log_mean3,momentum,0.15435185659633735,11
+both,Logistic regression,standardised coefficient,log_actors_lag2,process,0.147062114122721,12
+both,Logistic regression,standardised coefficient,log_country_other_lag3,process,-0.1436926895026374,13
+both,Logistic regression,standardised coefficient,log_actors_lag1,process,0.1415335009939062,14
+both,Logistic regression,standardised coefficient,log_violent,momentum,0.12553580669714756,15
+both,Logistic regression,standardised coefficient,log_vac,momentum,-0.11880844060219582,16
+both,Logistic regression,standardised coefficient,is_spike_now,momentum,0.11652994505245286,17
+both,Logistic regression,standardised coefficient,log_total,process,0.10932478377925701,18
+both,Logistic regression,standardised coefficient,log_protests_lag3,process,-0.10097345095714301,19
+both,Logistic regression,standardised coefficient,log_fatalities,momentum,-0.10035365131851762,20
+both,Logistic regression,standardised coefficient,moy,calendar,-0.07872095349889235,21
+both,Logistic regression,standardised coefficient,log_total_lag3,process,-0.07114599969981648,22
+both,Logistic regression,standardised coefficient,log_civ_target_lag2,process,-0.05833481794366186,23
+both,Logistic regression,standardised coefficient,log_protests,process,-0.04974422636557653,24
+both,Logistic regression,standardised coefficient,log_country_other_lag2,process,-0.048171372853733796,25
+both,Logistic regression,standardised coefficient,log_riots,process,0.04227687733223607,26
+both,Logistic regression,standardised coefficient,log_lag2,momentum,0.03899784756390909,27
+both,Logistic regression,standardised coefficient,log_total_lag2,process,0.03898406001703576,28
+both,Logistic regression,standardised coefficient,log_protests_lag2,process,-0.03892778436911185,29
+both,Logistic regression,standardised coefficient,log_strategic,process,0.0375906087249649,30
+both,Logistic regression,standardised coefficient,log_strategic_lag3,process,-0.02922902053572162,31
+both,Logistic regression,standardised coefficient,log_country_other_lag1,process,0.024411253434630357,32
+both,Logistic regression,standardised coefficient,log_total_lag1,process,0.024187714187381713,33
+both,Logistic regression,standardised coefficient,log_total12,process,-0.02205428526260765,34
+both,Logistic regression,standardised coefficient,log_riots_lag2,process,-0.01880089817484596,35
+both,Logistic regression,standardised coefficient,log_strategic_lag2,process,-0.01812488607230536,36
+both,Logistic regression,standardised coefficient,log_civ_target_lag3,process,-0.017397779844802837,37
+both,Logistic regression,standardised coefficient,log_civ_target,process,-0.012915402634146398,38
+both,Logistic regression,standardised coefficient,log_strategic_lag1,process,-0.01261917085621567,39
+both,Logistic regression,standardised coefficient,log_civ_target_lag1,process,0.011556522758443391,40
+both,Logistic regression,standardised coefficient,log_protests_lag1,process,-0.007305398463070148,41
+both,Logistic regression,standardised coefficient,log_riots_lag1,process,-0.006822890747916342,42
+both,Logistic regression,standardised coefficient,log_riots_lag3,process,0.0006143708481149784,43
+momentum,Gradient-boosted trees,importance,log_mean12,momentum,0.3528705396906132,1
+momentum,Gradient-boosted trees,importance,log_mean3,momentum,0.30789806847860723,2
+momentum,Gradient-boosted trees,importance,ratio,momentum,0.10369980533753005,3
+momentum,Gradient-boosted trees,importance,log_violent,momentum,0.05785029940095801,4
+momentum,Gradient-boosted trees,importance,log_sd12,momentum,0.05116424131321304,5
+momentum,Gradient-boosted trees,importance,log_lag1,momentum,0.02217773488094464,6
+momentum,Gradient-boosted trees,importance,is_spike_now,momentum,0.020574440282080025,7
+momentum,Gradient-boosted trees,importance,moy,calendar,0.018714184367455745,8
+momentum,Gradient-boosted trees,importance,log_vac,momentum,0.016482478102367214,9
+momentum,Gradient-boosted trees,importance,log_battles,momentum,0.014689421128245584,10
+momentum,Gradient-boosted trees,importance,log_fat3,momentum,0.012282837522790899,11
+momentum,Gradient-boosted trees,importance,log_fatalities,momentum,0.008882451474779321,12
+momentum,Gradient-boosted trees,importance,log_explosions,momentum,0.007115755164875189,13
+momentum,Gradient-boosted trees,importance,log_lag2,momentum,0.0055977428555397035,14
+momentum,Logistic regression,standardised coefficient,log_mean12,momentum,0.5175282218166896,1
+momentum,Logistic regression,standardised coefficient,ratio,momentum,0.4893350048806342,2
+momentum,Logistic regression,standardised coefficient,log_sd12,momentum,-0.3830856926566102,3
+momentum,Logistic regression,standardised coefficient,log_fat3,momentum,0.3750645918734298,4
+momentum,Logistic regression,standardised coefficient,log_lag1,momentum,0.29466120493294573,5
+momentum,Logistic regression,standardised coefficient,log_battles,momentum,-0.23565054004775576,6
+momentum,Logistic regression,standardised coefficient,log_violent,momentum,0.22213990311097734,7
+momentum,Logistic regression,standardised coefficient,log_explosions,momentum,-0.17024144070223876,8
+momentum,Logistic regression,standardised coefficient,log_mean3,momentum,0.1527758568592701,9
+momentum,Logistic regression,standardised coefficient,is_spike_now,momentum,0.1262321476557085,10
+momentum,Logistic regression,standardised coefficient,log_fatalities,momentum,-0.11801809929591071,11
+momentum,Logistic regression,standardised coefficient,log_vac,momentum,-0.1077885095199228,12
+momentum,Logistic regression,standardised coefficient,log_lag2,momentum,0.09688092437306839,13
+momentum,Logistic regression,standardised coefficient,moy,calendar,-0.07547769676140674,14
+process,Gradient-boosted trees,importance,log_total,process,0.17712800605158732,1
+process,Gradient-boosted trees,importance,log_actors_lag1,process,0.16256093798384028,2
+process,Gradient-boosted trees,importance,log_total12,process,0.11250606377359022,3
+process,Gradient-boosted trees,importance,log_civ_target,process,0.11002666474820263,4
+process,Gradient-boosted trees,importance,log_protests,process,0.09226707660860974,5
+process,Gradient-boosted trees,importance,log_actors,process,0.08153596480662766,6
+process,Gradient-boosted trees,importance,log_civ_target_lag1,process,0.05234411798113648,7
+process,Gradient-boosted trees,importance,log_country_other,process,0.052124665797743726,8
+process,Gradient-boosted trees,importance,log_protests_lag3,process,0.02146291795207044,9
+process,Gradient-boosted trees,importance,log_riots,process,0.015917571865711848,10
+process,Gradient-boosted trees,importance,log_protests_lag2,process,0.015768557504552402,11
+process,Gradient-boosted trees,importance,log_protests_lag1,process,0.01288187732401091,12
+process,Gradient-boosted trees,importance,moy,calendar,0.01103632364214468,13
+process,Gradient-boosted trees,importance,log_actors_lag2,process,0.010493233822670466,14
+process,Gradient-boosted trees,importance,log_civ_target_lag3,process,0.010459149109416348,15
+process,Gradient-boosted trees,importance,log_total_lag2,process,0.009354363372334895,16
+process,Gradient-boosted trees,importance,log_total_lag1,process,0.009292102171014545,17
+process,Gradient-boosted trees,importance,log_civ_target_lag2,process,0.009176668509428308,18
+process,Gradient-boosted trees,importance,log_riots_lag1,process,0.007654138815750636,19
+process,Gradient-boosted trees,importance,log_actors_lag3,process,0.007294858374810707,20
+process,Gradient-boosted trees,importance,log_total_lag3,process,0.004342278063727734,21
+process,Gradient-boosted trees,importance,log_country_other_lag1,process,0.004180122211280449,22
+process,Gradient-boosted trees,importance,log_strategic_lag2,process,0.0029213733320810095,23
+process,Gradient-boosted trees,importance,log_strategic,process,0.002327904462237634,24
+process,Gradient-boosted trees,importance,log_country_other_lag3,process,0.0017350100831766972,25
+process,Gradient-boosted trees,importance,log_country_other_lag2,process,0.0016079417847004122,26
+process,Gradient-boosted trees,importance,log_strategic_lag1,process,0.0009371259139249734,27
+process,Gradient-boosted trees,importance,log_riots_lag2,process,0.00035814235475092795,28
+process,Gradient-boosted trees,importance,log_riots_lag3,process,0.0003048415788660947,29
+process,Gradient-boosted trees,importance,log_strategic_lag3,process,0.0,30
+process,Logistic regression,standardised coefficient,log_total,process,0.8454283056052129,1
+process,Logistic regression,standardised coefficient,log_total12,process,-0.5168616423756842,2
+process,Logistic regression,standardised coefficient,log_country_other,process,0.4529662073983094,3
+process,Logistic regression,standardised coefficient,log_actors_lag3,process,0.2781663248086969,4
+process,Logistic regression,standardised coefficient,log_actors,process,0.27232052459831924,5
+process,Logistic regression,standardised coefficient,log_actors_lag1,process,0.24301240027457335,6
+process,Logistic regression,standardised coefficient,log_protests,process,-0.2419453202263291,7
+process,Logistic regression,standardised coefficient,log_total_lag3,process,-0.21538030125342894,8
+process,Logistic regression,standardised coefficient,log_actors_lag2,process,0.21040523984053242,9
+process,Logistic regression,standardised coefficient,log_civ_target,process,0.19317558771914786,10
+process,Logistic regression,standardised coefficient,log_country_other_lag3,process,-0.18606989794353143,11
+process,Logistic regression,standardised coefficient,log_total_lag1,process,0.14341922154176154,12
+process,Logistic regression,standardised coefficient,moy,calendar,-0.07593194352121707,13
+process,Logistic regression,standardised coefficient,log_civ_target_lag3,process,-0.06805352363622721,14
+process,Logistic regression,standardised coefficient,log_civ_target_lag2,process,-0.06454044280332623,15
+process,Logistic regression,standardised coefficient,log_country_other_lag2,process,-0.06150633367600346,16
+process,Logistic regression,standardised coefficient,log_strategic_lag3,process,-0.05494154552943701,17
+process,Logistic regression,standardised coefficient,log_protests_lag1,process,-0.04532318611839924,18
+process,Logistic regression,standardised coefficient,log_civ_target_lag1,process,0.04475044801584545,19
+process,Logistic regression,standardised coefficient,log_country_other_lag1,process,0.04180791133341577,20
+process,Logistic regression,standardised coefficient,log_riots_lag3,process,0.039259094253286754,21
+process,Logistic regression,standardised coefficient,log_strategic_lag2,process,-0.03664659334087577,22
+process,Logistic regression,standardised coefficient,log_protests_lag3,process,-0.036207237673005314,23
+process,Logistic regression,standardised coefficient,log_strategic_lag1,process,-0.03427924490441949,24
+process,Logistic regression,standardised coefficient,log_riots,process,-0.031022051898451614,25
+process,Logistic regression,standardised coefficient,log_protests_lag2,process,-0.029599239873778545,26
+process,Logistic regression,standardised coefficient,log_total_lag2,process,0.024953488014323177,27
+process,Logistic regression,standardised coefficient,log_riots_lag2,process,0.008474912154185743,28
+process,Logistic regression,standardised coefficient,log_riots_lag1,process,-0.004045179948509313,29
+process,Logistic regression,standardised coefficient,log_strategic,process,-0.0029132689691819674,30
+process_narrow,Gradient-boosted trees,importance,log_strategic,process,0.3187329467615346,1
+process_narrow,Gradient-boosted trees,importance,log_strategic_lag1,process,0.20198309864500935,2
+process_narrow,Gradient-boosted trees,importance,log_riots,process,0.10705054600995002,3
+process_narrow,Gradient-boosted trees,importance,log_strategic_lag2,process,0.09317917416190324,4
+process_narrow,Gradient-boosted trees,importance,log_strategic_lag3,process,0.08439539239102148,5
+process_narrow,Gradient-boosted trees,importance,moy,calendar,0.03413144106922909,6
+process_narrow,Gradient-boosted trees,importance,log_protests_lag2,process,0.0332026127918437,7
+process_narrow,Gradient-boosted trees,importance,log_riots_lag1,process,0.02914197944066757,8
+process_narrow,Gradient-boosted trees,importance,log_protests_lag3,process,0.02329040407040972,9
+process_narrow,Gradient-boosted trees,importance,log_protests_lag1,process,0.020536120705969975,10
+process_narrow,Gradient-boosted trees,importance,log_riots_lag2,process,0.020183225172666342,11
+process_narrow,Gradient-boosted trees,importance,log_riots_lag3,process,0.01801903061972059,12
+process_narrow,Gradient-boosted trees,importance,log_protests,process,0.016154028160074184,13
+process_narrow,Logistic regression,standardised coefficient,log_strategic,process,0.2862210828367004,1
+process_narrow,Logistic regression,standardised coefficient,log_riots,process,0.12926343530813234,2
+process_narrow,Logistic regression,standardised coefficient,log_strategic_lag1,process,0.11175976012263786,3
+process_narrow,Logistic regression,standardised coefficient,moy,calendar,-0.08273074756249493,4
+process_narrow,Logistic regression,standardised coefficient,log_protests_lag3,process,-0.06168795487292899,5
+process_narrow,Logistic regression,standardised coefficient,log_strategic_lag2,process,0.05464516790532975,6
+process_narrow,Logistic regression,standardised coefficient,log_protests_lag1,process,0.038528901112038196,7
+process_narrow,Logistic regression,standardised coefficient,log_protests,process,0.03850956775056672,8
+process_narrow,Logistic regression,standardised coefficient,log_riots_lag1,process,0.03197537238182258,9
+process_narrow,Logistic regression,standardised coefficient,log_riots_lag3,process,-0.018458208903047245,10
+process_narrow,Logistic regression,standardised coefficient,log_strategic_lag3,process,0.014897244350675286,11
+process_narrow,Logistic regression,standardised coefficient,log_protests_lag2,process,0.01114661152573452,12
+process_narrow,Logistic regression,standardised coefficient,log_riots_lag2,process,-0.008804414910377627,13

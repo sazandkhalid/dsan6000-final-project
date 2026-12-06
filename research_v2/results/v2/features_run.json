@@ -1,0 +1,25 @@
+{
+  "read_partitions": 18,
+  "lda_fit_docs": 279019,
+  "lda_fit_s": 124.2,
+  "text_transform_s": 191.3,
+  "median_neighbour_km": 97.99851423365179,
+  "neighbour_pairs_s": 16.8,
+  "panel_checkpoint_s": 20.9,
+  "join_write_s": 24.0,
+  "panel_rows": 218478,
+  "executors": [
+    {
+      "id": "2",
+      "tasks": 399
+    },
+    {
+      "id": "1",
+      "tasks": 359
+    },
+    {
+      "id": "0",
+      "tasks": 394
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "lr default": {
+    "params": {
+      "maxIter": 100,
+      "regParam": 0.001
+    },
+    "fit_seconds": 9.0,
+    "val_pr_auc": 0.35761322676337687,
+    "test_pr_auc": 0.3350097667039886,
+    "test_roc_auc": 0.8868343324684618,
+    "threshold": 0.18824729750146707,
+    "precision": 0.27972027972027974,
+    "recall": 0.5353466026080989,
+    "f1": 0.36744788599693795,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "lr tuned": {
+    "params": {
+      "regParam": 0.0001,
+      "elasticNetParam": 0.5,
+      "maxIter": 100
+    },
+    "fit_seconds": 24.0,
+    "val_pr_auc": 0.35800924109311355,
+    "test_pr_auc": 0.3349850353572408,
+    "test_roc_auc": 0.8865572510861177,
+    "threshold": 0.19110558971299518,
+    "precision": 0.282083633741889,
+    "recall": 0.5370624571036376,
+    "f1": 0.3698889151500828,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "lr tuned+weights": {
+    "params": {
+      "regParam": 0.0001,
+      "elasticNetParam": 0.5,
+      "maxIter": 100
+    },
+    "fit_seconds": 23.9,
+    "val_pr_auc": 0.32534958270790765,
+    "test_pr_auc": 0.29574374357404937,
+    "test_roc_auc": 0.8834584925036513,
+    "threshold": 0.8524540900126794,
+    "precision": 0.25330899132816065,
+    "recall": 0.5713795470144132,
+    "f1": 0.3510066406661747,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "rf default": {
+    "params": {
+      "numTrees": 100,
+      "maxDepth": 8,
+      "seed": 6000
+    },
+    "fit_seconds": 18.3,
+    "val_pr_auc": 0.36995975488281835,
+    "test_pr_auc": 0.34937494499175453,
+    "test_roc_auc": 0.9008332217521744,
+    "threshold": 0.19379221928868434,
+    "precision": 0.3251807741386644,
+    "recall": 0.5247083047357584,
+    "f1": 0.4015231092436975,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "rf tuned": {
+    "params": {
+      "numTrees": 100,
+      "maxDepth": 10,
+      "seed": 6000
+    },
+    "fit_seconds": 32.2,
+    "val_pr_auc": 0.3707920938510124,
+    "test_pr_auc": 0.3465959452341393,
+    "test_roc_auc": 0.9010872435263915,
+    "threshold": 0.2046211403530761,
+    "precision": 0.3280572419774501,
+    "recall": 0.5192175703500344,
+    "f1": 0.4020728142439543,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "rf tuned+weights": {
+    "params": {
+      "numTrees": 100,
+      "maxDepth": 10,
+      "seed": 6000
+    },
+    "fit_seconds": 31.3,
+    "val_pr_auc": 0.34475800683086755,
+    "test_pr_auc": 0.32790846635898,
+    "test_roc_auc": 0.8968819338052599,
+    "threshold": 0.8076790671787699,
+    "precision": 0.29062038404726737,
+    "recall": 0.5401509951956074,
+    "f1": 0.3779111644657863,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "gbt default": {
+    "params": {
+      "maxIter": 50,
+      "maxDepth": 4,
+      "stepSize": 0.1,
+      "seed": 6000
+    },
+    "fit_seconds": 34.7,
+    "val_pr_auc": 0.3725564560831534,
+    "test_pr_auc": 0.35331741867069527,
+    "test_roc_auc": 0.9017091730740101,
+    "threshold": 0.18253162314402038,
+    "precision": 0.296133716022286,
+    "recall": 0.6019217570350034,
+    "f1": 0.3969672965938667,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "gbt tuned": {
+    "params": {
+      "maxDepth": 3,
+      "maxIter": 200,
+      "stepSize": 0.1,
+      "seed": 6000
+    },
+    "fit_seconds": 116.5,
+    "val_pr_auc": 0.3739905514385371,
+    "test_pr_auc": 0.35324830186792533,
+    "test_roc_auc": 0.9024687505141064,
+    "threshold": 0.1776574422664131,
+    "precision": 0.2932079081632653,
+    "recall": 0.6310912834591627,
+    "f1": 0.4003919007184847,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "gbt tuned+weights": {
+    "params": {
+      "maxDepth": 3,
+      "maxIter": 200,
+      "stepSize": 0.1,
+      "seed": 6000
+    },
+    "fit_seconds": 120.0,
+    "val_pr_auc": 0.3667250252748219,
+    "test_pr_auc": 0.3453148612216518,
+    "test_roc_auc": 0.8999480211852837,
+    "threshold": 0.8332258087112695,
+    "precision": 0.29124270225187654,
+    "recall": 0.5991763898421414,
+    "f1": 0.39196318329778873,
+    "test_rows": 48847,
+    "test_spike_rate": 0.05965565950826049
+  },
+  "_grid_seconds": 2339.8
+}

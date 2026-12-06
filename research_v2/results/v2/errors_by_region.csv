@@ -1,0 +1,2075 @@
+country,admin1,tp,fp,fn,label
+Afghanistan,Badakhshan,2.0,7.0,2.0,4.0
+Afghanistan,Badghis,0.0,3.0,1.0,1.0
+Afghanistan,Baghlan,1.0,7.0,1.0,2.0
+Afghanistan,Balkh,0.0,7.0,3.0,3.0
+Afghanistan,Bamyan,0.0,0.0,0.0,0.0
+Afghanistan,Daykundi,0.0,1.0,0.0,0.0
+Afghanistan,Farah,0.0,0.0,0.0,0.0
+Afghanistan,Faryab,0.0,5.0,1.0,1.0
+Afghanistan,Ghazni,0.0,1.0,0.0,0.0
+Afghanistan,Ghor,0.0,1.0,2.0,2.0
+Afghanistan,Helmand,0.0,1.0,0.0,0.0
+Afghanistan,Herat,6.0,9.0,0.0,6.0
+Afghanistan,Jowzjan,0.0,1.0,1.0,1.0
+Afghanistan,Kabul,3.0,12.0,1.0,4.0
+Afghanistan,Kandahar,0.0,3.0,0.0,0.0
+Afghanistan,Kapisa,0.0,7.0,2.0,2.0
+Afghanistan,Khost,1.0,8.0,3.0,4.0
+Afghanistan,Kunar,0.0,4.0,3.0,3.0
+Afghanistan,Kunduz,2.0,3.0,2.0,4.0
+Afghanistan,Laghman,0.0,1.0,0.0,0.0
+Afghanistan,Logar,0.0,1.0,1.0,1.0
+Afghanistan,Nangarhar,4.0,4.0,2.0,6.0
+Afghanistan,Nimruz,0.0,1.0,1.0,1.0
+Afghanistan,Nuristan,0.0,0.0,0.0,0.0
+Afghanistan,Paktia,0.0,1.0,3.0,3.0
+Afghanistan,Paktika,0.0,1.0,0.0,0.0
+Afghanistan,Panjshir,0.0,5.0,2.0,2.0
+Afghanistan,Parwan,3.0,9.0,2.0,5.0
+Afghanistan,Samangan,0.0,0.0,0.0,0.0
+Afghanistan,Sar-e Pol,0.0,0.0,0.0,0.0
+Afghanistan,Takhar,1.0,11.0,2.0,3.0
+Afghanistan,Urozgan,0.0,0.0,0.0,0.0
+Afghanistan,Wardak,0.0,0.0,1.0,1.0
+Afghanistan,Zabul,0.0,0.0,0.0,0.0
+Albania,Durres,0.0,0.0,0.0,0.0
+Albania,Elbasan,0.0,0.0,0.0,0.0
+Albania,Fier,0.0,0.0,0.0,0.0
+Albania,Gjirokaster,0.0,0.0,0.0,0.0
+Albania,Lezhe,0.0,0.0,0.0,0.0
+Albania,Shkoder,0.0,0.0,0.0,0.0
+Albania,Tirana,0.0,0.0,0.0,0.0
+Albania,Vlore,0.0,0.0,0.0,0.0
+Algeria,Adrar,0.0,0.0,0.0,0.0
+Algeria,Ain Defla,0.0,0.0,0.0,0.0
+Algeria,Alger,0.0,0.0,0.0,0.0
+Algeria,Chlef,0.0,0.0,0.0,0.0
+Algeria,Djanet,0.0,0.0,0.0,0.0
+Algeria,Jijel,0.0,0.0,0.0,0.0
+Algeria,Khenchela,0.0,0.0,0.0,0.0
+Algeria,Medea,0.0,0.0,0.0,0.0
+Algeria,Oran,0.0,0.0,0.0,0.0
+Algeria,Sidi Bel Abbes,0.0,0.0,0.0,0.0
+Algeria,Skikda,0.0,0.0,0.0,0.0
+Algeria,Tamanrasset,0.0,0.0,0.0,0.0
+Algeria,Tebessa,0.0,0.0,0.0,0.0
+Algeria,Tindouf,0.0,0.0,0.0,0.0
+Algeria,Tipaza,0.0,0.0,0.0,0.0
+Algeria,Tissemsilt,0.0,0.0,0.0,0.0
+Algeria,Tlemcen,0.0,0.0,0.0,0.0
+Angola,Bengo,0.0,0.0,0.0,0.0
+Angola,Benguela,0.0,0.0,0.0,0.0
+Angola,Bie,0.0,0.0,0.0,0.0
+Angola,Cabinda,0.0,0.0,0.0,0.0
+Angola,Cuanza Norte,0.0,0.0,0.0,0.0
+Angola,Cuanza Sul,0.0,0.0,0.0,0.0
+Angola,Huambo,0.0,0.0,0.0,0.0
+Angola,Huila,0.0,0.0,0.0,0.0
+Angola,Luanda,0.0,0.0,0.0,0.0
+Angola,Lunda Norte,0.0,0.0,0.0,0.0
+Angola,Lunda Sul,0.0,0.0,0.0,0.0
+Angola,Moxico,0.0,0.0,0.0,0.0
+Angola,Namibe,0.0,0.0,0.0,0.0
+Angola,Uige,0.0,0.0,0.0,0.0
+Antigua and Barbuda,Saint John,0.0,0.0,0.0,0.0
+Argentina,Buenos Aires,0.0,0.0,0.0,0.0
+Argentina,Catamarca,0.0,0.0,0.0,0.0
+Argentina,Ciudad Autonoma de Buenos Aires,0.0,0.0,0.0,0.0
+Argentina,Cordoba,0.0,0.0,0.0,0.0
+Argentina,Formosa,0.0,0.0,0.0,0.0
+Argentina,Jujuy,0.0,0.0,0.0,0.0
+Argentina,La Pampa,0.0,0.0,0.0,0.0
+Argentina,Mendoza,0.0,0.0,0.0,0.0
+Argentina,Misiones,0.0,0.0,0.0,0.0
+Argentina,Neuquen,0.0,0.0,0.0,0.0
+Argentina,Rio Negro,0.0,0.0,0.0,0.0
+Argentina,Salta,0.0,0.0,0.0,0.0
+Argentina,San Luis,0.0,0.0,0.0,0.0
+Argentina,Santa Fe,0.0,0.0,0.0,0.0
+Argentina,Santiago del Estero,0.0,0.0,0.0,0.0
+Armenia,Ararat,0.0,0.0,1.0,1.0
+Armenia,Gegharkunik,1.0,2.0,1.0,2.0
+Armenia,Shirak,0.0,0.0,0.0,0.0
+Armenia,Syunik,2.0,2.0,2.0,4.0
+Armenia,Tavush,0.0,0.0,2.0,2.0
+Armenia,Vayots Dzor,0.0,0.0,0.0,0.0
+Aruba,Aruba,0.0,0.0,0.0,0.0
+Atlantic Ocean,South Atlantic Ocean,0.0,0.0,0.0,0.0
+Australia,New South Wales,0.0,0.0,0.0,0.0
+Australia,Queensland,0.0,0.0,0.0,0.0
+Australia,Victoria,0.0,0.0,0.0,0.0
+Austria,Karnten,0.0,0.0,0.0,0.0
+Austria,Wien,0.0,0.0,0.0,0.0
+Azerbaijan,Agdam,1.0,3.0,1.0,2.0
+Azerbaijan,Aghjabadi,0.0,0.0,0.0,0.0
+Azerbaijan,Agstafa,0.0,0.0,0.0,0.0
+Azerbaijan,Babek,0.0,0.0,0.0,0.0
+Azerbaijan,Baku,0.0,0.0,0.0,0.0
+Azerbaijan,Dashkasan,0.0,0.0,1.0,1.0
+Azerbaijan,Fizuli,0.0,0.0,1.0,1.0
+Azerbaijan,Gadabay,0.0,1.0,1.0,1.0
+Azerbaijan,Goranboy,0.0,0.0,0.0,0.0
+Azerbaijan,Jabrayil,0.0,0.0,0.0,0.0
+Azerbaijan,Julfa,0.0,0.0,0.0,0.0
+Azerbaijan,Kelbecer,0.0,2.0,1.0,1.0
+Azerbaijan,Khizi,0.0,0.0,0.0,0.0
+Azerbaijan,Khojavend,0.0,4.0,3.0,3.0
+Azerbaijan,Kurdamir,0.0,0.0,0.0,0.0
+Azerbaijan,Lacin,0.0,1.0,1.0,1.0
+Azerbaijan,Ordubad,0.0,0.0,0.0,0.0
+Azerbaijan,Qazakh,0.0,0.0,0.0,0.0
+Azerbaijan,Qubadli,0.0,0.0,0.0,0.0
+Azerbaijan,Sadarak,0.0,0.0,1.0,1.0
+Azerbaijan,Shakhbuz,0.0,0.0,0.0,0.0
+Azerbaijan,Sharur,0.0,0.0,0.0,0.0
+Azerbaijan,Shusha,0.0,3.0,3.0,3.0
+Azerbaijan,Stepanakert,0.0,0.0,1.0,1.0
+Azerbaijan,Tartar,3.0,2.0,2.0,5.0
+Azerbaijan,Tovuz,0.0,0.0,1.0,1.0
+Azerbaijan,Xocali,5.0,1.0,1.0,6.0
+Azerbaijan,Yevlakh,0.0,0.0,0.0,0.0
+Azerbaijan,Zaqatala,0.0,0.0,0.0,0.0
+Azerbaijan,Zengilan,0.0,0.0,0.0,0.0
+Bahamas,Bimini,0.0,0.0,0.0,0.0
+Bahamas,Central Abaco,0.0,0.0,0.0,0.0
+Bahamas,New Providence,0.0,0.0,0.0,0.0
+Bahrain,Muharraq,0.0,0.0,0.0,0.0
+Bahrain,Northern,0.0,0.0,0.0,0.0
+Bahrain,Southern,0.0,0.0,0.0,0.0
+Bangladesh,Barisal,0.0,0.0,0.0,0.0
+Bangladesh,Chittagong,4.0,13.0,2.0,6.0
+Bangladesh,Dhaka,2.0,13.0,2.0,4.0
+Bangladesh,Khulna,2.0,7.0,2.0,4.0
+Bangladesh,Mymensingh,0.0,0.0,0.0,0.0
+Bangladesh,Rajshahi,1.0,4.0,2.0,3.0
+Bangladesh,Rangpur,0.0,1.0,0.0,0.0
+Bangladesh,Sylhet,0.0,0.0,0.0,0.0
+Belarus,Brest,0.0,0.0,0.0,0.0
+Belarus,Gomel,0.0,0.0,0.0,0.0
+Belarus,Grodno,0.0,0.0,0.0,0.0
+Belarus,Minsk,0.0,0.0,0.0,0.0
+Belarus,Minsk city,0.0,0.0,0.0,0.0
+Belarus,Mogilev,0.0,0.0,0.0,0.0
+Belarus,Vitebsk,0.0,0.0,0.0,0.0
+Belgium,Brussels,0.0,0.0,0.0,0.0
+Belgium,Vlaanderen,0.0,0.0,0.0,0.0
+Belgium,Wallonie,0.0,0.0,0.0,0.0
+Belize,Belize,2.0,6.0,4.0,6.0
+Belize,Cayo,0.0,0.0,0.0,0.0
+Belize,Corozal,0.0,0.0,0.0,0.0
+Belize,Orange Walk,0.0,0.0,0.0,0.0
+Belize,Stann Creek,0.0,0.0,0.0,0.0
+Belize,Toledo,0.0,0.0,0.0,0.0
+Benin,Alibori,6.0,14.0,1.0,7.0
+Benin,Atacora,4.0,8.0,1.0,5.0
+Benin,Atlantique,0.0,0.0,0.0,0.0
+Benin,Borgou,0.0,1.0,0.0,0.0
+Benin,Collines,0.0,0.0,0.0,0.0
+Benin,Couffo,0.0,0.0,0.0,0.0
+Benin,Donga,0.0,0.0,0.0,0.0
+Benin,Mono,0.0,0.0,0.0,0.0
+Benin,Oueme,0.0,0.0,0.0,0.0
+Benin,Plateau,0.0,0.0,0.0,0.0
+Benin,Zou,0.0,0.0,0.0,0.0
+Bhutan,Samtse,0.0,0.0,0.0,0.0
+Bolivia,Chuquisaca,0.0,0.0,0.0,0.0
+Bolivia,Cochabamba,0.0,0.0,0.0,0.0
+Bolivia,La Paz,0.0,0.0,0.0,0.0
+Bolivia,Oruro,0.0,0.0,0.0,0.0
+Bolivia,Potosi,0.0,0.0,0.0,0.0
+Bolivia,Santa Cruz,0.0,0.0,0.0,0.0
+Bolivia,Tarija,0.0,0.0,0.0,0.0
+Bosnia and Herzegovina,Brcko,0.0,0.0,0.0,0.0
+Bosnia and Herzegovina,Federation of Bosnia and Herzegovina,0.0,0.0,0.0,0.0
+Bosnia and Herzegovina,Republika Srpska,0.0,0.0,0.0,0.0
+Botswana,Central,0.0,0.0,0.0,0.0
+Botswana,Chobe,0.0,0.0,0.0,0.0
+Botswana,Ngwaketsi,0.0,0.0,0.0,0.0
+Botswana,South East,0.0,0.0,0.0,0.0
+Brazil,Acre,3.0,8.0,4.0,7.0
+Brazil,Alagoas,5.0,15.0,0.0,5.0
+Brazil,Amapa,4.0,11.0,4.0,8.0
+Brazil,Amazonas,1.0,12.0,0.0,1.0
+Brazil,Bahia,6.0,10.0,4.0,10.0
+Brazil,Ceara,10.0,15.0,2.0,12.0
+Brazil,Distrito Federal,2.0,3.0,1.0,3.0
+Brazil,Espirito Santo,3.0,10.0,3.0,6.0
+Brazil,Goias,2.0,12.0,3.0,5.0
+Brazil,Maranhao,4.0,13.0,2.0,6.0
+Brazil,Mato Grosso,8.0,13.0,1.0,9.0
+Brazil,Mato Grosso do Sul,3.0,15.0,3.0,6.0
+Brazil,Minas Gerais,2.0,9.0,4.0,6.0
+Brazil,Para,1.0,10.0,3.0,4.0
+Brazil,Paraiba,8.0,15.0,4.0,12.0
+Brazil,Parana,2.0,11.0,2.0,4.0
+Brazil,Pernambuco,10.0,12.0,4.0,14.0
+Brazil,Piaui,4.0,11.0,0.0,4.0
+Brazil,Rio Grande do Norte,2.0,5.0,3.0,5.0
+Brazil,Rio Grande do Sul,2.0,12.0,2.0,4.0
+Brazil,Rio de Janeiro,5.0,8.0,0.0,5.0
+Brazil,Rondonia,5.0,11.0,2.0,7.0
+Brazil,Roraima,2.0,13.0,4.0,6.0
+Brazil,Santa Catarina,6.0,9.0,3.0,9.0
+Brazil,Sao Paulo,4.0,12.0,1.0,5.0
+Brazil,Sergipe,1.0,12.0,1.0,2.0
+Brazil,Tocantins,3.0,10.0,3.0,6.0
+Bulgaria,Burgas,0.0,0.0,0.0,0.0
+Bulgaria,Pleven,0.0,0.0,0.0,0.0
+Bulgaria,Sofia City,0.0,0.0,0.0,0.0
+Bulgaria,Stara Zagora,0.0,0.0,0.0,0.0
+Burkina Faso,Boucle du Mouhoun,7.0,15.0,2.0,9.0
+Burkina Faso,Cascades,1.0,13.0,3.0,4.0
+Burkina Faso,Centre,0.0,0.0,0.0,0.0
+Burkina Faso,Centre-Est,7.0,13.0,3.0,10.0
+Burkina Faso,Centre-Nord,5.0,13.0,1.0,6.0
+Burkina Faso,Centre-Ouest,3.0,3.0,0.0,3.0
+Burkina Faso,Centre-Sud,0.0,0.0,0.0,0.0
+Burkina Faso,Est,4.0,17.0,0.0,4.0
+Burkina Faso,Hauts-Bassins,5.0,14.0,0.0,5.0
+Burkina Faso,Nord,8.0,9.0,1.0,9.0
+Burkina Faso,Plateau-Central,0.0,0.0,0.0,0.0
+Burkina Faso,Sahel,1.0,14.0,2.0,3.0
+Burkina Faso,Sud-Ouest,0.0,2.0,2.0,2.0
+Burundi,Bubanza,0.0,2.0,1.0,1.0
+Burundi,Bujumbura Mairie,1.0,4.0,3.0,4.0
+Burundi,Bujumbura Rural,0.0,0.0,0.0,0.0
+Burundi,Bururi,0.0,0.0,1.0,1.0
+Burundi,Cankuzo,0.0,0.0,1.0,1.0
+Burundi,Cibitoke,2.0,13.0,3.0,5.0
+Burundi,Gitega,0.0,0.0,1.0,1.0
+Burundi,Karuzi,0.0,1.0,1.0,1.0
+Burundi,Kayanza,0.0,0.0,0.0,0.0
+Burundi,Kirundo,0.0,0.0,1.0,1.0
+Burundi,Makamba,0.0,0.0,0.0,0.0
+Burundi,Muramvya,0.0,0.0,0.0,0.0
+Burundi,Muyinga,0.0,0.0,0.0,0.0
+Burundi,Mwaro,0.0,0.0,0.0,0.0
+Burundi,Ngozi,0.0,1.0,1.0,1.0
+Burundi,Rumonge,0.0,0.0,0.0,0.0
+Burundi,Rutana,0.0,0.0,0.0,0.0
+Burundi,Ruyigi,0.0,0.0,0.0,0.0
+Cambodia,Banteay Meanchey,0.0,0.0,0.0,0.0
+Cambodia,Kratie,0.0,0.0,0.0,0.0
+Cambodia,Oddar Meanchey,0.0,0.0,0.0,0.0
+Cambodia,Pailin,0.0,0.0,0.0,0.0
+Cambodia,Phnom Penh,0.0,0.0,0.0,0.0
+Cambodia,Preah Vihear,0.0,0.0,0.0,0.0
+Cambodia,Siemreap,0.0,0.0,0.0,0.0
+Cameroon,Adamaoua,0.0,0.0,0.0,0.0
+Cameroon,Centre,0.0,1.0,0.0,0.0
+Cameroon,Est,0.0,0.0,0.0,0.0
+Cameroon,Extreme-Nord,6.0,13.0,4.0,10.0
+Cameroon,Littoral,0.0,2.0,0.0,0.0
+Cameroon,Nord,1.0,2.0,0.0,1.0
+Cameroon,Nord-Ouest,9.0,15.0,3.0,12.0
+Cameroon,Ouest,0.0,1.0,1.0,1.0
+Cameroon,Sud-Ouest,9.0,11.0,3.0,12.0
+Canada,Alberta,0.0,0.0,0.0,0.0
+Canada,British Columbia,0.0,0.0,0.0,0.0
+Canada,Manitoba,0.0,0.0,0.0,0.0
+Canada,Ontario,0.0,0.0,0.0,0.0
+Canada,Quebec,0.0,0.0,0.0,0.0
+Cape Verde,Praia,0.0,0.0,0.0,0.0
+Central African Republic,Bamingui-Bangoran,0.0,1.0,2.0,2.0
+Central African Republic,Bangui,0.0,1.0,1.0,1.0
+Central African Republic,Basse-Kotto,1.0,1.0,1.0,2.0
+Central African Republic,Haut-Mbomou,3.0,9.0,5.0,8.0
+Central African Republic,Haute-Kotto,5.0,5.0,2.0,7.0
+Central African Republic,Kemo,0.0,0.0,1.0,1.0
+Central African Republic,Lobaye,0.0,1.0,1.0,1.0
+Central African Republic,Mambere-Kadei,0.0,0.0,0.0,0.0
+Central African Republic,Mbomou,0.0,1.0,1.0,1.0
+Central African Republic,Nana-Grebizi,0.0,0.0,0.0,0.0
+Central African Republic,Nana-Mambere,1.0,6.0,6.0,7.0
+Central African Republic,Ombella-M'Poko,0.0,1.0,2.0,2.0
+Central African Republic,Ouaka,0.0,2.0,2.0,2.0
+Central African Republic,Ouham,4.0,12.0,4.0,8.0
+Central African Republic,Ouham-Pende,5.0,7.0,4.0,9.0
+Central African Republic,Sangha-Mbaere,0.0,0.0,0.0,0.0
+Central African Republic,Vakaga,6.0,9.0,4.0,10.0
+Chad,Batha,0.0,0.0,0.0,0.0
+Chad,Borkou,0.0,0.0,0.0,0.0
+Chad,Chari Baguirmi,0.0,0.0,0.0,0.0
+Chad,Ennedi Est,0.0,0.0,0.0,0.0
+Chad,Guera,0.0,0.0,1.0,1.0
+Chad,Hadjer-Lamis,0.0,0.0,1.0,1.0
+Chad,Kanem,0.0,0.0,0.0,0.0
+Chad,Lac,0.0,4.0,4.0,4.0
+Chad,Logone Occidental,0.0,0.0,0.0,0.0
+Chad,Logone Oriental,1.0,1.0,1.0,2.0
+Chad,Mandoul,0.0,0.0,0.0,0.0
+Chad,Mayo Kebbi Est,0.0,0.0,0.0,0.0
+Chad,Mayo Kebbi Ouest,0.0,0.0,0.0,0.0
+Chad,Moyen-Chari,0.0,1.0,1.0,1.0
+Chad,Ndjamena,0.0,0.0,0.0,0.0
+Chad,Ouaddai,0.0,0.0,0.0,0.0
+Chad,Salamat,0.0,0.0,0.0,0.0
+Chad,Sila,0.0,0.0,0.0,0.0
+Chad,Tandjile,0.0,0.0,0.0,0.0
+Chad,Tibesti,0.0,0.0,1.0,1.0
+Chad,Wadi Fira,0.0,0.0,0.0,0.0
+Chile,Antofagasta,0.0,0.0,0.0,0.0
+Chile,Araucania,1.0,3.0,1.0,2.0
+Chile,Arica y Parinacota,0.0,0.0,0.0,0.0
+Chile,Atacama,0.0,0.0,0.0,0.0
+Chile,Aysen,0.0,0.0,0.0,0.0
+Chile,Biobio,0.0,0.0,0.0,0.0
+Chile,Coquimbo,0.0,0.0,0.0,0.0
+Chile,Los Lagos,0.0,0.0,0.0,0.0
+Chile,Los Rios,0.0,0.0,0.0,0.0
+Chile,Magallanes,0.0,0.0,0.0,0.0
+Chile,Maule,0.0,0.0,0.0,0.0
+Chile,Metropolitana,0.0,2.0,3.0,3.0
+Chile,Nuble,0.0,0.0,0.0,0.0
+Chile,O'Higgins,0.0,0.0,0.0,0.0
+Chile,Tarapaca,0.0,0.0,0.0,0.0
+Chile,Valparaiso,0.0,0.0,0.0,0.0
+China,Anhui,0.0,0.0,0.0,0.0
+China,Beijing,0.0,4.0,4.0,4.0
+China,Chongqing,0.0,0.0,0.0,0.0
+China,Fujian,0.0,0.0,0.0,0.0
+China,Gansu,0.0,0.0,0.0,0.0
+China,Guangdong,0.0,0.0,0.0,0.0
+China,Guangxi,0.0,0.0,0.0,0.0
+China,Guizhou,0.0,0.0,0.0,0.0
+China,Hainan,0.0,0.0,0.0,0.0
+China,Hebei,0.0,0.0,0.0,0.0
+China,Heilongjiang,0.0,0.0,0.0,0.0
+China,Henan,0.0,0.0,0.0,0.0
+China,Hong Kong,0.0,0.0,0.0,0.0
+China,Hubei,0.0,0.0,0.0,0.0
+China,Hunan,0.0,0.0,0.0,0.0
+China,Inner Mongolia,0.0,0.0,0.0,0.0
+China,Jiangsu,0.0,0.0,1.0,1.0
+China,Jiangxi,0.0,0.0,0.0,0.0
+China,Jilin,0.0,0.0,0.0,0.0
+China,Liaoning,0.0,0.0,0.0,0.0
+China,Ningxia,0.0,0.0,0.0,0.0
+China,Qinghai,0.0,0.0,0.0,0.0
+China,Shaanxi,0.0,0.0,0.0,0.0
+China,Shandong,0.0,0.0,0.0,0.0
+China,Shanghai,0.0,0.0,1.0,1.0
+China,Shanxi,0.0,0.0,0.0,0.0
+China,Sichuan,0.0,0.0,0.0,0.0
+China,Tianjin,0.0,0.0,0.0,0.0
+China,Tibet,0.0,0.0,0.0,0.0
+China,Xinjiang,0.0,0.0,0.0,0.0
+China,Yunnan,0.0,0.0,0.0,0.0
+China,Zhejiang,0.0,0.0,0.0,0.0
+Colombia,Amazonas,0.0,0.0,0.0,0.0
+Colombia,Antioquia,5.0,10.0,1.0,6.0
+Colombia,Arauca,5.0,11.0,4.0,9.0
+Colombia,Atlantico,0.0,6.0,1.0,1.0
+Colombia,"Bogota, D.C.",0.0,0.0,0.0,0.0
+Colombia,Bolivar,5.0,12.0,2.0,7.0
+Colombia,Boyaca,0.0,0.0,0.0,0.0
+Colombia,Caldas,0.0,0.0,0.0,0.0
+Colombia,Caqueta,2.0,11.0,2.0,4.0
+Colombia,Casanare,0.0,0.0,1.0,1.0
+Colombia,Cauca,7.0,17.0,0.0,7.0
+Colombia,Cesar,6.0,14.0,3.0,9.0
+Colombia,Choco,3.0,17.0,3.0,6.0
+Colombia,Cordoba,2.0,7.0,2.0,4.0
+Colombia,Cundinamarca,0.0,0.0,0.0,0.0
+Colombia,Guainia,0.0,0.0,0.0,0.0
+Colombia,Guaviare,3.0,6.0,3.0,6.0
+Colombia,Huila,4.0,11.0,4.0,8.0
+Colombia,La Guajira,9.0,6.0,1.0,10.0
+Colombia,Magdalena,4.0,12.0,4.0,8.0
+Colombia,Meta,1.0,11.0,2.0,3.0
+Colombia,Narino,6.0,11.0,0.0,6.0
+Colombia,Norte de Santander,5.0,12.0,1.0,6.0
+Colombia,Putumayo,4.0,8.0,1.0,5.0
+Colombia,Quindio,0.0,0.0,0.0,0.0
+Colombia,Risaralda,0.0,0.0,1.0,1.0
+Colombia,San Andres y Providencia,0.0,0.0,0.0,0.0
+Colombia,Santander,0.0,8.0,2.0,2.0
+Colombia,Sucre,0.0,0.0,1.0,1.0
+Colombia,Tolima,0.0,1.0,2.0,2.0
+Colombia,Valle del Cauca,5.0,7.0,3.0,8.0
+Colombia,Vaupes,0.0,0.0,0.0,0.0
+Colombia,Vichada,0.0,0.0,0.0,0.0
+Comoros,Anjouan,0.0,0.0,0.0,0.0
+Comoros,Grande Comore,0.0,0.0,0.0,0.0
+Comoros,Mwali ou Moheli,0.0,0.0,0.0,0.0
+Comoros,Ndzuwani ou Anjouan,0.0,0.0,0.0,0.0
+Comoros,Ngazidja ou Grande Comore,0.0,0.0,0.0,0.0
+Costa Rica,Alajuela,0.0,0.0,0.0,0.0
+Costa Rica,Cartago,0.0,0.0,0.0,0.0
+Costa Rica,Guanacaste,0.0,0.0,0.0,0.0
+Costa Rica,Limon,0.0,0.0,0.0,0.0
+Costa Rica,Puntarenas,0.0,0.0,0.0,0.0
+Costa Rica,San Jose,0.0,0.0,0.0,0.0
+Croatia,Bjelovar-Bilogora,0.0,0.0,0.0,0.0
+Croatia,Brod-Posavina,0.0,0.0,0.0,0.0
+Croatia,Dubrovnik-Neretva,0.0,0.0,0.0,0.0
+Croatia,Karlovac,0.0,0.0,0.0,0.0
+Croatia,Koprivnica-Krizevci,0.0,0.0,0.0,0.0
+Croatia,Lika-Senj,0.0,0.0,0.0,0.0
+Croatia,Osijek-Baranja,0.0,0.0,0.0,0.0
+Croatia,Sisak-Moslavina,0.0,0.0,0.0,0.0
+Croatia,Zadar,0.0,0.0,0.0,0.0
+Cuba,Artemisa,0.0,0.0,0.0,0.0
+Cuba,Camaguey,0.0,0.0,0.0,0.0
+Cuba,Ciego de Avila,0.0,0.0,0.0,0.0
+Cuba,Cienfuegos,0.0,0.0,0.0,0.0
+Cuba,Granma,0.0,0.0,0.0,0.0
+Cuba,Guantanamo,0.0,0.0,0.0,0.0
+Cuba,Holguin,0.0,0.0,0.0,0.0
+Cuba,Isla de la Juventud,0.0,0.0,0.0,0.0
+Cuba,La Habana,0.0,2.0,0.0,0.0
+Cuba,Las Tunas,0.0,0.0,0.0,0.0
+Cuba,Matanzas,0.0,0.0,0.0,0.0
+Cuba,Mayabeque,0.0,0.0,0.0,0.0
+Cuba,Pinar del Rio,0.0,0.0,0.0,0.0
+Cuba,Santiago de Cuba,0.0,0.0,1.0,1.0
+Cuba,Villa Clara,0.0,0.0,0.0,0.0
+Cyprus,Kyrenia,0.0,0.0,0.0,0.0
+Cyprus,Larnaca,0.0,0.0,0.0,0.0
+Cyprus,Limassol,0.0,0.0,0.0,0.0
+Cyprus,Nicosia,0.0,1.0,0.0,0.0
+Cyprus,Paphos,0.0,0.0,0.0,0.0
+Czech Republic,Karlovy Vary,0.0,0.0,0.0,0.0
+Czech Republic,Moravian-Silesian,0.0,0.0,0.0,0.0
+Czech Republic,Olomouc,0.0,0.0,0.0,0.0
+Czech Republic,Prague,0.0,0.0,0.0,0.0
+Czech Republic,South Moravian,0.0,0.0,0.0,0.0
+Czech Republic,Zlin,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Bas-Uele,0.0,1.0,2.0,2.0
+Democratic Republic of Congo,Equateur,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Haut-Katanga,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Haut-Lomami,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Haut-Uele,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Ituri,1.0,10.0,2.0,3.0
+Democratic Republic of Congo,Kasai,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Kasai-Central,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Kasai-Oriental,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Kinshasa,3.0,3.0,2.0,5.0
+Democratic Republic of Congo,Kongo-Central,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Kwango,0.0,2.0,2.0,2.0
+Democratic Republic of Congo,Kwilu,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Lomami,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Lualaba,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Mai-Ndombe,0.0,12.0,3.0,3.0
+Democratic Republic of Congo,Maniema,0.0,1.0,0.0,0.0
+Democratic Republic of Congo,Mongala,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Nord-Kivu,3.0,16.0,0.0,3.0
+Democratic Republic of Congo,Nord-Ubangi,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Sankuru,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Sud-Kivu,4.0,9.0,4.0,8.0
+Democratic Republic of Congo,Sud-Ubangi,0.0,0.0,0.0,0.0
+Democratic Republic of Congo,Tanganyika,0.0,3.0,2.0,2.0
+Democratic Republic of Congo,Tshopo,0.0,5.0,3.0,3.0
+Democratic Republic of Congo,Tshuapa,0.0,0.0,0.0,0.0
+Denmark,Hovedstaden,0.0,0.0,0.0,0.0
+Djibouti,Djibouti,0.0,0.0,0.0,0.0
+Djibouti,Obock,0.0,0.0,0.0,0.0
+Djibouti,Tadjourah,0.0,0.0,0.0,0.0
+Dominica,Saint Luke,0.0,0.0,0.0,0.0
+Dominican Republic,Azua,0.0,0.0,0.0,0.0
+Dominican Republic,Bahoruco,0.0,0.0,0.0,0.0
+Dominican Republic,Barahona,0.0,0.0,0.0,0.0
+Dominican Republic,Dajabon,0.0,0.0,0.0,0.0
+Dominican Republic,Distrito Nacional,0.0,0.0,0.0,0.0
+Dominican Republic,Duarte,0.0,0.0,0.0,0.0
+Dominican Republic,El Seibo,0.0,0.0,0.0,0.0
+Dominican Republic,Elias Pina,0.0,0.0,0.0,0.0
+Dominican Republic,Espaillat,0.0,0.0,0.0,0.0
+Dominican Republic,Hato Mayor,0.0,0.0,0.0,0.0
+Dominican Republic,Hermanas Mirabal,0.0,0.0,0.0,0.0
+Dominican Republic,Independencia,0.0,0.0,0.0,0.0
+Dominican Republic,La Altagracia,0.0,0.0,0.0,0.0
+Dominican Republic,La Romana,0.0,0.0,0.0,0.0
+Dominican Republic,La Vega,0.0,0.0,0.0,0.0
+Dominican Republic,Monte Cristi,0.0,0.0,0.0,0.0
+Dominican Republic,Pedernales,0.0,0.0,0.0,0.0
+Dominican Republic,Peravia,0.0,0.0,0.0,0.0
+Dominican Republic,Samana,0.0,0.0,0.0,0.0
+Dominican Republic,San Cristobal,0.0,0.0,0.0,0.0
+Dominican Republic,San Juan,0.0,0.0,0.0,0.0
+Dominican Republic,Sanchez Ramirez,0.0,0.0,0.0,0.0
+Dominican Republic,Santiago,0.0,0.0,0.0,0.0
+Dominican Republic,Santo Domingo,0.0,0.0,0.0,0.0
+East Timor,Cova Lima,0.0,0.0,0.0,0.0
+East Timor,Dili,0.0,0.0,0.0,0.0
+East Timor,Lautem,0.0,0.0,0.0,0.0
+Ecuador,Azuay,2.0,4.0,2.0,4.0
+Ecuador,Bolivar,0.0,0.0,0.0,0.0
+Ecuador,Canar,0.0,0.0,0.0,0.0
+Ecuador,Carchi,0.0,0.0,0.0,0.0
+Ecuador,Chimborazo,0.0,0.0,0.0,0.0
+Ecuador,Cotopaxi,0.0,0.0,0.0,0.0
+Ecuador,El Oro,11.0,10.0,1.0,12.0
+Ecuador,Esmeraldas,4.0,14.0,2.0,6.0
+Ecuador,Guayas,3.0,15.0,6.0,9.0
+Ecuador,Imbabura,0.0,0.0,0.0,0.0
+Ecuador,Loja,0.0,1.0,0.0,0.0
+Ecuador,Los Rios,10.0,12.0,4.0,14.0
+Ecuador,Manabi,10.0,11.0,5.0,15.0
+Ecuador,Napo,0.0,0.0,0.0,0.0
+Ecuador,Orellana,0.0,0.0,0.0,0.0
+Ecuador,Pastaza,0.0,0.0,0.0,0.0
+Ecuador,Pichincha,5.0,13.0,4.0,9.0
+Ecuador,Santa Elena,4.0,15.0,3.0,7.0
+Ecuador,Santo Domingo de los Tsachilas,5.0,8.0,2.0,7.0
+Ecuador,Sucumbios,0.0,4.0,1.0,1.0
+Ecuador,Tungurahua,0.0,5.0,5.0,5.0
+Ecuador,Zamora Chinchipe,0.0,0.0,0.0,0.0
+Egypt,Alexandria,0.0,0.0,0.0,0.0
+Egypt,Assiut,0.0,0.0,0.0,0.0
+Egypt,Aswan,0.0,0.0,0.0,0.0
+Egypt,Beheira,0.0,0.0,0.0,0.0
+Egypt,Beni Suef,0.0,0.0,0.0,0.0
+Egypt,Cairo,0.0,0.0,0.0,0.0
+Egypt,Dakahlia,0.0,0.0,0.0,0.0
+Egypt,Damietta,0.0,0.0,0.0,0.0
+Egypt,Fayoum,0.0,0.0,0.0,0.0
+Egypt,Gharbia,0.0,0.0,0.0,0.0
+Egypt,Giza,0.0,0.0,0.0,0.0
+Egypt,Ismailia,0.0,0.0,0.0,0.0
+Egypt,Matrouh,0.0,0.0,0.0,0.0
+Egypt,Menia,0.0,0.0,0.0,0.0
+Egypt,Menoufia,0.0,0.0,0.0,0.0
+Egypt,New Valley,0.0,0.0,0.0,0.0
+Egypt,North Sinai,0.0,0.0,0.0,0.0
+Egypt,Port Said,0.0,0.0,0.0,0.0
+Egypt,Qena,0.0,0.0,0.0,0.0
+Egypt,Red Sea,0.0,0.0,0.0,0.0
+Egypt,Sharqia,0.0,0.0,0.0,0.0
+Egypt,South Sinai,0.0,0.0,0.0,0.0
+El Salvador,Ahuachapan,0.0,0.0,0.0,0.0
+El Salvador,Cabanas,0.0,0.0,0.0,0.0
+El Salvador,Chalatenango,0.0,0.0,0.0,0.0
+El Salvador,Cuscatlan,0.0,0.0,0.0,0.0
+El Salvador,La Libertad,0.0,0.0,0.0,0.0
+El Salvador,La Paz,0.0,0.0,0.0,0.0
+El Salvador,La Union,0.0,0.0,0.0,0.0
+El Salvador,Morazan,0.0,0.0,0.0,0.0
+El Salvador,San Miguel,0.0,0.0,0.0,0.0
+El Salvador,San Salvador,0.0,0.0,0.0,0.0
+El Salvador,San Vicente,0.0,0.0,0.0,0.0
+El Salvador,Santa Ana,0.0,0.0,0.0,0.0
+El Salvador,Sonsonate,0.0,0.0,0.0,0.0
+El Salvador,Usulutan,0.0,0.0,0.0,0.0
+Eritrea,Debub,0.0,0.0,0.0,0.0
+Eritrea,Debubawi Keih Bahri,0.0,0.0,0.0,0.0
+Eritrea,Gash Barka,0.0,0.0,0.0,0.0
+Eritrea,Maekel,0.0,0.0,0.0,0.0
+Eritrea,Semienawi Keih Bahri,0.0,0.0,0.0,0.0
+Ethiopia,Addis Ababa,0.0,0.0,0.0,0.0
+Ethiopia,Afar,0.0,2.0,3.0,3.0
+Ethiopia,Amhara,8.0,10.0,5.0,13.0
+Ethiopia,Benshangul/Gumuz,1.0,6.0,3.0,4.0
+Ethiopia,Central Ethiopia,1.0,3.0,2.0,3.0
+Ethiopia,Dire Dawa,0.0,0.0,0.0,0.0
+Ethiopia,Gambela,1.0,7.0,4.0,5.0
+Ethiopia,Harari,0.0,0.0,0.0,0.0
+Ethiopia,Oromia,2.0,8.0,2.0,4.0
+Ethiopia,Sidama,0.0,0.0,0.0,0.0
+Ethiopia,Somali,0.0,1.0,2.0,2.0
+Ethiopia,South Ethiopia Region,1.0,5.0,4.0,5.0
+Ethiopia,South West,0.0,0.0,0.0,0.0
+Ethiopia,Tigray,2.0,8.0,1.0,3.0
+Fiji,Central,0.0,0.0,0.0,0.0
+Fiji,Northern,0.0,0.0,0.0,0.0
+Finland,Etela-Pohjanmaa,0.0,0.0,0.0,0.0
+Finland,Etela-Savo,0.0,0.0,0.0,0.0
+Finland,Pohjois-Pohjanmaa,0.0,0.0,0.0,0.0
+France,Auvergne-Rhone-Alpes,0.0,0.0,0.0,0.0
+France,Bourgogne-Franche-Comte,0.0,0.0,0.0,0.0
+France,Bretagne,0.0,0.0,0.0,0.0
+France,Corse,0.0,0.0,0.0,0.0
+France,Grand Est,0.0,0.0,0.0,0.0
+France,Hauts-de-France,0.0,0.0,0.0,0.0
+France,Ile-de-France,0.0,1.0,0.0,0.0
+France,Normandie,0.0,0.0,0.0,0.0
+France,Nouvelle-Aquitaine,0.0,0.0,0.0,0.0
+France,Occitanie,0.0,0.0,0.0,0.0
+France,Pays de la Loire,0.0,0.0,0.0,0.0
+France,Provence-Alpes-Cote d'Azur,0.0,0.0,0.0,0.0
+French Guiana,Cayenne,0.0,0.0,0.0,0.0
+French Guiana,Saint-Laurent-du-Maroni,0.0,0.0,0.0,0.0
+French Polynesia,Windward Islands,0.0,0.0,0.0,0.0
+Gabon,Estuaire,0.0,0.0,0.0,0.0
+Gabon,Haut-Ogooue,0.0,0.0,0.0,0.0
+Gabon,Ngounie,0.0,0.0,0.0,0.0
+Gabon,Ogooue-Ivindo,0.0,0.0,0.0,0.0
+Gabon,Ogooue-Maritime,0.0,0.0,0.0,0.0
+Gambia,Banjul,0.0,0.0,0.0,0.0
+Gambia,Brikama,0.0,0.0,0.0,0.0
+Gambia,Kanifing,0.0,0.0,0.0,0.0
+Gambia,Kerewan,0.0,0.0,0.0,0.0
+Georgia,Autonomous Republic of Abkhazia,0.0,0.0,0.0,0.0
+Georgia,Autonomous Republic of Adjara,0.0,0.0,0.0,0.0
+Georgia,Guria,0.0,0.0,0.0,0.0
+Georgia,Imereti,0.0,0.0,0.0,0.0
+Georgia,Kvemo Kartli,0.0,0.0,0.0,0.0
+Georgia,Mtskheta-Mtianeti,0.0,0.0,0.0,0.0
+Georgia,Samegrelo-Zemo Svaneti,0.0,0.0,0.0,0.0
+Georgia,Shida Kartli,0.0,0.0,0.0,0.0
+Georgia,Tbilisi,0.0,0.0,1.0,1.0
+Georgia,Tskhinvali,0.0,0.0,0.0,0.0
+Germany,Baden-Wurttemberg,0.0,0.0,0.0,0.0
+Germany,Bayern,0.0,0.0,0.0,0.0
+Germany,Berlin,0.0,0.0,0.0,0.0
+Germany,Brandenburg,0.0,0.0,0.0,0.0
+Germany,Hamburg,0.0,0.0,0.0,0.0
+Germany,Hessen,0.0,0.0,0.0,0.0
+Germany,Mecklenburg-Vorpommern,0.0,0.0,0.0,0.0
+Germany,Niedersachsen,0.0,0.0,0.0,0.0
+Germany,Nordrhein-Westfalen,0.0,0.0,0.0,0.0
+Germany,Sachsen,0.0,0.0,0.0,0.0
+Germany,Sachsen-Anhalt,0.0,0.0,0.0,0.0
+Germany,Schleswig-Holstein,0.0,0.0,0.0,0.0
+Germany,Thuringen,0.0,0.0,0.0,0.0
+Ghana,Ahafo,0.0,0.0,0.0,0.0
+Ghana,Ashanti,0.0,1.0,0.0,0.0
+Ghana,Bono,0.0,0.0,0.0,0.0
+Ghana,Bono East,0.0,0.0,0.0,0.0
+Ghana,Central,0.0,0.0,0.0,0.0
+Ghana,Eastern,0.0,1.0,1.0,1.0
+Ghana,Greater Accra,0.0,1.0,0.0,0.0
+Ghana,North East,0.0,1.0,1.0,1.0
+Ghana,Northern,0.0,0.0,0.0,0.0
+Ghana,Oti,0.0,0.0,0.0,0.0
+Ghana,Savannah,0.0,0.0,1.0,1.0
+Ghana,Upper East,6.0,4.0,1.0,7.0
+Ghana,Upper West,0.0,0.0,1.0,1.0
+Ghana,Volta,0.0,0.0,0.0,0.0
+Ghana,Western,0.0,0.0,0.0,0.0
+Ghana,Western North,0.0,0.0,0.0,0.0
+Greece,Aegean,0.0,0.0,0.0,0.0
+Greece,Athonite State,0.0,0.0,0.0,0.0
+Greece,Attica,0.0,7.0,3.0,3.0
+Greece,Crete,0.0,0.0,0.0,0.0
+Greece,Epirus-Western Macedonia,0.0,0.0,0.0,0.0
+Greece,Macedonia-Thrace,0.0,1.0,0.0,0.0
+Greece,Peloponnese-Western Greece-Ionian Islands,0.0,0.0,0.0,0.0
+Greece,Thessaly-Central Greece,0.0,0.0,0.0,0.0
+Guatemala,Alta Verapaz,0.0,0.0,1.0,1.0
+Guatemala,Baja Verapaz,0.0,0.0,0.0,0.0
+Guatemala,Chimaltenango,0.0,0.0,0.0,0.0
+Guatemala,Chiquimula,0.0,0.0,1.0,1.0
+Guatemala,El Progreso,0.0,0.0,0.0,0.0
+Guatemala,Escuintla,3.0,5.0,0.0,3.0
+Guatemala,Guatemala,11.0,5.0,1.0,12.0
+Guatemala,Huehuetenango,0.0,0.0,0.0,0.0
+Guatemala,Izabal,0.0,5.0,3.0,3.0
+Guatemala,Jalapa,0.0,0.0,0.0,0.0
+Guatemala,Jutiapa,0.0,0.0,0.0,0.0
+Guatemala,Peten,0.0,0.0,2.0,2.0
+Guatemala,Quetzaltenango,0.0,0.0,0.0,0.0
+Guatemala,Quiche,0.0,0.0,0.0,0.0
+Guatemala,Retalhuleu,0.0,0.0,0.0,0.0
+Guatemala,Sacatepequez,1.0,3.0,0.0,1.0
+Guatemala,San Marcos,0.0,4.0,1.0,1.0
+Guatemala,Santa Rosa,0.0,0.0,0.0,0.0
+Guatemala,Solola,0.0,1.0,2.0,2.0
+Guatemala,Suchitepequez,0.0,0.0,0.0,0.0
+Guatemala,Totonicapan,0.0,0.0,0.0,0.0
+Guatemala,Zacapa,0.0,1.0,1.0,1.0
+Guinea,Boke,0.0,0.0,0.0,0.0
+Guinea,Conakry,0.0,0.0,0.0,0.0
+Guinea,Faranah,0.0,0.0,0.0,0.0
+Guinea,Kankan,0.0,0.0,0.0,0.0
+Guinea,Kindia,0.0,0.0,0.0,0.0
+Guinea,Labe,0.0,0.0,0.0,0.0
+Guinea,Mamou,0.0,0.0,0.0,0.0
+Guinea,Nzerekore,0.0,0.0,0.0,0.0
+Guinea-Bissau,Bafata,0.0,0.0,0.0,0.0
+Guinea-Bissau,Biombo,0.0,0.0,0.0,0.0
+Guinea-Bissau,Bissau,0.0,0.0,0.0,0.0
+Guinea-Bissau,Cacheu,0.0,0.0,0.0,0.0
+Guinea-Bissau,Oio,0.0,0.0,0.0,0.0
+Guinea-Bissau,Tombali,0.0,0.0,0.0,0.0
+Guyana,Barima-Waini,0.0,0.0,0.0,0.0
+Guyana,Cuyuni-Mazaruni,0.0,0.0,0.0,0.0
+Guyana,Demerara-Mahaica,0.0,0.0,0.0,0.0
+Guyana,Essequibo Islands-West Demerara,0.0,0.0,0.0,0.0
+Guyana,Pomeroon-Supenaam,0.0,0.0,0.0,0.0
+Guyana,Upper Demerara-Berbice,0.0,0.0,0.0,0.0
+Haiti,Artibonite,6.0,15.0,3.0,9.0
+Haiti,Centre,1.0,6.0,3.0,4.0
+Haiti,Grande-Anse,0.0,1.0,3.0,3.0
+Haiti,Nippes,0.0,0.0,2.0,2.0
+Haiti,Nord,0.0,3.0,3.0,3.0
+Haiti,Nord-Est,0.0,0.0,0.0,0.0
+Haiti,Nord-Ouest,0.0,0.0,1.0,1.0
+Haiti,Ouest,9.0,10.0,1.0,10.0
+Haiti,Sud,2.0,6.0,3.0,5.0
+Haiti,Sud-Est,0.0,0.0,0.0,0.0
+Honduras,Atlantida,3.0,9.0,4.0,7.0
+Honduras,Bay Islands,0.0,0.0,0.0,0.0
+Honduras,Choluteca,0.0,0.0,0.0,0.0
+Honduras,Colon,2.0,9.0,5.0,7.0
+Honduras,Comayagua,0.0,0.0,0.0,0.0
+Honduras,Copan,0.0,4.0,4.0,4.0
+Honduras,Cortes,2.0,16.0,3.0,5.0
+Honduras,El Paraiso,0.0,3.0,1.0,1.0
+Honduras,Francisco Morazan,3.0,8.0,1.0,4.0
+Honduras,Gracias a Dios,0.0,0.0,0.0,0.0
+Honduras,Intibuca,0.0,0.0,0.0,0.0
+Honduras,La Paz,0.0,0.0,0.0,0.0
+Honduras,Lempira,0.0,0.0,0.0,0.0
+Honduras,Ocotepeque,0.0,0.0,0.0,0.0
+Honduras,Olancho,0.0,13.0,5.0,5.0
+Honduras,Santa Barbara,1.0,3.0,1.0,2.0
+Honduras,Valle,0.0,0.0,0.0,0.0
+Honduras,Yoro,1.0,8.0,3.0,4.0
+Hungary,Budapest,0.0,0.0,0.0,0.0
+Hungary,Csongrad,0.0,0.0,0.0,0.0
+Hungary,Hajdu-Bihar,0.0,0.0,0.0,0.0
+Hungary,Heves,0.0,0.0,0.0,0.0
+Hungary,Komarom-Esztergom,0.0,0.0,0.0,0.0
+Hungary,Pest,0.0,0.0,0.0,0.0
+India,Andaman and Nicobar Islands,0.0,0.0,0.0,0.0
+India,Andhra Pradesh,1.0,4.0,0.0,1.0
+India,Arunachal Pradesh,0.0,0.0,1.0,1.0
+India,Assam,1.0,9.0,1.0,2.0
+India,Bihar,1.0,10.0,4.0,5.0
+India,Chandigarh,0.0,0.0,0.0,0.0
+India,Chhattisgarh,7.0,11.0,2.0,9.0
+India,Delhi,0.0,0.0,0.0,0.0
+India,Goa,0.0,0.0,0.0,0.0
+India,Gujarat,0.0,0.0,0.0,0.0
+India,Haryana,0.0,4.0,2.0,2.0
+India,Himachal Pradesh,0.0,0.0,0.0,0.0
+India,Jammu and Kashmir,7.0,9.0,0.0,7.0
+India,Jharkhand,5.0,9.0,2.0,7.0
+India,Karnataka,1.0,4.0,1.0,2.0
+India,Kerala,0.0,1.0,0.0,0.0
+India,Ladakh,0.0,0.0,0.0,0.0
+India,Madhya Pradesh,1.0,10.0,2.0,3.0
+India,Maharashtra,2.0,7.0,3.0,5.0
+India,Manipur,4.0,9.0,1.0,5.0
+India,Meghalaya,0.0,0.0,0.0,0.0
+India,Mizoram,0.0,0.0,0.0,0.0
+India,Nagaland,0.0,1.0,1.0,1.0
+India,Odisha,2.0,10.0,3.0,5.0
+India,Puducherry,0.0,0.0,0.0,0.0
+India,Punjab,4.0,12.0,3.0,7.0
+India,Rajasthan,0.0,0.0,0.0,0.0
+India,Sikkim,0.0,0.0,0.0,0.0
+India,Tamil Nadu,2.0,9.0,3.0,5.0
+India,Telangana,0.0,4.0,1.0,1.0
+India,Tripura,1.0,5.0,2.0,3.0
+India,Uttar Pradesh,6.0,9.0,2.0,8.0
+India,Uttarakhand,0.0,0.0,0.0,0.0
+India,West Bengal,3.0,6.0,0.0,3.0
+Indian Ocean,North Indian Ocean,5.0,5.0,2.0,7.0
+Indian Ocean,South Indian Ocean,0.0,0.0,0.0,0.0
+Indonesia,Aceh,0.0,0.0,0.0,0.0
+Indonesia,Bali,0.0,0.0,0.0,0.0
+Indonesia,Bangka-Belitung,0.0,0.0,0.0,0.0
+Indonesia,Banten,0.0,0.0,0.0,0.0
+Indonesia,Bengkulu,0.0,0.0,0.0,0.0
+Indonesia,Central Java,0.0,0.0,0.0,0.0
+Indonesia,Central Papua,5.0,11.0,3.0,8.0
+Indonesia,Central Sulawesi,0.0,0.0,0.0,0.0
+Indonesia,East Java,0.0,0.0,0.0,0.0
+Indonesia,East Kalimantan,0.0,0.0,0.0,0.0
+Indonesia,East Nusa Tenggara,0.0,0.0,0.0,0.0
+Indonesia,Gorontalo,0.0,0.0,0.0,0.0
+Indonesia,Highland Papua,4.0,8.0,3.0,7.0
+Indonesia,Jakarta,0.0,0.0,0.0,0.0
+Indonesia,Jambi,0.0,0.0,0.0,0.0
+Indonesia,Lampung,0.0,0.0,0.0,0.0
+Indonesia,Maluku,0.0,0.0,0.0,0.0
+Indonesia,North Kalimantan,0.0,0.0,0.0,0.0
+Indonesia,North Maluku,0.0,0.0,0.0,0.0
+Indonesia,North Sulawesi,0.0,0.0,0.0,0.0
+Indonesia,North Sumatra,0.0,0.0,0.0,0.0
+Indonesia,Papua,0.0,0.0,1.0,1.0
+Indonesia,Riau,0.0,0.0,0.0,0.0
+Indonesia,Riau Islands,0.0,0.0,0.0,0.0
+Indonesia,South Kalimantan,0.0,0.0,0.0,0.0
+Indonesia,South Papua,0.0,0.0,0.0,0.0
+Indonesia,South Sulawesi,0.0,0.0,0.0,0.0
+Indonesia,South Sumatra,0.0,0.0,0.0,0.0
+Indonesia,Southeast Sulawesi,0.0,0.0,0.0,0.0
+Indonesia,Southwest Papua,0.0,0.0,0.0,0.0
+Indonesia,West Java,0.0,0.0,0.0,0.0
+Indonesia,West Kalimantan,0.0,0.0,0.0,0.0
+Indonesia,West Nusa Tenggara,0.0,0.0,0.0,0.0
+Indonesia,West Papua,0.0,0.0,0.0,0.0
+Indonesia,West Sulawesi,0.0,0.0,0.0,0.0
+Indonesia,West Sumatra,0.0,0.0,0.0,0.0
+Indonesia,Yogyakarta,0.0,0.0,0.0,0.0
+Iran,Alborz,0.0,1.0,1.0,1.0
+Iran,Ardabil,0.0,0.0,0.0,0.0
+Iran,Bushehr,0.0,0.0,0.0,0.0
+Iran,Chaharmahal and Bakhtiari,0.0,0.0,0.0,0.0
+Iran,East Azerbaijan,0.0,1.0,0.0,0.0
+Iran,Fars,0.0,1.0,2.0,2.0
+Iran,Gilan,0.0,0.0,0.0,0.0
+Iran,Golestan,0.0,0.0,0.0,0.0
+Iran,Hamadan,0.0,1.0,1.0,1.0
+Iran,Hormozgan,0.0,0.0,1.0,1.0
+Iran,Ilam,0.0,1.0,1.0,1.0
+Iran,Isfahan,0.0,1.0,0.0,0.0
+Iran,Kerman,0.0,0.0,0.0,0.0
+Iran,Kermanshah,0.0,1.0,0.0,0.0
+Iran,Khuzestan,0.0,1.0,1.0,1.0
+Iran,Kohgiluyeh and Boyer-Ahmad,0.0,0.0,0.0,0.0
+Iran,Kurdistan,0.0,2.0,2.0,2.0
+Iran,Lorestan,0.0,1.0,0.0,0.0
+Iran,Markazi,0.0,1.0,0.0,0.0
+Iran,Mazandaran,0.0,0.0,1.0,1.0
+Iran,North Khorasan,0.0,0.0,0.0,0.0
+Iran,Qazvin,0.0,0.0,0.0,0.0
+Iran,Qom,0.0,1.0,0.0,0.0
+Iran,Razavi Khorasan,0.0,0.0,0.0,0.0
+Iran,Semnan,0.0,0.0,0.0,0.0
+Iran,Sistan and Baluchestan,4.0,7.0,4.0,8.0
+Iran,South Khorasan,0.0,0.0,0.0,0.0
+Iran,Tehran,0.0,1.0,2.0,2.0
+Iran,West Azerbaijan,0.0,2.0,1.0,1.0
+Iran,Yazd,0.0,0.0,0.0,0.0
+Iran,Zanjan,0.0,1.0,0.0,0.0
+Iraq,Al Anbar,3.0,8.0,1.0,4.0
+Iraq,Al Basrah,3.0,14.0,2.0,5.0
+Iraq,Al Muthanna,0.0,6.0,4.0,4.0
+Iraq,Al Najaf,0.0,6.0,2.0,2.0
+Iraq,Al Qadissiya,0.0,3.0,1.0,1.0
+Iraq,Al Sulaymaniyah,5.0,11.0,1.0,6.0
+Iraq,Babil,0.0,7.0,0.0,0.0
+Iraq,Baghdad,2.0,3.0,2.0,4.0
+Iraq,Diyala,1.0,6.0,0.0,1.0
+Iraq,Duhok,4.0,7.0,1.0,5.0
+Iraq,Erbil,6.0,7.0,4.0,10.0
+Iraq,Kerbala,0.0,0.0,0.0,0.0
+Iraq,Kirkuk,1.0,13.0,2.0,3.0
+Iraq,Maysan,4.0,14.0,1.0,5.0
+Iraq,Ninewa,5.0,5.0,0.0,5.0
+Iraq,Salah Al Din,1.0,13.0,3.0,4.0
+Iraq,Thi Qar,4.0,10.0,1.0,5.0
+Iraq,Wassit,0.0,1.0,1.0,1.0
+Ireland,Limerick City and County,0.0,0.0,0.0,0.0
+Israel,HaDarom,0.0,4.0,3.0,3.0
+Israel,HaMerkaz,1.0,3.0,4.0,5.0
+Israel,HaZafon,12.0,2.0,1.0,13.0
+Israel,Haifa,2.0,1.0,2.0,4.0
+Israel,Jerusalem,0.0,1.0,1.0,1.0
+Israel,Tel Aviv,3.0,4.0,3.0,6.0
+Italy,Calabria,0.0,0.0,0.0,0.0
+Italy,Campania,0.0,0.0,0.0,0.0
+Italy,Emilia-Romagna,0.0,0.0,0.0,0.0
+Italy,Liguria,0.0,0.0,0.0,0.0
+Italy,Lombardia,0.0,0.0,0.0,0.0
+Italy,Piemonte,0.0,0.0,0.0,0.0
+Italy,Puglia,0.0,0.0,0.0,0.0
+Italy,Sardegna,0.0,0.0,0.0,0.0
+Italy,Sicilia,0.0,0.0,0.0,0.0
+Italy,Toscana,0.0,0.0,0.0,0.0
+Italy,Veneto,0.0,0.0,0.0,0.0
+Ivory Coast,Abidjan,0.0,0.0,0.0,0.0
+Ivory Coast,Bas-Sassandra,0.0,0.0,0.0,0.0
+Ivory Coast,Comoe,0.0,0.0,0.0,0.0
+Ivory Coast,Denguele,0.0,0.0,0.0,0.0
+Ivory Coast,Goh-Djiboua,0.0,0.0,0.0,0.0
+Ivory Coast,Lacs,0.0,0.0,0.0,0.0
+Ivory Coast,Lagunes,0.0,0.0,0.0,0.0
+Ivory Coast,Montagnes,0.0,0.0,0.0,0.0
+Ivory Coast,Sassandra-Marahoue,0.0,0.0,0.0,0.0
+Ivory Coast,Savanes,0.0,0.0,0.0,0.0
+Ivory Coast,Vallee du Bandama,0.0,0.0,0.0,0.0
+Ivory Coast,Woroba,0.0,0.0,0.0,0.0
+Ivory Coast,Yamoussoukro,0.0,0.0,0.0,0.0
+Ivory Coast,Zanzan,0.0,0.0,0.0,0.0
+Jamaica,Clarendon,0.0,1.0,1.0,1.0
+Jamaica,Hanover,0.0,0.0,0.0,0.0
+Jamaica,Kingston,2.0,15.0,2.0,4.0
+Jamaica,Manchester,0.0,1.0,1.0,1.0
+Jamaica,Portland,0.0,0.0,0.0,0.0
+Jamaica,Saint Ann,0.0,0.0,0.0,0.0
+Jamaica,Saint Catherine,4.0,9.0,3.0,7.0
+Jamaica,Saint Elizabeth,0.0,0.0,0.0,0.0
+Jamaica,Saint James,3.0,3.0,2.0,5.0
+Jamaica,Saint Mary,0.0,0.0,0.0,0.0
+Jamaica,Saint Thomas,0.0,0.0,0.0,0.0
+Jamaica,Trelawny,0.0,0.0,0.0,0.0
+Jamaica,Westmoreland,0.0,6.0,3.0,3.0
+Japan,Nara,0.0,0.0,0.0,0.0
+Japan,Wakayama,0.0,0.0,0.0,0.0
+Jordan,Al Aqabah,0.0,0.0,0.0,0.0
+Jordan,Al Balqa,0.0,0.0,0.0,0.0
+Jordan,Al Karak,0.0,0.0,0.0,0.0
+Jordan,Al Mafraq,0.0,0.0,0.0,0.0
+Jordan,Amman,0.0,0.0,0.0,0.0
+Jordan,Az Zarqa,0.0,0.0,0.0,0.0
+Jordan,Irbid,0.0,0.0,0.0,0.0
+Jordan,Jerash,0.0,0.0,0.0,0.0
+Jordan,Maan,0.0,0.0,0.0,0.0
+Jordan,Madaba,0.0,0.0,0.0,0.0
+Kazakhstan,Almaty,0.0,0.0,0.0,0.0
+Kazakhstan,Almaty City,0.0,0.0,0.0,0.0
+Kazakhstan,Aqmola,0.0,0.0,0.0,0.0
+Kazakhstan,Aqtobe,0.0,0.0,0.0,0.0
+Kazakhstan,Astana City,0.0,0.0,0.0,0.0
+Kazakhstan,Atyrau,0.0,0.0,0.0,0.0
+Kazakhstan,East Kazakhstan,0.0,0.0,0.0,0.0
+Kazakhstan,Kostanay,0.0,0.0,0.0,0.0
+Kazakhstan,Kyzylorda,0.0,0.0,0.0,0.0
+Kazakhstan,Mangystau,0.0,0.0,0.0,0.0
+Kazakhstan,North Kazakhstan,0.0,0.0,0.0,0.0
+Kazakhstan,Pavlodar,0.0,0.0,0.0,0.0
+Kazakhstan,Qaraghandy,0.0,0.0,0.0,0.0
+Kazakhstan,Shymkent,0.0,0.0,0.0,0.0
+Kazakhstan,Turkistan,0.0,0.0,0.0,0.0
+Kazakhstan,West Kazakhstan,0.0,0.0,0.0,0.0
+Kazakhstan,Zhambyl,0.0,0.0,0.0,0.0
+Kenya,Baringo,3.0,6.0,3.0,6.0
+Kenya,Bomet,0.0,0.0,0.0,0.0
+Kenya,Bungoma,0.0,0.0,0.0,0.0
+Kenya,Busia,0.0,0.0,0.0,0.0
+Kenya,Elgeyo Marakwet,0.0,2.0,2.0,2.0
+Kenya,Embu,0.0,0.0,0.0,0.0
+Kenya,Garissa,5.0,7.0,1.0,6.0
+Kenya,Homa Bay,0.0,0.0,0.0,0.0
+Kenya,Isiolo,0.0,2.0,0.0,0.0
+Kenya,Kajiado,0.0,0.0,0.0,0.0
+Kenya,Kakamega,0.0,0.0,0.0,0.0
+Kenya,Kericho,0.0,0.0,0.0,0.0
+Kenya,Kiambu,0.0,0.0,0.0,0.0
+Kenya,Kilifi,0.0,0.0,0.0,0.0
+Kenya,Kirinyaga,0.0,0.0,0.0,0.0
+Kenya,Kisii,0.0,0.0,1.0,1.0
+Kenya,Kisumu,0.0,0.0,0.0,0.0
+Kenya,Kitui,0.0,0.0,0.0,0.0
+Kenya,Kwale,0.0,0.0,0.0,0.0
+Kenya,Laikipia,0.0,2.0,0.0,0.0
+Kenya,Lamu,1.0,3.0,2.0,3.0
+Kenya,Machakos,0.0,0.0,1.0,1.0
+Kenya,Makueni,0.0,0.0,0.0,0.0
+Kenya,Mandera,4.0,12.0,3.0,7.0
+Kenya,Marsabit,1.0,2.0,1.0,2.0
+Kenya,Meru,0.0,3.0,3.0,3.0
+Kenya,Migori,0.0,0.0,0.0,0.0
+Kenya,Mombasa,0.0,0.0,0.0,0.0
+Kenya,Muranga,0.0,0.0,0.0,0.0
+Kenya,Nairobi,1.0,5.0,2.0,3.0
+Kenya,Nakuru,0.0,1.0,1.0,1.0
+Kenya,Nandi,0.0,0.0,0.0,0.0
+Kenya,Narok,0.0,0.0,1.0,1.0
+Kenya,Nyamira,0.0,0.0,0.0,0.0
+Kenya,Nyandarua,0.0,0.0,0.0,0.0
+Kenya,Nyeri,0.0,0.0,0.0,0.0
+Kenya,Samburu,3.0,7.0,3.0,6.0
+Kenya,Siaya,0.0,0.0,0.0,0.0
+Kenya,Taita Taveta,0.0,0.0,0.0,0.0
+Kenya,Tana River,0.0,1.0,1.0,1.0
+Kenya,Tharaka-Nithi,0.0,0.0,0.0,0.0
+Kenya,Trans Nzoia,0.0,0.0,0.0,0.0
+Kenya,Turkana,2.0,3.0,4.0,6.0
+Kenya,Uasin Gishu,0.0,0.0,0.0,0.0
+Kenya,Vihiga,0.0,0.0,0.0,0.0
+Kenya,Wajir,0.0,0.0,0.0,0.0
+Kenya,West Pokot,1.0,3.0,1.0,2.0
+Kosovo,Ferizaj,0.0,0.0,0.0,0.0
+Kosovo,Gjakova,0.0,0.0,0.0,0.0
+Kosovo,Gjilan,0.0,0.0,0.0,0.0
+Kosovo,Mitrovica,0.0,2.0,1.0,1.0
+Kosovo,Peja,0.0,0.0,0.0,0.0
+Kosovo,Pristina,0.0,0.0,0.0,0.0
+Kosovo,Prizreni,0.0,0.0,0.0,0.0
+Kyrgyzstan,Batken,0.0,0.0,0.0,0.0
+Kyrgyzstan,Bishkek,0.0,0.0,1.0,1.0
+Kyrgyzstan,Chui,0.0,0.0,0.0,0.0
+Kyrgyzstan,Issyk-Kul,0.0,0.0,0.0,0.0
+Kyrgyzstan,Jalal-Abad,0.0,0.0,0.0,0.0
+Kyrgyzstan,Naryn,0.0,0.0,0.0,0.0
+Kyrgyzstan,Osh,0.0,0.0,0.0,0.0
+Kyrgyzstan,Osh City,0.0,0.0,0.0,0.0
+Kyrgyzstan,Talas,0.0,0.0,0.0,0.0
+Laos,Bokeo,0.0,0.0,0.0,0.0
+Laos,Champasak,0.0,0.0,0.0,0.0
+Laos,Vientiane Prefecture,0.0,0.0,0.0,0.0
+Latvia,Kraslavas,0.0,0.0,0.0,0.0
+Lebanon,Akkar,0.0,3.0,2.0,2.0
+Lebanon,Al Nabatieh,8.0,6.0,1.0,9.0
+Lebanon,Baalbek-Hermel,2.0,7.0,4.0,6.0
+Lebanon,Beirut,1.0,1.0,2.0,3.0
+Lebanon,Bekaa,2.0,2.0,2.0,4.0
+Lebanon,Mount Lebanon,2.0,3.0,3.0,5.0
+Lebanon,North,0.0,5.0,4.0,4.0
+Lebanon,South,10.0,7.0,2.0,12.0
+Lesotho,Berea,0.0,0.0,0.0,0.0
+Lesotho,Leribe,0.0,0.0,0.0,0.0
+Lesotho,Mafeteng,0.0,0.0,0.0,0.0
+Lesotho,Maseru,0.0,0.0,0.0,0.0
+Lesotho,Mokhotlong,0.0,0.0,0.0,0.0
+Lesotho,Quthing,0.0,0.0,0.0,0.0
+Liberia,Bong,0.0,0.0,0.0,0.0
+Liberia,Gbarpolu,0.0,0.0,0.0,0.0
+Liberia,Grand Cape Mount,0.0,0.0,0.0,0.0
+Liberia,Margibi,0.0,0.0,0.0,0.0
+Liberia,Montserrado,0.0,0.0,0.0,0.0
+Liberia,Nimba,0.0,0.0,0.0,0.0
+Libya,East,0.0,3.0,3.0,3.0
+Libya,South,0.0,0.0,0.0,0.0
+Libya,West,10.0,8.0,5.0,15.0
+Lithuania,Utenos,0.0,0.0,0.0,0.0
+Lithuania,Vilniaus,0.0,0.0,0.0,0.0
+Madagascar,Alaotra Mangoro,0.0,0.0,3.0,3.0
+Madagascar,Amoron I Mania,0.0,0.0,1.0,1.0
+Madagascar,Analamanga,3.0,8.0,4.0,7.0
+Madagascar,Analanjirofo,0.0,0.0,0.0,0.0
+Madagascar,Androy,0.0,0.0,1.0,1.0
+Madagascar,Anosy,0.0,0.0,0.0,0.0
+Madagascar,Atsimo Andrefana,0.0,0.0,0.0,0.0
+Madagascar,Atsimo Atsinanana,0.0,0.0,1.0,1.0
+Madagascar,Atsinanana,0.0,0.0,0.0,0.0
+Madagascar,Betsiboka,2.0,11.0,4.0,6.0
+Madagascar,Boeny,1.0,5.0,3.0,4.0
+Madagascar,Bongolava,1.0,4.0,1.0,2.0
+Madagascar,Diana,0.0,0.0,0.0,0.0
+Madagascar,Haute Matsiatra,0.0,0.0,0.0,0.0
+Madagascar,Ihorombe,0.0,0.0,0.0,0.0
+Madagascar,Itasy,0.0,2.0,2.0,2.0
+Madagascar,Melaky,1.0,6.0,3.0,4.0
+Madagascar,Menabe,1.0,4.0,2.0,3.0
+Madagascar,Sava,0.0,0.0,0.0,0.0
+Madagascar,Sofia,0.0,0.0,2.0,2.0
+Madagascar,Vakinankaratra,1.0,2.0,1.0,2.0
+Madagascar,Vatovavy Fitovinany,0.0,0.0,0.0,0.0
+Malawi,Central,0.0,0.0,0.0,0.0
+Malawi,Northern,0.0,0.0,0.0,0.0
+Malawi,Southern,0.0,0.0,0.0,0.0
+Malaysia,Federal Territory of Kuala Lumpur,0.0,0.0,0.0,0.0
+Malaysia,Johor,0.0,0.0,0.0,0.0
+Malaysia,Penang,0.0,0.0,0.0,0.0
+Malaysia,Perak,0.0,0.0,0.0,0.0
+Malaysia,Sabah,0.0,0.0,0.0,0.0
+Malaysia,Selangor,0.0,0.0,0.0,0.0
+Malaysia,Terengganu,0.0,0.0,0.0,0.0
+Maldives,Male Atoll,0.0,0.0,0.0,0.0
+Maldives,Male City,0.0,0.0,0.0,0.0
+Mali,Bamako,0.0,0.0,0.0,0.0
+Mali,Gao,1.0,18.0,2.0,3.0
+Mali,Kayes,5.0,11.0,2.0,7.0
+Mali,Kidal,4.0,8.0,2.0,6.0
+Mali,Koulikoro,8.0,11.0,4.0,12.0
+Mali,Menaka,1.0,12.0,0.0,1.0
+Mali,Mopti,1.0,14.0,1.0,2.0
+Mali,Segou,9.0,11.0,1.0,10.0
+Mali,Sikasso,4.0,7.0,2.0,6.0
+Mali,Tombouctou,10.0,11.0,0.0,10.0
+Malta,Central,0.0,0.0,0.0,0.0
+Martinique,Fort-de-France,0.0,0.0,0.0,0.0
+Mauritania,Adrar,0.0,0.0,0.0,0.0
+Mauritania,Brakna,0.0,0.0,0.0,0.0
+Mauritania,Hodh Ech Chargi,0.0,0.0,0.0,0.0
+Mauritania,Hodh El Gharbi,0.0,0.0,0.0,0.0
+Mauritania,Nouakchott,0.0,0.0,0.0,0.0
+Mauritania,Tiris Zemmour,0.0,0.0,0.0,0.0
+Mauritania,Trarza,0.0,0.0,0.0,0.0
+Mauritius,Flacq,0.0,0.0,0.0,0.0
+Mauritius,Grand Port,0.0,0.0,0.0,0.0
+Mauritius,Moka,0.0,0.0,0.0,0.0
+Mauritius,Pamplemousses,0.0,0.0,0.0,0.0
+Mauritius,Plaines Wilhems,0.0,0.0,0.0,0.0
+Mauritius,Port Louis,0.0,0.0,0.0,0.0
+Mauritius,Riviere du Rempart,0.0,0.0,0.0,0.0
+Mauritius,Savanne,0.0,0.0,0.0,0.0
+Mayotte,Bandraboua,0.0,0.0,0.0,0.0
+Mayotte,Dembeni,0.0,0.0,0.0,0.0
+Mayotte,Mamoudzou,0.0,0.0,0.0,0.0
+Mayotte,Tsingoni,0.0,0.0,0.0,0.0
+Mediterranean Sea,Central Mediterranean Sea,0.0,0.0,0.0,0.0
+Mediterranean Sea,Eastern Mediterranean Sea,0.0,0.0,0.0,0.0
+Mediterranean Sea,Western Mediterranean Sea,0.0,0.0,0.0,0.0
+Mediterranean Sea,Wider Black Sea Region,0.0,1.0,2.0,2.0
+Mexico,Aguascalientes,0.0,1.0,1.0,1.0
+Mexico,Baja California,7.0,14.0,3.0,10.0
+Mexico,Baja California Sur,2.0,2.0,2.0,4.0
+Mexico,Campeche,3.0,9.0,2.0,5.0
+Mexico,Chiapas,10.0,9.0,2.0,12.0
+Mexico,Chihuahua,6.0,16.0,0.0,6.0
+Mexico,Ciudad de Mexico,5.0,15.0,4.0,9.0
+Mexico,Coahuila de Zaragoza,0.0,3.0,1.0,1.0
+Mexico,Colima,7.0,6.0,1.0,8.0
+Mexico,Durango,0.0,2.0,4.0,4.0
+Mexico,Guanajuato,6.0,14.0,2.0,8.0
+Mexico,Guerrero,7.0,12.0,3.0,10.0
+Mexico,Hidalgo,5.0,19.0,2.0,7.0
+Mexico,Jalisco,3.0,15.0,3.0,6.0
+Mexico,Mexico,3.0,15.0,3.0,6.0
+Mexico,Michoacan de Ocampo,6.0,20.0,2.0,8.0
+Mexico,Morelos,2.0,10.0,2.0,4.0
+Mexico,Nayarit,0.0,0.0,0.0,0.0
+Mexico,Nuevo Leon,3.0,7.0,2.0,5.0
+Mexico,Oaxaca,2.0,16.0,1.0,3.0
+Mexico,Puebla,3.0,13.0,3.0,6.0
+Mexico,Queretaro,0.0,0.0,0.0,0.0
+Mexico,Quintana Roo,3.0,6.0,2.0,5.0
+Mexico,San Luis Potosi,1.0,9.0,3.0,4.0
+Mexico,Sinaloa,12.0,14.0,3.0,15.0
+Mexico,Sonora,3.0,14.0,3.0,6.0
+Mexico,Tabasco,7.0,5.0,1.0,8.0
+Mexico,Tamaulipas,6.0,8.0,3.0,9.0
+Mexico,Tlaxcala,0.0,0.0,1.0,1.0
+Mexico,Veracruz de Ignacio de la Llave,9.0,10.0,0.0,9.0
+Mexico,Yucatan,0.0,0.0,0.0,0.0
+Mexico,Zacatecas,0.0,11.0,1.0,1.0
+Moldova,Balti,0.0,0.0,0.0,0.0
+Moldova,Bender,0.0,0.0,0.0,0.0
+Moldova,Causeni,0.0,0.0,0.0,0.0
+Moldova,Chisinau,0.0,0.0,0.0,0.0
+Moldova,Edinet,0.0,0.0,0.0,0.0
+Moldova,Gagauzia,0.0,0.0,0.0,0.0
+Moldova,Grigoriopol,0.0,0.0,0.0,0.0
+Moldova,Orhei,0.0,0.0,0.0,0.0
+Moldova,Ribnita,0.0,0.0,0.0,0.0
+Moldova,Slobozia,0.0,0.0,0.0,0.0
+Moldova,Soroca,0.0,0.0,0.0,0.0
+Moldova,Tiraspol,0.0,0.0,0.0,0.0
+Montenegro,Budva,0.0,0.0,0.0,0.0
+Montenegro,Danilovgrad,0.0,0.0,0.0,0.0
+Montenegro,Podgorica,0.0,0.0,0.0,0.0
+Montenegro,Zabljak,0.0,0.0,0.0,0.0
+Morocco,Beni Mellal-Khenifra,0.0,0.0,0.0,0.0
+Morocco,Casablanca-Settat,0.0,0.0,0.0,0.0
+Morocco,Draa-Tafilalet,0.0,0.0,0.0,0.0
+Morocco,Eddakhla-Oued Eddahab,0.0,0.0,0.0,0.0
+Morocco,Fes-Meknes,0.0,0.0,0.0,0.0
+Morocco,Guelmim-Oued Noun,0.0,0.0,0.0,0.0
+Morocco,Laayoune-Sakia El Hamra,0.0,0.0,0.0,0.0
+Morocco,Marrakech-Safi,0.0,0.0,0.0,0.0
+Morocco,Oriental,0.0,0.0,0.0,0.0
+Morocco,Rabat-Sale-Kenitra,0.0,0.0,0.0,0.0
+Morocco,Souss-Massa,0.0,0.0,0.0,0.0
+Morocco,Tanger-Tetouan-Al Hoceima,0.0,0.0,0.0,0.0
+Mozambique,Cabo Delgado,6.0,9.0,1.0,7.0
+Mozambique,Gaza,0.0,0.0,0.0,0.0
+Mozambique,Inhambane,0.0,0.0,0.0,0.0
+Mozambique,Manica,0.0,0.0,0.0,0.0
+Mozambique,Maputo,0.0,0.0,0.0,0.0
+Mozambique,Maputo City,0.0,1.0,0.0,0.0
+Mozambique,Nampula,0.0,1.0,1.0,1.0
+Mozambique,Niassa,0.0,0.0,0.0,0.0
+Mozambique,Sofala,0.0,0.0,0.0,0.0
+Mozambique,Tete,0.0,0.0,0.0,0.0
+Mozambique,Zambezia,0.0,0.0,0.0,0.0
+Myanmar,Ayeyarwady,6.0,10.0,1.0,7.0
+Myanmar,Bago-East,8.0,13.0,1.0,9.0
+Myanmar,Bago-West,12.0,13.0,3.0,15.0
+Myanmar,Chin,3.0,9.0,3.0,6.0
+Myanmar,Kachin,6.0,10.0,3.0,9.0
+Myanmar,Kayah,2.0,7.0,3.0,5.0
+Myanmar,Kayin,3.0,10.0,3.0,6.0
+Myanmar,Magway,6.0,9.0,3.0,9.0
+Myanmar,Mandalay,5.0,15.0,4.0,9.0
+Myanmar,Mon,2.0,7.0,3.0,5.0
+Myanmar,Nay Pyi Taw,3.0,8.0,1.0,4.0
+Myanmar,Rakhine,6.0,2.0,1.0,7.0
+Myanmar,Sagaing,3.0,6.0,0.0,3.0
+Myanmar,Shan-East,0.0,0.0,1.0,1.0
+Myanmar,Shan-North,6.0,8.0,2.0,8.0
+Myanmar,Shan-South,7.0,8.0,2.0,9.0
+Myanmar,Tanintharyi,5.0,17.0,1.0,6.0
+Myanmar,Yangon,2.0,5.0,2.0,4.0
+Namibia,Erongo,0.0,0.0,0.0,0.0
+Namibia,Karas,0.0,0.0,0.0,0.0
+Namibia,Kavango East,0.0,0.0,0.0,0.0
+Namibia,Khomas,0.0,0.0,0.0,0.0
+Namibia,Omaheke,0.0,0.0,0.0,0.0
+Namibia,Oshikoto,0.0,0.0,0.0,0.0
+Namibia,Zambezi,0.0,0.0,0.0,0.0
+Nepal,Bagmati,0.0,0.0,0.0,0.0
+Nepal,Gandaki,0.0,0.0,0.0,0.0
+Nepal,Karnali,0.0,0.0,0.0,0.0
+Nepal,Koshi,0.0,0.0,0.0,0.0
+Nepal,Lumbini,0.0,0.0,0.0,0.0
+Nepal,Madhesh,0.0,0.0,0.0,0.0
+Nepal,Sudurpashchim,0.0,0.0,0.0,0.0
+Netherlands,Groningen,0.0,0.0,0.0,0.0
+Netherlands,Noord-Brabant,0.0,0.0,0.0,0.0
+Netherlands,Noord-Holland,0.0,0.0,0.0,0.0
+Netherlands,Zuid-Holland,0.0,0.0,0.0,0.0
+New Caledonia,South,0.0,0.0,0.0,0.0
+Nicaragua,Carazo,0.0,0.0,0.0,0.0
+Nicaragua,Chinandega,0.0,0.0,0.0,0.0
+Nicaragua,Costa Caribe Norte,0.0,0.0,0.0,0.0
+Nicaragua,Costa Caribe Sur,0.0,0.0,0.0,0.0
+Nicaragua,Esteli,0.0,0.0,0.0,0.0
+Nicaragua,Granada,0.0,0.0,0.0,0.0
+Nicaragua,Jinotega,0.0,0.0,0.0,0.0
+Nicaragua,Madriz,0.0,0.0,0.0,0.0
+Nicaragua,Managua,0.0,0.0,0.0,0.0
+Nicaragua,Masaya,0.0,0.0,0.0,0.0
+Nicaragua,Matagalpa,0.0,0.0,0.0,0.0
+Nicaragua,Rio San Juan,0.0,0.0,0.0,0.0
+Niger,Agadez,0.0,2.0,1.0,1.0
+Niger,Diffa,2.0,10.0,2.0,4.0
+Niger,Dosso,3.0,6.0,2.0,5.0
+Niger,Maradi,1.0,4.0,4.0,5.0
+Niger,Niamey,0.0,0.0,0.0,0.0
+Niger,Tahoua,2.0,9.0,2.0,4.0
+Niger,Tillaberi,7.0,17.0,0.0,7.0
+Niger,Zinder,0.0,0.0,0.0,0.0
+Nigeria,Abia,3.0,6.0,2.0,5.0
+Nigeria,Adamawa,7.0,7.0,1.0,8.0
+Nigeria,Akwa Ibom,1.0,11.0,3.0,4.0
+Nigeria,Anambra,6.0,8.0,3.0,9.0
+Nigeria,Bauchi,3.0,5.0,3.0,6.0
+Nigeria,Bayelsa,2.0,2.0,3.0,5.0
+Nigeria,Benue,10.0,6.0,1.0,11.0
+Nigeria,Borno,8.0,8.0,0.0,8.0
+Nigeria,Cross River,2.0,6.0,4.0,6.0
+Nigeria,Delta,7.0,10.0,2.0,9.0
+Nigeria,Ebonyi,2.0,8.0,5.0,7.0
+Nigeria,Edo,5.0,12.0,5.0,10.0
+Nigeria,Ekiti,0.0,0.0,0.0,0.0
+Nigeria,Enugu,2.0,10.0,0.0,2.0
+Nigeria,Federal Capital Territory,3.0,8.0,1.0,4.0
+Nigeria,Gombe,0.0,0.0,0.0,0.0
+Nigeria,Imo,3.0,14.0,4.0,7.0
+Nigeria,Jigawa,0.0,0.0,0.0,0.0
+Nigeria,Kaduna,6.0,7.0,0.0,6.0
+Nigeria,Kano,0.0,1.0,2.0,2.0
+Nigeria,Katsina,7.0,11.0,3.0,10.0
+Nigeria,Kebbi,3.0,11.0,4.0,7.0
+Nigeria,Kogi,5.0,11.0,1.0,6.0
+Nigeria,Kwara,8.0,9.0,2.0,10.0
+Nigeria,Lagos,6.0,7.0,1.0,7.0
+Nigeria,Nassarawa,3.0,13.0,3.0,6.0
+Nigeria,Niger,9.0,11.0,2.0,11.0
+Nigeria,Ogun,6.0,8.0,2.0,8.0
+Nigeria,Ondo,3.0,10.0,3.0,6.0
+Nigeria,Osun,0.0,6.0,2.0,2.0
+Nigeria,Oyo,0.0,9.0,3.0,3.0
+Nigeria,Plateau,7.0,9.0,3.0,10.0
+Nigeria,Rivers,6.0,10.0,2.0,8.0
+Nigeria,Sokoto,6.0,11.0,5.0,11.0
+Nigeria,Taraba,5.0,11.0,1.0,6.0
+Nigeria,Yobe,7.0,12.0,3.0,10.0
+Nigeria,Zamfara,10.0,10.0,1.0,11.0
+North Korea,Kangwon,0.0,0.0,0.0,0.0
+North Korea,North Hamgyong,0.0,0.0,0.0,0.0
+North Korea,North Pyongan,0.0,0.0,0.0,0.0
+North Korea,Pyongyang,0.0,0.0,0.0,0.0
+North Korea,Rason,0.0,0.0,0.0,0.0
+North Korea,Ryanggang,0.0,0.0,0.0,0.0
+North Korea,South Pyongan,0.0,0.0,0.0,0.0
+North Macedonia,Centar,0.0,0.0,0.0,0.0
+North Macedonia,Chucher-Sandevo,0.0,0.0,0.0,0.0
+North Macedonia,Gevgelija,0.0,0.0,0.0,0.0
+North Macedonia,Gostivar,0.0,0.0,0.0,0.0
+North Macedonia,Kichevo,0.0,0.0,0.0,0.0
+North Macedonia,Kumanovo,0.0,0.0,0.0,0.0
+North Macedonia,Lipkovo,0.0,0.0,0.0,0.0
+North Macedonia,Ohrid,0.0,0.0,0.0,0.0
+North Macedonia,Rosoman,0.0,0.0,0.0,0.0
+North Macedonia,Tetovo,0.0,0.0,0.0,0.0
+Norway,Oslo,0.0,0.0,0.0,0.0
+Oman,Dhofar,0.0,0.0,0.0,0.0
+Oman,Muscat,0.0,0.0,0.0,0.0
+Pakistan,Azad Jammu and Kashmir,0.0,1.0,1.0,1.0
+Pakistan,Balochistan,14.0,13.0,0.0,14.0
+Pakistan,Federal Capital Territory,0.0,0.0,0.0,0.0
+Pakistan,Gilgit-Baltistan,0.0,0.0,0.0,0.0
+Pakistan,Khyber Pakhtunkhwa,15.0,12.0,2.0,17.0
+Pakistan,Punjab,4.0,9.0,3.0,7.0
+Pakistan,Sindh,6.0,10.0,2.0,8.0
+Palestine,Gaza Strip,6.0,10.0,1.0,7.0
+Palestine,West Bank,5.0,15.0,0.0,5.0
+Panama,Bocas del Toro,0.0,0.0,0.0,0.0
+Panama,Chiriqui,0.0,0.0,0.0,0.0
+Panama,Cocle,0.0,0.0,0.0,0.0
+Panama,Colon,0.0,0.0,0.0,0.0
+Panama,Darien,0.0,0.0,0.0,0.0
+Panama,Panama,0.0,0.0,0.0,0.0
+Panama,Panama Oeste,0.0,0.0,0.0,0.0
+Panama,Veraguas,0.0,0.0,0.0,0.0
+Papua New Guinea,Bougainville,0.0,0.0,0.0,0.0
+Papua New Guinea,Central,0.0,0.0,0.0,0.0
+Papua New Guinea,Chimbu,0.0,0.0,0.0,0.0
+Papua New Guinea,East Sepik,0.0,0.0,0.0,0.0
+Papua New Guinea,Enga,0.0,0.0,0.0,0.0
+Papua New Guinea,Hela,0.0,0.0,0.0,0.0
+Papua New Guinea,Jiwaka,0.0,0.0,0.0,0.0
+Papua New Guinea,Madang,0.0,0.0,0.0,0.0
+Papua New Guinea,Manus,0.0,0.0,0.0,0.0
+Papua New Guinea,Milne Bay,0.0,0.0,0.0,0.0
+Papua New Guinea,Morobe,0.0,0.0,0.0,0.0
+Papua New Guinea,National Capital District,0.0,0.0,0.0,0.0
+Papua New Guinea,New Ireland,0.0,0.0,0.0,0.0
+Papua New Guinea,Oro,0.0,0.0,0.0,0.0
+Papua New Guinea,Southern Highlands,0.0,0.0,0.0,0.0
+Papua New Guinea,West New Britain,0.0,0.0,0.0,0.0
+Papua New Guinea,Western,0.0,0.0,0.0,0.0
+Paraguay,Alto Paraguay,0.0,0.0,0.0,0.0
+Paraguay,Alto Parana,0.0,0.0,0.0,0.0
+Paraguay,Amambay,0.0,0.0,0.0,0.0
+Paraguay,Asuncion,0.0,0.0,0.0,0.0
+Paraguay,Caaguazu,0.0,0.0,0.0,0.0
+Paraguay,Canindeyu,0.0,0.0,0.0,0.0
+Paraguay,Central,0.0,0.0,0.0,0.0
+Paraguay,Concepcion,0.0,0.0,0.0,0.0
+Paraguay,Cordillera,0.0,0.0,0.0,0.0
+Paraguay,Guaira,0.0,0.0,0.0,0.0
+Paraguay,Itapua,0.0,0.0,0.0,0.0
+Paraguay,Paraguari,0.0,0.0,0.0,0.0
+Paraguay,Presidente Hayes,0.0,0.0,0.0,0.0
+Paraguay,San Pedro,0.0,0.0,0.0,0.0
+Peru,Amazonas,0.0,0.0,0.0,0.0
+Peru,Ancash,0.0,0.0,0.0,0.0
+Peru,Arequipa,0.0,0.0,0.0,0.0
+Peru,Ayacucho,0.0,0.0,0.0,0.0
+Peru,Cajamarca,0.0,0.0,0.0,0.0
+Peru,Callao,0.0,0.0,0.0,0.0
+Peru,Cusco,0.0,0.0,0.0,0.0
+Peru,Huanuco,0.0,0.0,0.0,0.0
+Peru,Ica,0.0,0.0,0.0,0.0
+Peru,Junin,0.0,0.0,0.0,0.0
+Peru,La Libertad,0.0,0.0,0.0,0.0
+Peru,Lambayeque,0.0,0.0,0.0,0.0
+Peru,Lima,0.0,1.0,0.0,0.0
+Peru,Loreto,0.0,0.0,0.0,0.0
+Peru,Madre de Dios,0.0,0.0,0.0,0.0
+Peru,Pasco,0.0,0.0,0.0,0.0
+Peru,Piura,0.0,0.0,0.0,0.0
+Peru,Puno,0.0,0.0,0.0,0.0
+Peru,San Martin,0.0,0.0,0.0,0.0
+Peru,Tacna,0.0,0.0,0.0,0.0
+Peru,Tumbes,0.0,0.0,0.0,0.0
+Peru,Ucayali,0.0,0.0,0.0,0.0
+Philippines,Bangsamoro Autonomous Region in Muslim Mindanao,2.0,13.0,1.0,3.0
+Philippines,Bicol Region,2.0,9.0,1.0,3.0
+Philippines,Cagayan Valley,0.0,0.0,0.0,0.0
+Philippines,Calabarzon,2.0,11.0,1.0,3.0
+Philippines,Caraga,0.0,5.0,1.0,1.0
+Philippines,Central Luzon,0.0,3.0,1.0,1.0
+Philippines,Central Visayas,1.0,6.0,0.0,1.0
+Philippines,Cordillera Administrative Region,0.0,2.0,3.0,3.0
+Philippines,Davao Region,1.0,3.0,1.0,2.0
+Philippines,Eastern Visayas,1.0,6.0,3.0,4.0
+Philippines,Ilocos Region,0.0,0.0,0.0,0.0
+Philippines,Mimaropa Region,0.0,1.0,3.0,3.0
+Philippines,National Capital Region,0.0,3.0,1.0,1.0
+Philippines,Northern Mindanao,2.0,6.0,3.0,5.0
+Philippines,Soccsksargen,1.0,8.0,3.0,4.0
+Philippines,Western Visayas,1.0,10.0,3.0,4.0
+Philippines,Zamboanga Peninsula,1.0,9.0,3.0,4.0
+Poland,Kujawsko-Pomorskie,0.0,0.0,0.0,0.0
+Poland,Mazowieckie,0.0,0.0,0.0,0.0
+Poland,Podlaskie,0.0,0.0,0.0,0.0
+Poland,Pomorskie,0.0,0.0,0.0,0.0
+Poland,Slaskie,0.0,0.0,0.0,0.0
+Poland,Warminsko-Mazurskie,0.0,0.0,0.0,0.0
+Poland,Wielkopolskie,0.0,0.0,0.0,0.0
+Poland,Zachodniopomorskie,0.0,0.0,0.0,0.0
+Portugal,Aveiro,0.0,0.0,0.0,0.0
+Portugal,Braga,0.0,0.0,0.0,0.0
+Portugal,Lisboa,0.0,0.0,0.0,0.0
+Portugal,Porto,0.0,0.0,0.0,0.0
+Puerto Rico,Aguada,0.0,0.0,0.0,0.0
+Puerto Rico,Aguadilla,0.0,0.0,0.0,0.0
+Puerto Rico,Aguas Buenas,0.0,0.0,0.0,0.0
+Puerto Rico,Aibonito,0.0,0.0,0.0,0.0
+Puerto Rico,Anasco,0.0,0.0,0.0,0.0
+Puerto Rico,Arecibo,0.0,0.0,0.0,0.0
+Puerto Rico,Arroyo,0.0,0.0,0.0,0.0
+Puerto Rico,Barceloneta,0.0,0.0,0.0,0.0
+Puerto Rico,Barranquitas,0.0,0.0,0.0,0.0
+Puerto Rico,Bayamon,0.0,0.0,0.0,0.0
+Puerto Rico,Cabo Rojo,0.0,0.0,0.0,0.0
+Puerto Rico,Caguas,0.0,0.0,0.0,0.0
+Puerto Rico,Camuy,0.0,0.0,0.0,0.0
+Puerto Rico,Canovanas,0.0,0.0,0.0,0.0
+Puerto Rico,Carolina,0.0,0.0,0.0,0.0
+Puerto Rico,Catano,0.0,0.0,0.0,0.0
+Puerto Rico,Cayey,0.0,0.0,0.0,0.0
+Puerto Rico,Ceiba,0.0,0.0,0.0,0.0
+Puerto Rico,Ciales,0.0,0.0,0.0,0.0
+Puerto Rico,Cidra,0.0,0.0,0.0,0.0
+Puerto Rico,Coamo,0.0,0.0,0.0,0.0
+Puerto Rico,Comerio,0.0,0.0,0.0,0.0
+Puerto Rico,Corozal,0.0,0.0,0.0,0.0
+Puerto Rico,Culebra,0.0,0.0,0.0,0.0
+Puerto Rico,Dorado,0.0,0.0,0.0,0.0
+Puerto Rico,Fajardo,0.0,0.0,0.0,0.0
+Puerto Rico,Florida,0.0,0.0,0.0,0.0
+Puerto Rico,Guanica,0.0,0.0,0.0,0.0
+Puerto Rico,Guayama,0.0,0.0,0.0,0.0
+Puerto Rico,Guayanilla,0.0,0.0,0.0,0.0
+Puerto Rico,Guaynabo,0.0,0.0,0.0,0.0
+Puerto Rico,Gurabo,0.0,0.0,0.0,0.0
+Puerto Rico,Hormigueros,0.0,0.0,0.0,0.0
+Puerto Rico,Humacao,0.0,0.0,0.0,0.0
+Puerto Rico,Isabela,0.0,0.0,0.0,0.0
+Puerto Rico,Jayuya,0.0,0.0,0.0,0.0
+Puerto Rico,Juana Diaz,0.0,0.0,0.0,0.0
+Puerto Rico,Juncos,0.0,0.0,0.0,0.0
+Puerto Rico,Lajas,0.0,0.0,0.0,0.0
+Puerto Rico,Las Marias,0.0,0.0,0.0,0.0
+Puerto Rico,Las Piedras,0.0,0.0,0.0,0.0
+Puerto Rico,Loiza,0.0,0.0,0.0,0.0
+Puerto Rico,Luquillo,0.0,0.0,0.0,0.0
+Puerto Rico,Manati,0.0,0.0,0.0,0.0
+Puerto Rico,Maunabo,0.0,0.0,0.0,0.0
+Puerto Rico,Mayaguez,0.0,0.0,0.0,0.0
+Puerto Rico,Moca,0.0,0.0,0.0,0.0
+Puerto Rico,Morovis,0.0,0.0,0.0,0.0
+Puerto Rico,Naguabo,0.0,0.0,0.0,0.0
+Puerto Rico,Naranjito,0.0,0.0,0.0,0.0
+Puerto Rico,Orocovis,0.0,0.0,0.0,0.0
+Puerto Rico,Patillas,0.0,0.0,0.0,0.0
+Puerto Rico,Penuelas,0.0,0.0,0.0,0.0
+Puerto Rico,Ponce,0.0,0.0,0.0,0.0
+Puerto Rico,Rincon,0.0,0.0,0.0,0.0
+Puerto Rico,Rio Grande,0.0,0.0,0.0,0.0
+Puerto Rico,Sabana Grande,0.0,0.0,0.0,0.0
+Puerto Rico,Salinas,0.0,0.0,0.0,0.0
+Puerto Rico,San German,0.0,0.0,0.0,0.0
+Puerto Rico,San Juan,0.0,3.0,5.0,5.0
+Puerto Rico,San Lorenzo,0.0,0.0,0.0,0.0
+Puerto Rico,San Sebastian,0.0,0.0,0.0,0.0
+Puerto Rico,Santa Isabel,0.0,0.0,0.0,0.0
+Puerto Rico,Toa Alta,0.0,0.0,0.0,0.0
+Puerto Rico,Toa Baja,0.0,0.0,0.0,0.0
+Puerto Rico,Trujillo Alto,0.0,0.0,0.0,0.0
+Puerto Rico,Utuado,0.0,0.0,0.0,0.0
+Puerto Rico,Vega Alta,0.0,0.0,0.0,0.0
+Puerto Rico,Vega Baja,0.0,0.0,0.0,0.0
+Puerto Rico,Vieques,0.0,0.0,0.0,0.0
+Puerto Rico,Villalba,0.0,0.0,0.0,0.0
+Puerto Rico,Yabucoa,0.0,0.0,0.0,0.0
+Puerto Rico,Yauco,0.0,0.0,0.0,0.0
+Qatar,Ar Rayyan,0.0,0.0,0.0,0.0
+Republic of Congo,Brazzaville,0.0,0.0,0.0,0.0
+Republic of Congo,Kouilou,0.0,0.0,0.0,0.0
+Republic of Congo,Pointe-Noire,0.0,0.0,0.0,0.0
+Republic of Congo,Pool,0.0,0.0,0.0,0.0
+Reunion,Saint-Benoit,0.0,0.0,0.0,0.0
+Reunion,Saint-Pierre,0.0,0.0,0.0,0.0
+Romania,Arad,0.0,0.0,0.0,0.0
+Romania,Arges,0.0,0.0,0.0,0.0
+Romania,Bucharest,0.0,0.0,0.0,0.0
+Romania,Buzau,0.0,0.0,0.0,0.0
+Romania,Cluj,0.0,0.0,0.0,0.0
+Romania,Constanta,0.0,0.0,0.0,0.0
+Romania,Dambovita,0.0,0.0,0.0,0.0
+Romania,Dolj,0.0,0.0,0.0,0.0
+Romania,Gorj,0.0,0.0,0.0,0.0
+Romania,Harghita,0.0,0.0,0.0,0.0
+Romania,Ilfov,0.0,0.0,0.0,0.0
+Romania,Prahova,0.0,0.0,0.0,0.0
+Romania,Sibiu,0.0,0.0,0.0,0.0
+Romania,Teleorman,0.0,0.0,0.0,0.0
+Romania,Tulcea,0.0,0.0,0.0,0.0
+Romania,Vrancea,0.0,0.0,0.0,0.0
+Russia,Altai,0.0,0.0,0.0,0.0
+Russia,Amur,0.0,0.0,0.0,0.0
+Russia,Astrakhan,0.0,0.0,0.0,0.0
+Russia,Belgorod,20.0,7.0,2.0,22.0
+Russia,Bryansk,6.0,8.0,4.0,10.0
+Russia,Chelyabinsk,0.0,0.0,0.0,0.0
+Russia,Irkutsk,0.0,0.0,0.0,0.0
+Russia,Ivanovo,0.0,0.0,0.0,0.0
+Russia,Kaliningrad,0.0,0.0,0.0,0.0
+Russia,Kaluga,0.0,1.0,0.0,0.0
+Russia,Kamchatka,0.0,0.0,0.0,0.0
+Russia,Kemerovo,0.0,0.0,0.0,0.0
+Russia,Khabarovsk,0.0,0.0,0.0,0.0
+Russia,Khanty-Mansi,0.0,0.0,0.0,0.0
+Russia,Kirov,0.0,0.0,0.0,0.0
+Russia,Kostroma,0.0,0.0,0.0,0.0
+Russia,Krasnodar,3.0,4.0,5.0,8.0
+Russia,Krasnoyarsk,0.0,0.0,0.0,0.0
+Russia,Kurgan,0.0,0.0,0.0,0.0
+Russia,Kursk,16.0,8.0,1.0,17.0
+Russia,Leningrad,0.0,0.0,0.0,0.0
+Russia,Lipetsk,0.0,1.0,1.0,1.0
+Russia,Moscow,2.0,14.0,3.0,5.0
+Russia,Moscow Oblast,1.0,6.0,3.0,4.0
+Russia,Murmansk,0.0,0.0,0.0,0.0
+Russia,Nizhny Novgorod,0.0,1.0,0.0,0.0
+Russia,Novgorod,0.0,0.0,0.0,0.0
+Russia,Novosibirsk,0.0,0.0,0.0,0.0
+Russia,Omsk,0.0,0.0,0.0,0.0
+Russia,Orenburg,0.0,0.0,0.0,0.0
+Russia,Oryol,0.0,0.0,0.0,0.0
+Russia,Penza,0.0,0.0,0.0,0.0
+Russia,Perm,0.0,0.0,0.0,0.0
+Russia,Primorskiy,0.0,0.0,0.0,0.0
+Russia,Pskov,0.0,0.0,0.0,0.0
+Russia,Republic of Adygea,0.0,0.0,0.0,0.0
+Russia,Republic of Altai,0.0,0.0,0.0,0.0
+Russia,Republic of Bashkortostan,0.0,0.0,0.0,0.0
+Russia,Republic of Buryatia,0.0,0.0,0.0,0.0
+Russia,Republic of Chechnya,0.0,5.0,5.0,5.0
+Russia,Republic of Chuvash,0.0,0.0,0.0,0.0
+Russia,Republic of Dagestan,0.0,0.0,0.0,0.0
+Russia,Republic of Ingushetia,0.0,0.0,0.0,0.0
+Russia,Republic of Kabardino-Balkaria,0.0,0.0,0.0,0.0
+Russia,Republic of Kalmykia,0.0,0.0,0.0,0.0
+Russia,Republic of Karachay-Cherkessia,0.0,0.0,0.0,0.0
+Russia,Republic of Karelia,0.0,0.0,0.0,0.0
+Russia,Republic of Komi,0.0,0.0,0.0,0.0
+Russia,Republic of Mordovia,0.0,0.0,0.0,0.0
+Russia,Republic of North Ossetia-Alania,0.0,0.0,0.0,0.0
+Russia,Republic of Sakha,0.0,0.0,0.0,0.0
+Russia,Republic of Tatarstan,0.0,0.0,0.0,0.0
+Russia,Republic of Tuva,0.0,0.0,0.0,0.0
+Russia,Rostov,4.0,6.0,2.0,6.0
+Russia,Ryazan,0.0,0.0,0.0,0.0
+Russia,Saint Petersburg,0.0,2.0,1.0,1.0
+Russia,Sakhalin,0.0,0.0,0.0,0.0
+Russia,Samara,0.0,0.0,1.0,1.0
+Russia,Saratov,0.0,1.0,2.0,2.0
+Russia,Smolensk,0.0,0.0,0.0,0.0
+Russia,Stavropol,0.0,0.0,0.0,0.0
+Russia,Sverdlovsk,0.0,0.0,0.0,0.0
+Russia,Tambov,0.0,0.0,0.0,0.0
+Russia,Tula,0.0,2.0,2.0,2.0
+Russia,Tver,0.0,0.0,1.0,1.0
+Russia,Tyumen,0.0,0.0,0.0,0.0
+Russia,Udmurt Republic,0.0,0.0,0.0,0.0
+Russia,Ulyanovsk,0.0,0.0,0.0,0.0
+Russia,Vladimir,0.0,1.0,0.0,0.0
+Russia,Volgograd,1.0,0.0,1.0,2.0
+Russia,Vologda,0.0,0.0,0.0,0.0
+Russia,Voronezh,1.0,7.0,5.0,6.0
+Russia,Yamalo-Nenets,0.0,0.0,0.0,0.0
+Russia,Yaroslavl,0.0,0.0,0.0,0.0
+Russia,Zabaykalskiy,0.0,0.0,0.0,0.0
+Rwanda,East,0.0,0.0,0.0,0.0
+Rwanda,Kigali City,0.0,0.0,0.0,0.0
+Rwanda,North,0.0,0.0,0.0,0.0
+Rwanda,South,0.0,0.0,0.0,0.0
+Rwanda,West,0.0,0.0,0.0,0.0
+Saint Lucia,Gros Islet,0.0,0.0,0.0,0.0
+Saint Lucia,Vieux Fort,0.0,0.0,0.0,0.0
+Saint Vincent and the Grenadines,Saint George,0.0,0.0,0.0,0.0
+Saint-Martin,Saint-Martin,0.0,0.0,0.0,0.0
+Sao Tome and Principe,Agua Grande,0.0,0.0,0.0,0.0
+Saudi Arabia,Al Madinah,0.0,0.0,0.0,0.0
+Saudi Arabia,Ar Riyadh,0.0,0.0,0.0,0.0
+Saudi Arabia,Asir,0.0,0.0,0.0,0.0
+Saudi Arabia,Eastern,0.0,0.0,0.0,0.0
+Saudi Arabia,Jizan,0.0,0.0,0.0,0.0
+Saudi Arabia,Mecca,0.0,0.0,0.0,0.0
+Saudi Arabia,Najran,0.0,0.0,0.0,0.0
+Senegal,Dakar,0.0,0.0,0.0,0.0
+Senegal,Diourbel,0.0,0.0,0.0,0.0
+Senegal,Fatick,0.0,0.0,0.0,0.0
+Senegal,Kedougou,0.0,0.0,0.0,0.0
+Senegal,Louga,0.0,0.0,0.0,0.0
+Senegal,Saint Louis,0.0,0.0,0.0,0.0
+Senegal,Sedhiou,0.0,0.0,0.0,0.0
+Senegal,Thies,0.0,0.0,0.0,0.0
+Senegal,Ziguinchor,0.0,0.0,0.0,0.0
+Serbia,Belgrade,0.0,0.0,1.0,1.0
+Serbia,Central Banat,0.0,0.0,0.0,0.0
+Serbia,Jablanica,0.0,0.0,0.0,0.0
+Serbia,Macva,0.0,0.0,0.0,0.0
+Serbia,Moravica,0.0,0.0,0.0,0.0
+Serbia,Nisava,0.0,0.0,0.0,0.0
+Serbia,North Banat,0.0,0.0,0.0,0.0
+Serbia,Pcinja,0.0,0.0,0.0,0.0
+Serbia,Pirot,0.0,0.0,0.0,0.0
+Serbia,Raska,0.0,0.0,0.0,0.0
+Serbia,South Backa,0.0,0.0,0.0,0.0
+Serbia,South Banat,0.0,0.0,0.0,0.0
+Serbia,Srem,0.0,0.0,0.0,0.0
+Serbia,Sumadija,0.0,0.0,0.0,0.0
+Serbia,Toplica,0.0,0.0,0.0,0.0
+Serbia,West Backa,0.0,0.0,0.0,0.0
+Serbia,Zajecar,0.0,0.0,0.0,0.0
+Serbia,Zlatibor,0.0,0.0,0.0,0.0
+Sierra Leone,Eastern,0.0,0.0,0.0,0.0
+Sierra Leone,Northern,0.0,0.0,0.0,0.0
+Sierra Leone,Northwestern,0.0,0.0,0.0,0.0
+Sierra Leone,Western,0.0,0.0,1.0,1.0
+Sint Maarten,Sint Maarten,0.0,0.0,0.0,0.0
+Slovakia,Banskobystricky,0.0,0.0,0.0,0.0
+Slovakia,Bratislavsky,0.0,0.0,0.0,0.0
+Slovakia,Kosicky,0.0,0.0,0.0,0.0
+Slovakia,Nitriansky,0.0,0.0,0.0,0.0
+Slovakia,Trenciansky,0.0,0.0,0.0,0.0
+Slovakia,Trnavsky,0.0,0.0,0.0,0.0
+Slovenia,Ljubljana,0.0,0.0,0.0,0.0
+Slovenia,Ribnica,0.0,0.0,0.0,0.0
+Solomon Islands,Guadalcanal,0.0,0.0,0.0,0.0
+Solomon Islands,Malaita,0.0,0.0,0.0,0.0
+Somalia,Awdal,0.0,0.0,0.0,0.0
+Somalia,Bakool,4.0,11.0,4.0,8.0
+Somalia,Banadir,3.0,5.0,2.0,5.0
+Somalia,Bari,8.0,7.0,4.0,12.0
+Somalia,Bay,6.0,19.0,1.0,7.0
+Somalia,Galgaduud,4.0,14.0,3.0,7.0
+Somalia,Gedo,9.0,7.0,1.0,10.0
+Somalia,Hiraan,3.0,11.0,4.0,7.0
+Somalia,Lower Juba,1.0,9.0,3.0,4.0
+Somalia,Lower Shabelle,2.0,5.0,4.0,6.0
+Somalia,Middle Juba,3.0,5.0,2.0,5.0
+Somalia,Middle Shabelle,4.0,17.0,1.0,5.0
+Somalia,Mudug,3.0,14.0,3.0,6.0
+Somalia,Nugaal,1.0,4.0,3.0,4.0
+Somalia,Sanaag,1.0,6.0,3.0,4.0
+Somalia,Sool,2.0,7.0,0.0,2.0
+Somalia,Togdheer,5.0,4.0,2.0,7.0
+Somalia,Woqooyi Galbeed,0.0,0.0,0.0,0.0
+South Africa,Eastern Cape,0.0,0.0,2.0,2.0
+South Africa,Free State,0.0,0.0,0.0,0.0
+South Africa,Gauteng,0.0,6.0,4.0,4.0
+South Africa,KwaZulu-Natal,2.0,5.0,1.0,3.0
+South Africa,Limpopo,0.0,0.0,0.0,0.0
+South Africa,Mpumalanga,0.0,0.0,0.0,0.0
+South Africa,North West,0.0,0.0,0.0,0.0
+South Africa,Northern Cape,0.0,0.0,0.0,0.0
+South Africa,Western Cape,0.0,4.0,4.0,4.0
+South Korea,Busan,0.0,0.0,0.0,0.0
+South Korea,Gyeonggi,0.0,0.0,0.0,0.0
+South Korea,Seoul Special City,0.0,0.0,0.0,0.0
+South Korea,South Gyeongsang,0.0,0.0,0.0,0.0
+South Sudan,Central Equatoria,8.0,5.0,1.0,9.0
+South Sudan,Eastern Equatoria,2.0,18.0,1.0,3.0
+South Sudan,Jonglei,6.0,12.0,1.0,7.0
+South Sudan,Lakes,6.0,8.0,0.0,6.0
+South Sudan,Northern Bahr el Ghazal,1.0,2.0,2.0,3.0
+South Sudan,Unity,3.0,12.0,1.0,4.0
+South Sudan,Upper Nile,3.0,9.0,3.0,6.0
+South Sudan,Warrap,5.0,14.0,1.0,6.0
+South Sudan,Western Bahr el Ghazal,1.0,10.0,3.0,4.0
+South Sudan,Western Equatoria,10.0,7.0,1.0,11.0
+Spain,Andalucia,0.0,0.0,0.0,0.0
+Spain,Castilla-La Mancha,0.0,0.0,0.0,0.0
+Spain,Cataluna,0.0,0.0,0.0,0.0
+Spain,Extremadura,0.0,0.0,0.0,0.0
+Spain,Madrid,0.0,0.0,0.0,0.0
+Spain,Melilla,0.0,0.0,0.0,0.0
+Spain,Valencia,0.0,0.0,0.0,0.0
+Sri Lanka,Central,0.0,0.0,0.0,0.0
+Sri Lanka,Eastern,0.0,0.0,0.0,0.0
+Sri Lanka,North Central,0.0,0.0,0.0,0.0
+Sri Lanka,North Western,0.0,0.0,0.0,0.0
+Sri Lanka,Northern,0.0,0.0,0.0,0.0
+Sri Lanka,Sabaragamuwa,0.0,0.0,0.0,0.0
+Sri Lanka,Southern,0.0,0.0,0.0,0.0
+Sri Lanka,Uva,0.0,0.0,0.0,0.0
+Sri Lanka,Western,0.0,0.0,0.0,0.0
+Sudan,Abyei,6.0,8.0,0.0,6.0
+Sudan,Al Jazirah,6.0,9.0,4.0,10.0
+Sudan,Blue Nile,3.0,5.0,2.0,5.0
+Sudan,Central Darfur,6.0,8.0,2.0,8.0
+Sudan,East Darfur,3.0,12.0,1.0,4.0
+Sudan,Gedaref,1.0,5.0,1.0,2.0
+Sudan,Kassala,0.0,2.0,2.0,2.0
+Sudan,Khartoum,8.0,5.0,0.0,8.0
+Sudan,North Darfur,12.0,10.0,3.0,15.0
+Sudan,North Kordofan,13.0,9.0,1.0,14.0
+Sudan,Northern,4.0,4.0,2.0,6.0
+Sudan,Red Sea,0.0,1.0,2.0,2.0
+Sudan,River Nile,4.0,5.0,3.0,7.0
+Sudan,Sennar,4.0,7.0,2.0,6.0
+Sudan,South Darfur,9.0,10.0,3.0,12.0
+Sudan,South Kordofan,7.0,10.0,3.0,10.0
+Sudan,West Darfur,3.0,6.0,1.0,4.0
+Sudan,West Kordofan,7.0,10.0,3.0,10.0
+Sudan,White Nile,6.0,6.0,4.0,10.0
+Suriname,Marowijne,0.0,0.0,0.0,0.0
+Suriname,Nickerie,0.0,0.0,0.0,0.0
+Suriname,Paramaribo,0.0,0.0,0.0,0.0
+Suriname,Sipaliwini,0.0,0.0,0.0,0.0
+Sweden,Orebro,0.0,0.0,0.0,0.0
+Sweden,Stockholms,0.0,0.0,0.0,0.0
+Switzerland,Zurich,0.0,0.0,0.0,0.0
+Syria,Al Hasakeh,2.0,6.0,1.0,3.0
+Syria,Aleppo,5.0,9.0,0.0,5.0
+Syria,Ar Raqqa,4.0,6.0,2.0,6.0
+Syria,As Sweida,7.0,10.0,4.0,11.0
+Syria,Damascus,4.0,17.0,1.0,5.0
+Syria,Dara,4.0,11.0,2.0,6.0
+Syria,Deir ez Zor,9.0,10.0,2.0,11.0
+Syria,Hama,1.0,7.0,5.0,6.0
+Syria,Homs,10.0,11.0,2.0,12.0
+Syria,Idleb,5.0,2.0,0.0,5.0
+Syria,Lattakia,5.0,14.0,2.0,7.0
+Syria,Quneitra,10.0,6.0,3.0,13.0
+Syria,Rural Damascus,4.0,16.0,2.0,6.0
+Syria,Tartous,3.0,2.0,1.0,4.0
+Taiwan,Taipei City,0.0,0.0,0.0,0.0
+Tajikistan,Districts of Republican Subordination,0.0,0.0,0.0,0.0
+Tajikistan,Dushanbe,0.0,0.0,0.0,0.0
+Tajikistan,Gorno-Badakhshan Autonomous,0.0,0.0,0.0,0.0
+Tajikistan,Khatlon,0.0,0.0,0.0,0.0
+Tajikistan,Sughd,0.0,0.0,0.0,0.0
+Tanzania,Arusha,0.0,0.0,0.0,0.0
+Tanzania,Dar es Salaam,0.0,0.0,0.0,0.0
+Tanzania,Dodoma,0.0,0.0,0.0,0.0
+Tanzania,Geita,0.0,0.0,0.0,0.0
+Tanzania,Iringa,0.0,0.0,0.0,0.0
+Tanzania,Kagera,0.0,0.0,0.0,0.0
+Tanzania,Kaskazini Pemba,0.0,0.0,0.0,0.0
+Tanzania,Katavi,0.0,0.0,0.0,0.0
+Tanzania,Kigoma,0.0,0.0,0.0,0.0
+Tanzania,Kilimanjaro,0.0,0.0,0.0,0.0
+Tanzania,Kusini Unguja,0.0,0.0,0.0,0.0
+Tanzania,Lindi,0.0,0.0,0.0,0.0
+Tanzania,Manyara,0.0,0.0,0.0,0.0
+Tanzania,Mara,0.0,0.0,0.0,0.0
+Tanzania,Mbeya,0.0,0.0,0.0,0.0
+Tanzania,Mjini Magharibi,0.0,0.0,0.0,0.0
+Tanzania,Morogoro,0.0,0.0,0.0,0.0
+Tanzania,Mtwara,0.0,0.0,0.0,0.0
+Tanzania,Mwanza,0.0,0.0,0.0,0.0
+Tanzania,Njombe,0.0,0.0,0.0,0.0
+Tanzania,Pwani,0.0,0.0,0.0,0.0
+Tanzania,Rukwa,0.0,0.0,0.0,0.0
+Tanzania,Ruvuma,0.0,0.0,0.0,0.0
+Tanzania,Shinyanga,0.0,0.0,0.0,0.0
+Tanzania,Singida,0.0,0.0,0.0,0.0
+Tanzania,Songwe,0.0,0.0,0.0,0.0
+Tanzania,Tabora,0.0,0.0,0.0,0.0
+Tanzania,Tanga,0.0,0.0,0.0,0.0
+Thailand,Bangkok,0.0,0.0,0.0,0.0
+Thailand,Buri Ram,0.0,0.0,0.0,0.0
+Thailand,Chiang Rai,0.0,0.0,0.0,0.0
+Thailand,Chumphon,0.0,0.0,0.0,0.0
+Thailand,Narathiwat,3.0,8.0,3.0,6.0
+Thailand,Pattani,1.0,10.0,5.0,6.0
+Thailand,Prachin Buri,0.0,0.0,0.0,0.0
+Thailand,Si Sa Ket,0.0,0.0,0.0,0.0
+Thailand,Songkhla,0.0,0.0,0.0,0.0
+Thailand,Surin,0.0,0.0,0.0,0.0
+Thailand,Tak,0.0,0.0,0.0,0.0
+Thailand,Trat,0.0,0.0,0.0,0.0
+Thailand,Ubon Ratchathani,0.0,0.0,1.0,1.0
+Thailand,Udon Thani,0.0,0.0,0.0,0.0
+Thailand,Yala,0.0,6.0,1.0,1.0
+Togo,Centrale,0.0,0.0,0.0,0.0
+Togo,Kara,0.0,0.0,0.0,0.0
+Togo,Maritime,0.0,0.0,0.0,0.0
+Togo,Plateaux,0.0,0.0,0.0,0.0
+Togo,Savanes,7.0,6.0,2.0,9.0
+Trinidad and Tobago,Arima,0.0,5.0,1.0,1.0
+Trinidad and Tobago,Chaguanas,0.0,2.0,1.0,1.0
+Trinidad and Tobago,Couva-Tabaquite-Talparo,0.0,2.0,2.0,2.0
+Trinidad and Tobago,Diego Martin,1.0,5.0,2.0,3.0
+Trinidad and Tobago,Mayaro Rio Claro,0.0,0.0,0.0,0.0
+Trinidad and Tobago,Penal-Debe,0.0,0.0,0.0,0.0
+Trinidad and Tobago,Point Fortin,0.0,0.0,0.0,0.0
+Trinidad and Tobago,Port of Spain,2.0,7.0,3.0,5.0
+Trinidad and Tobago,Princes Town,0.0,0.0,0.0,0.0
+Trinidad and Tobago,San Fernando,0.0,0.0,0.0,0.0
+Trinidad and Tobago,San Juan-Laventille,2.0,9.0,3.0,5.0
+Trinidad and Tobago,Sangre Grande,0.0,0.0,2.0,2.0
+Trinidad and Tobago,Siparia,0.0,0.0,1.0,1.0
+Trinidad and Tobago,Tobago,0.0,1.0,3.0,3.0
+Trinidad and Tobago,Tunapuna Piarco,1.0,6.0,2.0,3.0
+Tunisia,Kairouan,0.0,0.0,0.0,0.0
+Tunisia,Kasserine,0.0,0.0,0.0,0.0
+Tunisia,Kebili,0.0,0.0,0.0,0.0
+Tunisia,Kef,0.0,0.0,0.0,0.0
+Tunisia,Manubah,0.0,0.0,0.0,0.0
+Tunisia,Medenine,0.0,0.0,0.0,0.0
+Tunisia,Monastir,0.0,0.0,0.0,0.0
+Tunisia,Sfax,0.0,0.0,0.0,0.0
+Tunisia,Sidi Bouzid,0.0,0.0,0.0,0.0
+Tunisia,Sousse,0.0,0.0,0.0,0.0
+Tunisia,Tataouine,0.0,0.0,0.0,0.0
+Tunisia,Tunis,0.0,0.0,0.0,0.0
+Turkey,Adana,0.0,0.0,0.0,0.0
+Turkey,Adiyaman,0.0,0.0,0.0,0.0
+Turkey,Afyonkarahisar,0.0,0.0,0.0,0.0
+Turkey,Agri,0.0,0.0,1.0,1.0
+Turkey,Aksaray,0.0,0.0,0.0,0.0
+Turkey,Ankara,0.0,0.0,0.0,0.0
+Turkey,Antalya,0.0,0.0,0.0,0.0
+Turkey,Aydin,0.0,0.0,0.0,0.0
+Turkey,Balikesir,0.0,0.0,0.0,0.0
+Turkey,Batman,0.0,0.0,0.0,0.0
+Turkey,Bitlis,0.0,0.0,0.0,0.0
+Turkey,Bursa,0.0,0.0,0.0,0.0
+Turkey,Canakkale,0.0,0.0,0.0,0.0
+Turkey,Diyarbakir,0.0,3.0,1.0,1.0
+Turkey,Edirne,0.0,0.0,0.0,0.0
+Turkey,Erzincan,0.0,0.0,0.0,0.0
+Turkey,Erzurum,0.0,0.0,0.0,0.0
+Turkey,Eskisehir,0.0,0.0,0.0,0.0
+Turkey,Gaziantep,0.0,0.0,0.0,0.0
+Turkey,Giresun,0.0,0.0,0.0,0.0
+Turkey,Hakkari,1.0,2.0,2.0,3.0
+Turkey,Hatay,0.0,0.0,0.0,0.0
+Turkey,Igdir,0.0,0.0,0.0,0.0
+Turkey,Istanbul,0.0,3.0,1.0,1.0
+Turkey,Izmir,0.0,0.0,0.0,0.0
+Turkey,Kahramanmaras,0.0,0.0,0.0,0.0
+Turkey,Kars,0.0,0.0,0.0,0.0
+Turkey,Kayseri,0.0,0.0,0.0,0.0
+Turkey,Kilis,0.0,0.0,0.0,0.0
+Turkey,Kirikkale,0.0,0.0,0.0,0.0
+Turkey,Kirsehir,0.0,0.0,0.0,0.0
+Turkey,Kocaeli,0.0,0.0,0.0,0.0
+Turkey,Konya,0.0,0.0,0.0,0.0
+Turkey,Manisa,0.0,0.0,0.0,0.0
+Turkey,Mardin,0.0,0.0,0.0,0.0
+Turkey,Mersin,0.0,0.0,0.0,0.0
+Turkey,Mugla,0.0,0.0,0.0,0.0
+Turkey,Mus,0.0,0.0,0.0,0.0
+Turkey,Nevsehir,0.0,0.0,0.0,0.0
+Turkey,Osmaniye,0.0,0.0,0.0,0.0
+Turkey,Rize,0.0,0.0,0.0,0.0
+Turkey,Sakarya,0.0,0.0,0.0,0.0
+Turkey,Samsun,0.0,0.0,0.0,0.0
+Turkey,Sanliurfa,0.0,0.0,0.0,0.0
+Turkey,Siirt,0.0,0.0,0.0,0.0
+Turkey,Sirnak,0.0,3.0,2.0,2.0
+Turkey,Tekirdag,0.0,0.0,0.0,0.0
+Turkey,Tokat,0.0,0.0,0.0,0.0
+Turkey,Trabzon,0.0,0.0,0.0,0.0
+Turkey,Tunceli,0.0,0.0,0.0,0.0
+Turkey,Van,0.0,0.0,0.0,0.0
+Turkey,Yalova,0.0,0.0,0.0,0.0
+Turkmenistan,Ashgabat,0.0,0.0,0.0,0.0
+Turkmenistan,Mary,0.0,0.0,0.0,0.0
+Uganda,Abim,0.0,0.0,0.0,0.0
+Uganda,Adjumani,0.0,0.0,0.0,0.0
+Uganda,Agago,0.0,0.0,0.0,0.0
+Uganda,Amolatar,0.0,0.0,0.0,0.0
+Uganda,Amudat,0.0,0.0,0.0,0.0
+Uganda,Amuru,0.0,0.0,0.0,0.0
+Uganda,Apac,0.0,0.0,0.0,0.0
+Uganda,Arua,0.0,0.0,0.0,0.0
+Uganda,Bududa,0.0,0.0,0.0,0.0
+Uganda,Bugiri,0.0,0.0,0.0,0.0
+Uganda,Bugweri,0.0,0.0,0.0,0.0
+Uganda,Buikwe,0.0,0.0,0.0,0.0
+Uganda,Bukedea,0.0,0.0,0.0,0.0
+Uganda,Bukwo,0.0,0.0,0.0,0.0
+Uganda,Bulambuli,0.0,0.0,0.0,0.0
+Uganda,Bunyangabu,0.0,0.0,0.0,0.0
+Uganda,Bushenyi,0.0,0.0,0.0,0.0
+Uganda,Busia,0.0,0.0,0.0,0.0
+Uganda,Buvuma,0.0,0.0,0.0,0.0
+Uganda,Buyende,0.0,0.0,0.0,0.0
+Uganda,Gomba,0.0,0.0,0.0,0.0
+Uganda,Gulu,0.0,0.0,0.0,0.0
+Uganda,Hoima,0.0,0.0,0.0,0.0
+Uganda,Iganga,0.0,0.0,0.0,0.0
+Uganda,Isingiro,0.0,0.0,0.0,0.0
+Uganda,Jinja,0.0,0.0,0.0,0.0
+Uganda,Kaabong,0.0,0.0,0.0,0.0
+Uganda,Kabale,0.0,0.0,0.0,0.0
+Uganda,Kabarole,0.0,0.0,0.0,0.0
+Uganda,Kagadi,0.0,0.0,0.0,0.0
+Uganda,Kampala,0.0,1.0,0.0,0.0
+Uganda,Kamuli,0.0,0.0,0.0,0.0
+Uganda,Kamwenge,0.0,0.0,0.0,0.0
+Uganda,Kanungu,0.0,0.0,0.0,0.0
+Uganda,Kapchorwa,0.0,0.0,0.0,0.0
+Uganda,Kapelebyong,0.0,0.0,0.0,0.0
+Uganda,Karenga,0.0,0.0,0.0,0.0
+Uganda,Kasese,0.0,0.0,0.0,0.0
+Uganda,Kassanda,0.0,0.0,0.0,0.0
+Uganda,Katakwi,0.0,0.0,0.0,0.0
+Uganda,Kayunga,0.0,0.0,0.0,0.0
+Uganda,Kibaale,0.0,0.0,0.0,0.0
+Uganda,Kiboga,0.0,0.0,0.0,0.0
+Uganda,Kibuku,0.0,0.0,0.0,0.0
+Uganda,Kikuube,0.0,0.0,0.0,0.0
+Uganda,Kiryandongo,0.0,0.0,0.0,0.0
+Uganda,Kisoro,0.0,0.0,0.0,0.0
+Uganda,Kitgum,0.0,0.0,0.0,0.0
+Uganda,Koboko,0.0,0.0,0.0,0.0
+Uganda,Kole,0.0,0.0,0.0,0.0
+Uganda,Kotido,0.0,0.0,0.0,0.0
+Uganda,Kumi,0.0,0.0,0.0,0.0
+Uganda,Kween,0.0,0.0,0.0,0.0
+Uganda,Kyankwanzi,0.0,0.0,0.0,0.0
+Uganda,Kyenjojo,0.0,0.0,0.0,0.0
+Uganda,Lamwo,0.0,0.0,0.0,0.0
+Uganda,Lira,0.0,0.0,0.0,0.0
+Uganda,Luwero,0.0,0.0,0.0,0.0
+Uganda,Lwengo,0.0,0.0,0.0,0.0
+Uganda,Madi Okollo,0.0,0.0,0.0,0.0
+Uganda,Masaka,0.0,0.0,0.0,0.0
+Uganda,Masindi,0.0,0.0,0.0,0.0
+Uganda,Mayuge,0.0,0.0,0.0,0.0
+Uganda,Mbale,0.0,0.0,0.0,0.0
+Uganda,Mbarara,0.0,0.0,0.0,0.0
+Uganda,Mityana,0.0,0.0,0.0,0.0
+Uganda,Moroto,0.0,0.0,1.0,1.0
+Uganda,Moyo,0.0,0.0,0.0,0.0
+Uganda,Mpigi,0.0,0.0,0.0,0.0
+Uganda,Mubende,0.0,0.0,0.0,0.0
+Uganda,Mukono,0.0,0.0,0.0,0.0
+Uganda,Nabilatuk,0.0,0.0,0.0,0.0
+Uganda,Nakapiripirit,0.0,0.0,0.0,0.0
+Uganda,Nakaseke,0.0,0.0,0.0,0.0
+Uganda,Nakasongola,0.0,0.0,0.0,0.0
+Uganda,Namayingo,0.0,0.0,0.0,0.0
+Uganda,Napak,0.0,0.0,0.0,0.0
+Uganda,Nebbi,0.0,0.0,0.0,0.0
+Uganda,Ngora,0.0,0.0,0.0,0.0
+Uganda,Ntoroko,0.0,0.0,0.0,0.0
+Uganda,Obongi,0.0,0.0,0.0,0.0
+Uganda,Omoro,0.0,0.0,0.0,0.0
+Uganda,Otuke,0.0,0.0,0.0,0.0
+Uganda,Oyam,0.0,0.0,0.0,0.0
+Uganda,Rakai,0.0,0.0,0.0,0.0
+Uganda,Rukungiri,0.0,0.0,0.0,0.0
+Uganda,Sironko,0.0,0.0,0.0,0.0
+Uganda,Soroti,0.0,0.0,0.0,0.0
+Uganda,Ssembabule,0.0,0.0,0.0,0.0
+Uganda,Tororo,0.0,0.0,0.0,0.0
+Uganda,Wakiso,0.0,0.0,0.0,0.0
+Uganda,Yumbe,0.0,0.0,0.0,0.0
+Uganda,Zombo,0.0,0.0,0.0,0.0
+Ukraine,Cherkasy,5.0,7.0,2.0,7.0
+Ukraine,Chernihiv,14.0,5.0,3.0,17.0
+Ukraine,Chernivtsi,0.0,0.0,0.0,0.0
+Ukraine,Crimea,7.0,11.0,1.0,8.0
+Ukraine,Dnipropetrovsk,14.0,4.0,1.0,15.0
+Ukraine,Donetsk,13.0,5.0,2.0,15.0
+Ukraine,Ivano-Frankivsk,0.0,0.0,0.0,0.0
+Ukraine,Kharkiv,5.0,12.0,2.0,7.0
+Ukraine,Kherson,11.0,10.0,2.0,13.0
+Ukraine,Khmelnytskyi,3.0,8.0,3.0,6.0
+Ukraine,Kirovohrad,3.0,8.0,4.0,7.0
+Ukraine,Kyiv,5.0,5.0,1.0,6.0
+Ukraine,Kyiv City,9.0,10.0,2.0,11.0
+Ukraine,Luhansk,0.0,3.0,0.0,0.0
+Ukraine,Lviv,2.0,3.0,1.0,3.0
+Ukraine,Mykolaiv,4.0,2.0,2.0,6.0
+Ukraine,Odesa,3.0,10.0,5.0,8.0
+Ukraine,Poltava,6.0,10.0,2.0,8.0
+Ukraine,Rivne,0.0,0.0,0.0,0.0
+Ukraine,Sumy,20.0,7.0,1.0,21.0
+Ukraine,Ternopil,0.0,0.0,0.0,0.0
+Ukraine,Vinnytsia,0.0,2.0,2.0,2.0
+Ukraine,Volyn,0.0,0.0,0.0,0.0
+Ukraine,Zakarpattia,0.0,0.0,0.0,0.0
+Ukraine,Zaporizhia,12.0,6.0,0.0,12.0
+Ukraine,Zhytomyr,1.0,3.0,2.0,3.0
+United Arab Emirates,Abu Dhabi,0.0,0.0,0.0,0.0
+United Arab Emirates,Dubai,0.0,0.0,0.0,0.0
+United Kingdom,England,0.0,0.0,0.0,0.0
+United Kingdom,Northern Ireland,0.0,0.0,0.0,0.0
+United States,Alabama,0.0,0.0,0.0,0.0
+United States,Arizona,0.0,1.0,0.0,0.0
+United States,Arkansas,0.0,0.0,0.0,0.0
+United States,California,0.0,0.0,0.0,0.0
+United States,Colorado,0.0,0.0,0.0,0.0
+United States,Connecticut,0.0,0.0,0.0,0.0
+United States,Delaware,0.0,0.0,0.0,0.0
+United States,District of Columbia,0.0,0.0,0.0,0.0
+United States,Florida,0.0,0.0,0.0,0.0
+United States,Georgia,0.0,0.0,0.0,0.0
+United States,Idaho,0.0,0.0,0.0,0.0
+United States,Illinois,0.0,0.0,0.0,0.0
+United States,Indiana,0.0,0.0,0.0,0.0
+United States,Iowa,0.0,0.0,0.0,0.0
+United States,Kentucky,0.0,0.0,0.0,0.0
+United States,Louisiana,0.0,0.0,0.0,0.0
+United States,Maryland,0.0,0.0,0.0,0.0
+United States,Massachusetts,0.0,0.0,0.0,0.0
+United States,Michigan,0.0,0.0,0.0,0.0
+United States,Minnesota,0.0,0.0,0.0,0.0
+United States,Mississippi,0.0,0.0,0.0,0.0
+United States,Missouri,0.0,0.0,0.0,0.0
+United States,Nevada,0.0,0.0,0.0,0.0
+United States,New Hampshire,0.0,0.0,0.0,0.0
+United States,New Jersey,0.0,0.0,0.0,0.0
+United States,New Mexico,0.0,0.0,0.0,0.0
+United States,New York,0.0,0.0,0.0,0.0
+United States,North Carolina,0.0,0.0,0.0,0.0
+United States,Ohio,0.0,0.0,0.0,0.0
+United States,Oregon,0.0,0.0,0.0,0.0
+United States,Pennsylvania,0.0,0.0,0.0,0.0
+United States,South Carolina,0.0,0.0,0.0,0.0
+United States,Tennessee,0.0,0.0,0.0,0.0
+United States,Texas,0.0,0.0,0.0,0.0
+United States,Vermont,0.0,0.0,0.0,0.0
+United States,Virginia,0.0,0.0,0.0,0.0
+United States,West Virginia,0.0,0.0,0.0,0.0
+United States,Wisconsin,0.0,0.0,0.0,0.0
+Uruguay,Montevideo,0.0,0.0,0.0,0.0
+Uruguay,Rivera,0.0,0.0,0.0,0.0
+Uzbekistan,Andizhan,0.0,0.0,0.0,0.0
+Uzbekistan,Bukhara,0.0,0.0,0.0,0.0
+Uzbekistan,Dzhizak,0.0,0.0,0.0,0.0
+Uzbekistan,Fergana,0.0,0.0,0.0,0.0
+Uzbekistan,Kashkadarya,0.0,0.0,0.0,0.0
+Uzbekistan,Khorezm,0.0,0.0,0.0,0.0
+Uzbekistan,Namangan,0.0,0.0,0.0,0.0
+Uzbekistan,Navoi,0.0,0.0,0.0,0.0
+Uzbekistan,Republic of Karakalpakstan,0.0,0.0,0.0,0.0
+Uzbekistan,Samarkand,0.0,0.0,0.0,0.0
+Uzbekistan,Surkhandarya,0.0,0.0,0.0,0.0
+Uzbekistan,Tashkent,0.0,0.0,0.0,0.0
+Uzbekistan,Tashkent City,0.0,0.0,0.0,0.0
+Venezuela,Amazonas,0.0,0.0,0.0,0.0
+Venezuela,Anzoategui,0.0,1.0,2.0,2.0
+Venezuela,Apure,0.0,0.0,0.0,0.0
+Venezuela,Aragua,1.0,7.0,4.0,5.0
+Venezuela,Barinas,0.0,0.0,0.0,0.0
+Venezuela,Bolivar,0.0,3.0,2.0,2.0
+Venezuela,Carabobo,4.0,8.0,2.0,6.0
+Venezuela,Cojedes,0.0,0.0,0.0,0.0
+Venezuela,Delta Amacuro,0.0,0.0,0.0,0.0
+Venezuela,Distrito Capital,1.0,7.0,5.0,6.0
+Venezuela,Falcon,2.0,6.0,4.0,6.0
+Venezuela,Guarico,0.0,7.0,4.0,4.0
+Venezuela,La Guaira,0.0,0.0,0.0,0.0
+Venezuela,Lara,0.0,0.0,0.0,0.0
+Venezuela,Merida,0.0,0.0,0.0,0.0
+Venezuela,Miranda,1.0,9.0,2.0,3.0
+Venezuela,Monagas,0.0,0.0,0.0,0.0
+Venezuela,Nueva Esparta,0.0,0.0,0.0,0.0
+Venezuela,Portuguesa,0.0,0.0,0.0,0.0
+Venezuela,Sucre,0.0,1.0,3.0,3.0
+Venezuela,Tachira,0.0,1.0,0.0,0.0
+Venezuela,Trujillo,0.0,0.0,0.0,0.0
+Venezuela,Yaracuy,0.0,0.0,0.0,0.0
+Venezuela,Zulia,0.0,7.0,2.0,2.0
+Vietnam,Binh Phuoc,0.0,0.0,0.0,0.0
+Vietnam,Dak Lak,0.0,0.0,0.0,0.0
+Vietnam,Hanoi,0.0,0.0,0.0,0.0
+Yemen,Abyan,7.0,11.0,2.0,9.0
+Yemen,Ad Dali,6.0,10.0,1.0,7.0
+Yemen,Aden,2.0,13.0,2.0,4.0
+Yemen,Al Bayda,3.0,14.0,3.0,6.0
+Yemen,Al Hudaydah,3.0,3.0,1.0,4.0
+Yemen,Al Jawf,5.0,11.0,2.0,7.0
+Yemen,Al Mahrah,0.0,1.0,0.0,0.0
+Yemen,Al Mahwit,0.0,0.0,0.0,0.0
+Yemen,Amanat al Asimah,7.0,14.0,4.0,11.0
+Yemen,Amran,1.0,8.0,4.0,5.0
+Yemen,Dhamar,1.0,10.0,4.0,5.0
+Yemen,Hadramawt,1.0,9.0,1.0,2.0
+Yemen,Hajjah,2.0,5.0,2.0,4.0
+Yemen,Ibb,3.0,10.0,3.0,6.0
+Yemen,Lahij,7.0,12.0,3.0,10.0
+Yemen,Marib,3.0,2.0,1.0,4.0
+Yemen,Raymah,0.0,0.0,0.0,0.0
+Yemen,Sadah,1.0,3.0,1.0,2.0
+Yemen,Sanaa,3.0,10.0,4.0,7.0
+Yemen,Shabwah,3.0,11.0,2.0,5.0
+Yemen,Suqutra,0.0,0.0,0.0,0.0
+Yemen,Taizz,1.0,5.0,3.0,4.0
+Zambia,Central,0.0,0.0,0.0,0.0
+Zambia,Copperbelt,0.0,0.0,0.0,0.0
+Zambia,Eastern,0.0,0.0,0.0,0.0
+Zambia,Luapula,0.0,0.0,0.0,0.0
+Zambia,Lusaka,0.0,0.0,0.0,0.0
+Zambia,Muchinga,0.0,0.0,0.0,0.0
+Zambia,North-Western,0.0,0.0,0.0,0.0
+Zambia,Southern,0.0,0.0,0.0,0.0
+Zimbabwe,Bulawayo,0.0,0.0,0.0,0.0
+Zimbabwe,Harare,0.0,0.0,1.0,1.0
+Zimbabwe,Manicaland,0.0,0.0,0.0,0.0
+Zimbabwe,Mashonaland Central,0.0,0.0,0.0,0.0
+Zimbabwe,Mashonaland East,0.0,0.0,0.0,0.0
+Zimbabwe,Mashonaland West,0.0,0.0,0.0,0.0
+Zimbabwe,Masvingo,0.0,0.0,0.0,0.0
+Zimbabwe,Matabeleland North,0.0,0.0,0.0,0.0
+Zimbabwe,Matabeleland South,0.0,0.0,0.0,0.0
+Zimbabwe,Midlands,0.0,0.0,0.0,0.0
+eSwatini,Hhohho,0.0,0.0,0.0,0.0
+eSwatini,Lubombo,0.0,0.0,0.0,0.0
+eSwatini,Manzini,0.0,1.0,0.0,0.0
+eSwatini,Shiselweni,0.0,0.0,0.0,0.0

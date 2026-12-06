@@ -1,0 +1,25 @@
+{
+  "panel_build_s": 71.9,
+  "panel_rows": 218478,
+  "features": 22,
+  "executors": [
+    {
+      "id": "1",
+      "host": "172.31.46.249:45527",
+      "cores": 2,
+      "tasks": 2576,
+      "task_ms": 222919,
+      "shuffle_read_bytes": 149587619,
+      "shuffle_write_bytes": 145082034
+    },
+    {
+      "id": "0",
+      "host": "172.31.37.108:46803",
+      "cores": 2,
+      "tasks": 2634,
+      "task_ms": 229422,
+      "shuffle_read_bytes": 155921470,
+      "shuffle_write_bytes": 153649324
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+model,val_pr_auc,test_pr_auc,test_roc_auc,threshold,precision,recall,f1,fit_seconds,val_avg_precision,test_avg_precision,quick,test_rows,hits,false_alarms,missed_spikes
+Gradient-boosted trees,0.3731150703485974,0.35110357604216086,0.9015456601683021,0.1934407758126625,0.3016648570394499,0.5720658888126287,0.39502369668246445,82.9,0.3735369005028062,0.3512694419712363,False,48847,1667,3859,1247
