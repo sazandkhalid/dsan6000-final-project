@@ -1,0 +1,345 @@
+---
+title: "Forecasting Conflict Escalation with ACLED and Apache Spark"
+subtitle: "DSAN 6000 Final Report"
+author:
+  - name: Mohammad Yassin
+    affiliations:
+      - name: Georgetown University
+  - name: Sazan Khalid
+    affiliations:
+      - name: Georgetown University
+date: 2026-12-07
+keywords: [conflict forecasting, ACLED, Apache Spark, class imbalance, average precision]
+abstract: |
+  Violent conflict is hard to anticipate, and the places where it erupts without warning are the places where early warning would help most. We use the Armed Conflict Location and Event Data (ACLED) project, 2.78 million events from 1997 to September 2025, to ask a concrete question: can a region's recent event history predict whether violence will spike there next month? We build a region-month panel of 218,478 rows with Apache Spark, define a spike relative to each region's own history, and train logistic regression, random forests and gradient-boosted trees under a strict time split. The best tuned model reaches a test average precision of 0.356, against 0.172 for a rule that predicts that a spike persists and about 0.06 for a random ranking. Almost all of the signal comes from a region's own recent violence. The model is weakest where it matters most: in regions that have been calm for a year it reaches 0.155, and it finds fewer than one in five of their spikes at its working threshold. Features built from the text of event notes and from neighbouring regions did not improve the model, and text slightly lowered it overall. A rolling backtest from 2015 to 2025 shows the advantage over persistence holds in every year, and a scaling experiment shows the pipeline runs 2.4 times faster on three workers than on one.
+bibliography: references.bib
+---
+
+# Introduction
+
+Organisations that respond to violent conflict, from humanitarian agencies to peacekeeping missions, must decide where to place scarce resources before a crisis rather than after it. A forecast that points to the right sub-national regions a month in advance would let them position supplies, warn staff and monitor developments more closely. A forecast that is wrong in predictable ways is also valuable to know about, because it tells decision makers when not to trust it.
+
+This project asks a deliberately narrow question. Can recent event history predict a spike in violent events in a sub-national region over the next month? We keep the question narrow so that every part of the answer can be measured: what counts as a spike, how the data are split in time, what a random guess would score, and how much each type of information adds.
+
+The problem is a good fit for the tools of this course. The source data have 2.78 million rows with free text, and the modelling table must be built by aggregating, lagging and joining those events by region and month. Spark handles that work on a cluster, and we treat the cluster itself as part of the study by measuring how the pipeline scales with the number of workers.
+
+## Contributions
+
+This report makes five contributions.
+
+1. A fully specified, reproducible definition of a regional violence spike that adapts to each region's own history, together with a time-based evaluation design that avoids leakage.
+2. A comparison of two rule-based baselines with three Spark MLlib models, tuned on a held-out validation year.
+3. An analysis of where the models fail, split by calm and already-violent regions, by country and by forecast horizon.
+4. Two feature experiments: whether anything beyond past violence helps, and whether text topics or neighbouring regions help.
+5. A scaling study of the Spark pipeline on one, two and three workers.
+
+# Related work
+
+ACLED records political violence and protest events with dates, locations, actors and a short written note for each event [@raleigh2010]. It is widely used for research on conflict dynamics, and several systems forecast violence from structured data. The ViEWS early-warning system, for example, produces forecasts at the country and sub-national grid level [@hegre2019].
+
+Two debates in the forecasting literature shape our design. The first concerns how much of the predictive signal is simple momentum, the tendency of violence that is already high to stay high, and how much comes from other factors. @blair2020 discuss the role of theory and structure in forecasting civil wars in the era of machine learning. We test the momentum question directly by training models on violence-history features alone and on other event types alone.
+
+The second concerns the hard case. Forecasting that violence will continue where it is already happening is easy, and forecasting the onset of violence in a calm place is the problem that matters for prevention. @mueller2022 describe this as the hard problem of prediction for conflict prevention, and @mueller2018 show that the text of newspaper articles can help. This motivates our two tests of whether text from ACLED event notes, and information from neighbouring regions, helps in calm regions.
+
+Imbalanced outcomes also shape how we evaluate models. When positives are rare, accuracy is uninformative and precision-recall measures are more informative than ROC curves [@davis2006; @saito2015]. We therefore use average precision as our main metric.
+
+# Data
+
+## ACLED events
+
+We use a snapshot of ACLED stored as Parquet files, partitioned by year, in an S3 bucket provided by the course (about 0.44 GB compressed). Each row is one event, with a date, event type, sub-event type, actors, country, first-level administrative region (admin1), coordinates, a fatality count and a free-text note.
+
+@tbl-overview summarises the data after loading.
+
+| Property | Value |
+|---|---|
+| Events | 2,781,033 |
+| Countries and territories | 244 |
+| Admin1 regions | 3,473 |
+| First and last event date | 1997-01-01 and 2025-09-26 |
+| Violent events | 1,274,863 (45.8%) |
+| Recorded fatalities | 2,408,325 |
+| Events with zero fatalities | 81.4% |
+| Events dated to the exact day | 93.5% |
+| Mean length of the event note | 245 characters |
+
+: Overview of the ACLED data used in this study. {#tbl-overview}
+
+ACLED assigns each event one of six types. We call an event violent if it is a battle, an explosion or remote violence event, or violence against civilians. Protests, riots and strategic developments are the remaining types.
+
+| Event type | Events | Fatalities |
+|---|---|---|
+| Protests | 1,124,970 | 6,575 |
+| Explosions/Remote violence | 498,745 | 486,511 |
+| Battles | 455,519 | 1,370,948 |
+| Violence against civilians | 320,599 | 497,011 |
+| Strategic developments | 201,185 | 5,621 |
+| Riots | 180,015 | 41,659 |
+
+: Events and fatalities by ACLED event type. {#tbl-types}
+
+The three violent types account for nearly all fatalities (2,354,470 of 2,408,325, or 97.8%), while protests make up the largest share of events but almost none of the deaths.
+
+## Coverage grows over time
+
+The dataset is not a uniform record of the world. The number of events per year rose from a few thousand in the late 1990s to nearly 400 thousand in 2024, and the number of countries and territories with records rose from about 48 in the 1990s to more than 210 from 2020 on (@fig-coverage). A large part of that growth is expanded coverage, not more violence. An analysis that compared raw counts across regions or years would mistake new reporting for new conflict.
+
+![Events per year, split into violent and other events (left), and the number of countries and territories with records each year (right). Data for 2025 end on 26 September.](figures/coverage.png){#fig-coverage width=100%}
+
+This is the main reason we define a spike relative to each region's own history, and why we begin each country's time series when its coverage begins.
+
+## Concentration and heavy tails
+
+Violence is concentrated. The countries with the most violent events are Ukraine (247,772), Syria (126,161), Yemen (81,009), Brazil (65,773), Afghanistan (63,867) and Myanmar (61,449). Within a region, monthly violent counts are heavy-tailed: among region-months with any recorded event, the 99th percentile is 96 violent events and the 99.9th percentile is 578. We therefore apply a log transform to every count feature.
+
+## Data quality
+
+Missing values are rare. In the columns we inspected, only `admin2` (2.6% missing) and `actor2` (51.0% missing, which is expected because many events have a single actor) have any missing values. Where `admin1` is missing, we assign the event to a placeholder region named "(national)". The final partial month, September 2025, is excluded from modelling because the data end on 26 September. We verified the main counts and the persistence baseline with an independent pandas script that does not use Spark.
+
+# Research questions and approach
+
+We organise the project around four questions.
+
+1. **RQ1.** How well do models trained on recent event history predict next-month spikes, compared with simple rules and with random guessing?
+2. **RQ2.** Does performance differ between regions that have been calm and regions that have already been violent?
+3. **RQ3.** Is anything beyond a region's own past violence useful: other event types, the text of event notes, or violence in neighbouring regions?
+4. **RQ4.** How does performance change with forecast horizon and across years, and how does the Spark pipeline scale with cluster size?
+
+Our approach has four stages: build a region-month panel with a label that has no information from the future, train and tune baselines and models under a time split, run controlled experiments that change one thing at a time, and analyse errors.
+
+# Methods
+
+## The region-month panel
+
+The unit of analysis is a (country, admin1, calendar month) triple. For each triple we count violent events and, for the experiments, events of each type, fatalities, distinct actors and events that target civilians. To avoid treating a quiet month as a missing month, we zero-fill the panel: every region receives a row for every month from the start of its country's coverage to August 2025.
+
+From these counts we compute features using only months up to and including month $t$:
+
+- violent events in months $t$, $t-1$ and $t-2$;
+- the mean violent count over the past 3 and 12 months, and the 12-month standard deviation;
+- event counts by type, fatalities in month $t$ and over three months, the number of distinct actors, and events targeting civilians;
+- violence in the rest of the same country in month $t$;
+- the ratio of current violence to the 12-month mean plus one;
+- an indicator that month $t$ was itself a spike; and
+- the calendar month of the target.
+
+The 19 count features are transformed with $\log(1+x)$, which gives 22 features in total. We keep only rows with at least 13 months of history and at least one violent event in the previous 12 months, so a region must have a real record before we try to forecast it.
+
+## Label: what is a spike?
+
+For a forecast horizon of one month, the label for month $t$ is 1 if violent events in month $t+1$ exceed the region's mean plus one standard deviation over months $t-11$ to $t$, and are at least 5. The minimum of five events prevents a jump from one event to three in a quiet region from counting as a spike. The label is calculated from the target month only, and no feature uses information after month $t$.
+
+The final panel has 218,478 rows (@tbl-split).
+
+| Split | Target months | Rows | Spike rate |
+|---|---|---|---|
+| Train | Feb 1998 to Dec 2021 | 151,178 | 4.2% |
+| Validation | Jan to Dec 2022 | 18,453 | 6.1% |
+| Test | Jan 2023 to Aug 2025 | 48,847 | 6.0% |
+
+: Time-based split by target month, with the share of rows that are spikes. {#tbl-split}
+
+We split by the target month and never at random. A random split would train on months that come after some of the months being scored, which leaks information about the future. For the same reason we do not use random cross-validation folds. Spark's built-in `TrainValidationSplit` offers only a random split, so we wrote our own tuning loop that fits candidates in parallel on the training months and scores them on the 2022 validation year.
+
+## Baselines and models
+
+We compare two transparent rules with three MLlib classifiers.
+
+- **Spike persists.** Predict a spike next month if this month was a spike. This is a yes/no rule with one operating point.
+- **Recent/threshold ratio.** Rank rows by current violence relative to the 12-month mean plus one. This produces a score, so it can be ranked.
+- **Logistic regression** with $\ell_2$ regularisation.
+- **Random forest** [@breiman2001] with 100 trees of depth 8.
+- **Gradient-boosted trees** [@friedman2001] with 50 rounds of depth 4 and a step size of 0.1.
+
+All models are from Spark MLlib [@meng2016], run on Spark [@zaharia2016].
+
+## Metrics
+
+Because only about 6% of rows are spikes, a model that predicts "no spike" every time is 94% accurate and useless. We use average precision (AP) as the main metric. AP ranks every test row by predicted risk, walks down the ranked list, and averages the precision at each true spike. A perfect ranking scores 1.0, and a random ranking scores the spike rate, about 0.06 on our test set. We also report ROC-AUC, and precision, recall and F1 at a single decision threshold. The threshold is chosen only on the validation year, as the value among the 50th to 99th score percentiles that maximises F1, and is then applied unchanged to the test data.
+
+::: {.callout-note}
+## A note on Spark's PR-AUC
+
+Spark's `areaUnderPR` joins the points of the precision-recall curve with straight lines. For a yes/no rule there is a single operating point, and interpolation gives the rule credit for performance in between that it cannot achieve. On the test set the persistence rule has precision 0.367 and recall 0.366, which gives an average precision of $0.366 \times 0.367 + (1 - 0.366) \times 0.0597 = 0.172$, while Spark's value is 0.270. For models that output real scores the two measures differ by about 0.001. Every score in this report is average precision, which we confirmed by recomputing it with scikit-learn from the saved test scores.
+:::
+
+## Hyperparameter tuning
+
+We tuned each model family on the validation year using average precision, with 72 candidate fits in total: logistic regression over four values of `regParam` and three of `elasticNetParam`; random forest over `numTrees` of 100 or 200 and `maxDepth` of 6, 8 or 10; and gradient-boosted trees over `maxDepth` of 3, 5 or 7, `maxIter` of 50, 100 or 200, and `stepSize` of 0.05 or 0.1. Each grid was run once without class weights and once with inverse-class-frequency weights computed on the training months only. Only the selected model from each family was scored on the test set.
+
+## Experiments
+
+**Calm and violent regions.** A row is calm if no month from $t-11$ to $t$ was a spike. Every other row is violent. The flag is computed from past months only. Each model is scored on the two groups separately with the decision threshold fixed on the full validation set, which shows how the deployed model behaves on each group. By construction, the persistence rule cannot rank calm rows, because its only input is always zero there.
+
+**Feature sets.** We trained models on four sets of features to separate momentum from other signals: momentum (14 features: past violent counts, means, standard deviation, ratio, fatalities, violent sub-types and the spike flag), process (30 features: protests, riots, strategic developments, total events, actors, civilian targeting and rest-of-country violence, now and lagged), process narrow (13 features: protests, riots and strategic developments only) and both (43 features). The wider process set still contains information that reflects violence, so the narrow set is the cleaner test of whether non-violent event types help.
+
+**Text and neighbours.** For text, we fitted a 20-topic Latent Dirichlet Allocation model [@blei2003] on a 20% sample of the event notes from the training period (tokenised, with English stop words and month names removed, and a vocabulary of 5,000 terms). Each note was scored, and each region-month received the mean topic shares, including a three-month average. For neighbours, we took the centroid of each region from its events' coordinates, found the five nearest other regions by great-circle distance, and summed their violent counts, three-month means and spike counts. We compared the base 22-feature model with the base model plus text, plus neighbours and plus both, and with a text-only model. To judge whether differences are real, we ran a paired bootstrap over regions with 1,000 resamples [@efron1993], resampling whole regions to keep each region's months together.
+
+**Horizons and backtests.** We repeated the label and the baseline for horizons of 3 and 6 months, with the spike threshold still defined as the 12-month mean plus one standard deviation. For the rolling backtest, we trained on all months through year $y-2$, set the threshold on year $y-1$ and tested on year $y$, for each year from 2015 to 2025.
+
+## Infrastructure
+
+The pipeline runs on a Spark 4 standalone cluster on Amazon EC2, with the master and driver on one instance and workers on others, each worker running a 2-core executor. Data are read from S3 through the `hadoop-aws` connector using the instance role, so no keys are stored in code. The scaling experiment used `m5.large` workers with 2 cores each and was run once for each of 1, 2 and 3 workers. We tracked model runs with MLflow, and the repository includes scripts that start the cluster, a synthetic data generator for testing without a cluster, and a script that rebuilds the figures.
+
+# Results
+
+## Models beat the rules by a wide margin (RQ1)
+
+@tbl-models shows test performance for the baselines and the three models.
+
+| Model | Avg. precision | ROC-AUC | Precision | Recall | F1 |
+|---|---|---|---|---|---|
+| Spike persists | 0.172 | 0.663 | 0.37 | 0.37 | 0.37 |
+| Recent/threshold ratio | 0.247 | 0.840 | 0.26 | 0.51 | 0.34 |
+| Logistic regression | 0.335 | 0.887 | 0.28 | 0.53 | 0.37 |
+| Random forest | 0.354 | 0.901 | 0.31 | 0.57 | 0.40 |
+| Gradient-boosted trees | 0.352 | 0.902 | 0.30 | 0.57 | 0.39 |
+| Logistic regression (tuned) | 0.335 | 0.887 | 0.28 | 0.53 | 0.37 |
+| Random forest (tuned) | 0.353 | 0.901 | 0.33 | 0.51 | 0.40 |
+| Gradient-boosted trees (tuned) | 0.356 | 0.903 | 0.29 | 0.66 | 0.40 |
+
+: Test performance, January 2023 to August 2025. {#tbl-models}
+
+All three learned models clearly beat both rules. Tuned gradient-boosted trees score 0.356, about twice the persistence rule (0.172) and about six times a random ranking (about 0.06). The three models are close to each other, within 0.02. Tuning changed test average precision by less than 0.005 for every family, and class weights lowered validation average precision for every family (for example 0.379 without weights and 0.372 with them for gradient-boosted trees). The selected settings were `regParam` 0.001 for logistic regression, 200 trees of depth 8 for the random forest, and depth 3 with 200 rounds and step size 0.1 for boosting. The fact that very different model classes reach nearly the same score suggests the features, not the algorithm, are the limiting factor.
+
+Feature importance in the boosted trees is concentrated on recent violence. The 3-month mean (0.278), the 12-month mean (0.269), current violent events (0.157), the ratio (0.085) and the 12-month standard deviation (0.050) together account for 84% of total importance.
+
+## Calm regions are the hard case (RQ2)
+
+On the test set, calm regions make up 72% of rows (35,179) but only 17% of the spikes (501 of 2,914). The spike rate is 1.4% in calm regions and 17.7% in violent ones. The persistence rule cannot rank calm rows, so its average precision equals the base rate of 0.014.
+
+![Average precision by region history for the persistence rule and the boosted trees. Calm means no spike in the previous 12 months.](figures/history.png){#fig-history width=70%}
+
+The boosted trees score 0.155 in calm regions, roughly eleven times the base rate, and 0.384 in regions that have been violent (@fig-history). The headline result therefore hides a large gap. At the model's working threshold, the model finds only 18.8% of calm-region spikes, against 65.2% of spikes in violent regions, with precision of 0.20 and 0.31 respectively. When a spike is a continuation of recent violence, the model does well. When a spike is a surprise, it mostly does not see it coming.
+
+## Error analysis
+
+At the validation-selected threshold, the model raises 5,526 alerts on the test set. Of these, 1,667 are hits and 3,859 are false alarms, so about 70% of alerts are false. It misses 1,247 of the 2,914 spikes (43%). Errors cluster in countries with a lot of violence, which is where most alerts fire (@tbl-countries).
+
+| Country | Regions | Alerts | Hits | False alarms | Missed spikes |
+|---|---|---|---|---|---|
+| Brazil | 27 | 441 | 109 | 332 | 62 |
+| Nigeria | 37 | 463 | 165 | 298 | 76 |
+| Mexico | 32 | 437 | 123 | 314 | 58 |
+| Colombia | 33 | 266 | 72 | 194 | 48 |
+| Yemen | 22 | 222 | 55 | 167 | 47 |
+| Myanmar | 18 | 263 | 91 | 172 | 31 |
+
+: Countries with the most errors on the test set. {#tbl-countries}
+
+![False alarms and missed spikes per region on the test set.](figures/errors_map.png){#fig-map width=100%}
+
+## What information carries the signal (RQ3)
+
+@fig-features compares boosted trees trained on the feature sets described above.
+
+![Test average precision for boosted trees by feature set.](figures/features.png){#fig-features width=75%}
+
+Violence history alone scores 0.351, and adding the process features raises that to 0.352, which is no meaningful change. The wider process set, which includes total activity and actor counts, scores 0.278, but those features partly reflect violence. The narrow set of protests, riots and strategic developments alone scores 0.180. That is about three times the base rate, so these events do carry some signal, but it is far weaker than a region's own history and adds nothing once that history is included.
+
+For text and neighbours, the base model scores 0.353. Adding text topics lowers the score to 0.345, adding neighbours changes it to 0.354, and a text-only model scores 0.212. @fig-bootstrap shows the paired bootstrap intervals for the change against the base model.
+
+![Change in test average precision against the base model, with 95% bootstrap intervals over regions. An interval that crosses zero means the change cannot be distinguished from no effect.](figures/bootstrap.png){#fig-bootstrap width=85%}
+
+| Comparison | Group | Change | 95% interval |
+|---|---|---|---|
+| Base + text | All | -0.0087 | -0.0149 to -0.0017 |
+| Base + text | Calm | +0.0063 | -0.0059 to +0.0244 |
+| Base + text | Recent spike | -0.0109 | -0.0183 to -0.0032 |
+| Base + neighbours | All | +0.0006 | -0.0042 to +0.0054 |
+| Base + neighbours | Calm | -0.0009 | -0.0075 to +0.0082 |
+| Base + neighbours | Recent spike | +0.0012 | -0.0045 to +0.0066 |
+| Base + text + neighbours | All | -0.0009 | -0.0083 to +0.0062 |
+| Base + text + neighbours | Calm | +0.0064 | -0.0055 to +0.0227 |
+| Base + text + neighbours | Recent spike | -0.0020 | -0.0096 to +0.0063 |
+
+: Paired bootstrap results. {#tbl-bootstrap}
+
+Neighbours make no detectable difference in any group. Text lowers average precision slightly overall and after a recent spike, with intervals that exclude zero. In calm regions its change is positive but the interval is wide and includes zero, so we cannot claim it helps there. The text-only score of 0.212 shows that the topics contain some signal, but history already captures it. A likely reason is that the topics partly encode place names and ongoing situations, which the region's own record already describes. We did not test richer text representations.
+
+## Forecast horizon and robustness over time (RQ4)
+
+Performance falls as the forecast looks further ahead, but slowly (@fig-horizons). The boosted trees score 0.353 at one month, 0.289 at three months and 0.271 at six months, while the persistence rule falls from 0.172 to 0.137 and then 0.131. At six months the model is still twice as good as the baseline.
+
+![Average precision by forecast horizon.](figures/horizons.png){#fig-horizons width=65%}
+
+The rolling backtest shows that the 2023 to 2025 result is not an accident of one period (@fig-backtests). The model beats persistence in all eleven test years. Its average precision ranges from 0.205 in 2017 to 0.374 in 2021 and 2022, and the persistence rule ranges from 0.104 to 0.189. The smallest gap is in 2017, at 0.205 against 0.109. The test spike rate varies between 3.6% and 6.9% across years, so absolute scores should be compared with that in mind.
+
+![Rolling backtest: average precision for each test year, 2015 to 2025. The 2025 value covers January to August.](figures/backtests.png){#fig-backtests width=80%}
+
+## Scaling the pipeline
+
+@tbl-scaling reports the wall-clock time of the full pipeline for one, two and three workers with two cores each.
+
+| Workers | Text (s) | Panel (s) | Model fit (s) | Total (s) | Speed-up | Efficiency |
+|---|---|---|---|---|---|---|
+| 1 | 508 | 38 | 106 | 653 | 1.00x | 100% |
+| 2 | 298 | 28 | 78 | 404 | 1.62x | 81% |
+| 3 | 189 | 22 | 61 | 272 | 2.40x | 80% |
+
+: Pipeline time by cluster size (one run each). {#tbl-scaling}
+
+![Pipeline time by number of workers, split by stage.](figures/scaling.png){#fig-scaling width=65%}
+
+Three workers run the pipeline 2.4 times faster than one, and each added worker contributes about 80% of its capacity. The text stage, which applies the topic model to every event note, takes 78% of the single-worker time and benefits most from extra machines. These are single runs, so the timings are indicative rather than precise.
+
+# Discussion
+
+**What the results say.** Recent violence predicts near-term violence, and a model with 22 simple features turns that into a ranking about six times better than chance. This is useful but not decisive. The model's alerts are right about 30% of the time, and a decision maker who acts on every alert will be wrong most of the time. The value lies in ranking: the highest-scored regions are far more likely to see a spike than the typical region.
+
+**Where the model is weakest.** The least reliable forecasts come in calm regions, where a spike is a surprise. Most of the model's apparent skill comes from continuations of existing violence. None of the additional information we tried changed this in a way we can measure. If the goal is early warning of new outbreaks, a different kind of information is likely needed, such as political, economic or media signals, and not more of the same event counts.
+
+**Why the model class does not matter much.** Logistic regression is within 0.02 of boosted trees, and tuning changes test scores by less than 0.005. When the information in the features is the limit, a more flexible model has little to add.
+
+**Practical lessons about the data.** Defining spikes relative to each region's own history, and starting each country's series when its coverage starts, was necessary to avoid mistaking reporting changes for escalation. Evaluating with average precision and a time split was equally necessary: Spark's interpolated PR-AUC would have made the baseline look 57% better than it is (0.270 against 0.172).
+
+## Limitations
+
+- **Spike definition.** The definition (mean plus one standard deviation, at least five events) is one choice among many. Different thresholds would change the spike rate and the scores, though we expect the ordering of models to be stable.
+- **Reporting bias.** ACLED coverage differs by country and over time, so a spike can reflect better reporting. Our relative definition reduces but does not remove this.
+- **Event notes are written after events.** Our text features use only months up to the forecast month, but the topics may encode place names and ongoing situations, so they overlap with region history.
+- **Limited text model.** We used 20 LDA topics fitted on a sample of training notes. A richer representation might behave differently.
+- **Single runs.** The scaling study has one run per cluster size. Models refit in different scripts give slightly different scores, for example 0.149 and 0.155 for calm-region boosted trees, so differences below about 0.006 should not be over-interpreted.
+- **One split and one threshold.** The decision threshold was chosen on the single year 2022. The backtest addresses time variation in scores, but not in the best threshold.
+- **Scope.** The model forecasts count spikes at the admin1 level. It does not forecast fatalities, specific actors or the causes of violence.
+
+# Conclusion and future work
+
+Using Spark to build a 218,478-row region-month panel from 2.78 million ACLED events, we find that a gradient-boosted model forecasts next-month violence spikes with a test average precision of 0.356, twice a persistence baseline and six times chance, and that the advantage holds across horizons up to six months and in every year from 2015 to 2025. The signal is almost entirely momentum. Text topics and neighbouring regions did not help, and calm regions, where early warning would matter most, remain hard.
+
+Natural next steps are to:
+
+1. predict risk bands (for example more than 5, 20 or 100 events) instead of a yes or no outcome;
+2. compare each region with others that have similar histories;
+3. move from region and month to district and week for earlier warning;
+4. test richer text representations than 20 topics; and
+5. benchmark a language model on the same region-month summaries.
+
+# Reproducibility
+
+The code, results and this report are in the project repository. Scripts under `src/` build the panel, train and tune models, run the experiments and produce the tables in this report, and `research_v2/` holds the text, neighbour, backtest and scaling experiments with a README that maps each result to its script and output file. The results quoted here come from the CSV files in `results/cluster_run/` and `research_v2/results/v2/`. The figures can be rebuilt with `python figures.py <path-to-repository>`. The data are available to course participants at `s3://dsan6000-data/acled-events/`.
+
+# Author contributions {.unnumbered}
+
+We divided the work through GitHub issues, and each issue carried an owner label. Mohammad Yassin ran the Spark cluster and every cluster job on his own AWS account, so all results in this report, including the main training run, the tuning grid, the experiments and the scaling study, were produced on his infrastructure. Sazan Khalid wrote and tested the pipeline code on a local test mode and reviewed the results. Both authors wrote the report and prepared the slides.
+
+Mohammad Yassin:
+
+- Set up and operated the Spark standalone cluster on AWS and ran all jobs, including the final run on the merged main branch.
+- Matched read partitions to the number of cores (issue 3), added a third worker and reran the scaling study on one, two and three workers (issue 5), and captured the Spark UI evidence of stages, task balance and shuffle size (issue 6).
+- Built the neighbouring-region features (issue 17), the text topic features and the checkpointed panel (issues 4 and 15), and the research_v2 experiments and rolling backtests.
+- Reran the calm-region and feature-set experiments so that every table reports average precision, and saved the model test scores so that any metric can be recomputed.
+
+Sazan Khalid:
+
+- Explored the data and designed the region-month panel, the spike label, the time-based split and the evaluation, and wrote the baseline and MLflow-based model training code.
+- Wrote the tuning grid search with class weights on the fixed validation year, and the faster evaluation of decision thresholds.
+- Ran the calm versus violent comparison and the momentum versus process feature-set experiments (issues 13 and 14).
+- Wrote the error analysis by region, country and month (issue 18) and the longer forecast horizons (issue 19).
+
+One issue was not carried out. Benchmarking a language model on the same region-month summaries (issue 22) was left unassigned and appears here as future work.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

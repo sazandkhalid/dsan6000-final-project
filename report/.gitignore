@@ -1,0 +1,5 @@
+_manuscript/
+.quarto/
+
+/.quarto/
+**/*.quarto_ipynb
